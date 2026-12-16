@@ -4,11 +4,15 @@
 
 受 [lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) 启发，本项目把 B 站 UP 主「吃蛋挞的折棒」对《新三国》的解说整理成一套虚构世界的公理，用 Lean 4 推演后果。字幕里的猜想可以作为世界设定采纳。能从已有规则推出的结论，才在相应模型中称为定理。
 
-**当前进度**　已扫描 298 期的 88,312 条折棒蓝字，保留 3,477 条候选。模型引用 175 期的 590 处字幕，均来自折棒蓝字。Lean 已验证 250 条定理。文字仍在校对。
+**当前进度**　已扫描 298 期的 88,312 条折棒蓝字，保留 3,479 条候选。模型引用 175 期的 595 处字幕，均来自折棒蓝字。Lean 已验证 272 条定理。文字仍在校对。
 
 [分批理论目录](#后续分批建模) · [分期覆盖](theories/coverage.tsv) · [候选与上下文](theories/candidates.tsv) · [正式引用与视频定位](theories/sources.tsv) · [定理索引](theories/proofs.tsv)
 
 ## 折棒原理论库
+
+[查看 87 条原理论与 Lean 模型的逐条对照](theories/models.md) · [下载对照表](theories/models.tsv)
+
+每条都能查到蓝字、形式化范围、定义和代表定理。比如十六字兵法只决定胜负交替，曹操的“垫子战术”还要求先小败、再大胜。模型给出了同样符合十六字兵法、但下一场只小胜的例子。猜想和反问按条件检验，不能据此认定剧情必然符合这些规则。
 
 [按主题读折棒原话](theories/README.md) · [按名称、期号和蓝字检索](theories/originals.tsv)
 
@@ -114,12 +118,16 @@ python3 scripts/check.py
 python3 scripts/check_evidence.py
 python3 scripts/originals.py --check
 python3 scripts/screen.py --check
+python3 scripts/models.py --check
+lake env lean CheckModels.lean
 python3 scripts/people.py --check
 ```
 
 [证明依赖清单](Audit.lean)逐条输出定理所用的公理。[字幕核对脚本](scripts/check_evidence.py)按期号、来源、时间和原文核对所有引用点。它能发现字幕修订造成的引用变化。将台词解释成数学前提这一步仍需人工判断。
 
 补录原理论时，在 `theories/originals.tsv` 逐行填写主题、检索名、期号、开始时间和折棒蓝字，运行 `python3 scripts/originals.py` 核对原文并生成阅读页。
+
+维护[模型登记表](theories/models.tsv)时，请填写检索名、定义、代表定理和采用的解释。更新下方索引后运行 `python3 scripts/models.py` 生成对照页。`--check` 会报告缺失条目、模块缺少原句引用或索引过期。[Lean 依赖检查](CheckModels.lean)还会验证定理的类型或证明直接或间接引用了登记的定义。解释是否忠实于折棒原意仍需结合上下文判断。
 
 更新字幕或 Lean 后，运行 `python3 scripts/screen.py` 重建 `theories/` 下四张表。加 `--check` 仅检查差异。它还核对扫描范围、引用标记唯一性与审计清单中的定理名。定理索引指向源码行，打开同一段注释中的英文标记即可在正式引用表找到原文和视频链接。
 

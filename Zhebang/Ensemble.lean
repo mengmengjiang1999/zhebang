@@ -52,7 +52,7 @@ theorem diao (t : Nat) :
     Jump ⟨.xu,t⟩ ⟨.xiapi,t⟩ ∧ ¬ Abilities.cited «貂蝉» .portal :=
   ⟨by decide,⟨by simp,rfl⟩,by decide⟩
 
--- #green #yellow #card #lock 从档案事件回放变色，锁定后不再变。
+-- #rebel #loyal #green #yellow #card #lock 从档案事件回放变色，锁定后不再变。
 inductive Tint | green | yellow
 def tint (p : Conversion.Persona) : Tint :=
   match p.role with | .rebel => .green | .loyal => .yellow
@@ -82,6 +82,12 @@ theorem majority {xs} (h : MostlyDoubles xs)
   unfold MostlyDoubles at h
   omega
 
+-- #twoForms #recallBoth 常驻身份与最后一次合体相连。
+theorem reunion {s t} (h : Law s) (e : s.exitAt t) :
+    identity .«文关羽» = some "孙乾" ∧ identity .«武关羽» = some "周仓" ∧
+    (∀ p ∈ [«孙乾», «周仓»], ∃ f i, Cast.performer f = some p ∧ i < t ∧ s.recalled f i) :=
+  ⟨rfl,rfl,Cast.namedReturn h e⟩
+
 -- #otherForm #notCivil #notMartial 不把另一化身认作常驻或本体。
 def Other (f : Form) := f ≠ .«本体» ∧ f ≠ .«文关羽» ∧ f ≠ .«武关羽»
 theorem guest {f} (h : Other f) : ∃ n, f = .«临时» n ∧ identity f = none := by
@@ -94,6 +100,11 @@ theorem substitutes {xs : List Form} (h : ∀ f ∈ xs, regular f = true) :
   have absent : Form.«本体» ∉ xs := fun m => Bool.noConfusion (h _ m)
   have z : cost .«本体» xs = 0 := List.count_eq_zero_of_not_mem absent
   omega
+
+-- #auto #follow 位置同步使跟随者在同一步换地点，不要求职业同步。
+theorem miFang {liu mi} (h : Claims.Follow liu mi) (t : Nat) :
+    mi.place t ≠ mi.place (t+1) ↔ liu.place t ≠ liu.place (t+1) := by
+  rw [h t,h (t+1)]
 
 -- #ha #face
 theorem laugh {active e} (h : Triggers active e) (a : active .laughter) :
@@ -141,6 +152,10 @@ theorem price {o} (h : Fate.Laws o) (g : Fate.Governor) :
 def Cricket (observed received : Nat → Prop) := ∀ i, observed i → received i
 theorem relay {seen heard i} (h : Cricket seen heard) (missing : ¬ heard i) :
     ¬ seen i := fun e => missing (h i e)
+
+-- #wine #forget
+theorem forgotten (tasks : List Nat) :
+    Narrative.Attention true tasks = [] ∧ Narrative.Attention false tasks = tasks := ⟨rfl,rfl⟩
 
 -- #centaur #species #photosynthesis #breeding 光合作用取剧中含义：
 -- 马能靠光维持，无需粮食并有自繁殖能力。半人马单列，不自动继承。
