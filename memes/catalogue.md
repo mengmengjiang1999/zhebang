@@ -1,6 +1,6 @@
 # 新三国梗库 · 分期目录
 
-共 226 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
+共 225 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
 
 [查看两轨原文](index.tsv) · [复用线索](reuses.tsv) · [收录规则](README.md)
 
@@ -22,7 +22,6 @@
 | 013 | 我堂堂吕布，为何成了三姓家奴 | [02:35](https://www.bilibili.com/video/BV1edUKYzEEJ/?t=155) | [02:45](https://www.bilibili.com/video/BV1edUKYzEEJ/?t=165) | 张飞骂一句“三姓家奴”，吕布还要追问自己明明姓吕，怎么有了三个姓。骂人的只好从头讲起，先认丁原，再认董卓。 |
 | 014 | 生死不明，那就是死了 | [01:47](https://www.bilibili.com/video/BV1p2mfYYEnz/?t=107) | [01:59](https://www.bilibili.com/video/BV1p2mfYYEnz/?t=119) | “生死不明”就能断定人死了？把这套逻辑拿去断案，结果更离谱。折棒：“真假难辨，那就是假的。忠奸不明，全当奸臣砍了得了呗。” |
 | 016 | 今日上天把玉玺授命于主公……恭喜爹可以称帝了 | [02:57](https://www.bilibili.com/video/BV1c6ScYuEZM/?t=177) | [03:50](https://www.bilibili.com/video/BV1c6ScYuEZM/?t=230) | 孙坚刚拿到传国玉玺，孙策就恭喜爹能当皇帝了。别人还在猜这是福是祸，儿子已经把玉玺当成了登基的凭证。 |
-| 021 | 可是这跟救大汉有什么关系呢？这个老夫日后会和你说的 | [12:40](https://www.bilibili.com/video/BV1oeBRYQEzr/?t=760) | [12:54](https://www.bilibili.com/video/BV1oeBRYQEzr/?t=774) | 王允说貂蝉和吕布是天作之合。貂蝉问这跟救大汉有什么关系，王允只说日后再讲。折棒：“请问你说的是哪个日后？” |
 | 023 | 我能做什么？我要把你献给董卓 | [04:54](https://www.bilibili.com/video/BV1vczQYrEPx/?t=294) | [04:49](https://www.bilibili.com/video/BV1vczQYrEPx/?t=289) | 王允先说救大汉全靠女儿，貂蝉刚问自己能做什么，他就说要把她献给董卓。折棒算是看明白了，连环计全靠道德绑架。 |
 | 026 | 吕布啊吕布，莫非你自己都不知道自己有多大的本事吗？ | [10:38](https://www.bilibili.com/video/BV1WHqNY9EWp/?t=638) | [10:42](https://www.bilibili.com/video/BV1WHqNY9EWp/?t=642) | 刚才还称吕布“世间第一英雄吕奉先”，转眼就连名带姓喊了两遍。折棒：“又搁这骂人，新三国这帮人能好好说句话吗？一天到晚他直呼其名。” |
 | 029 | 称霸之野心如火如荼 | [02:59](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=179) | [03:03](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=183) | 徐州这边要说曹操最有称霸的野心，给野心挑的形容词却是“最为如火如荼”。折棒纳闷，野心也能这样比谁更热闹？ |
