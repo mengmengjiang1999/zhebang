@@ -87,3 +87,11 @@ open Zhebang
 #print axioms Settlement.linked
 #print axioms Settlement.reversible
 #print axioms Settlement.conflict
+#print axioms Network.delegated
+#print axioms Network.twoCities
+#print axioms Network.lossNeedsNoBypass
+#print axioms Network.redundancy
+#print axioms Network.groupSpawn
+#print axioms Network.fasterAtNight
+#print axioms Network.localOnly
+#print axioms Network.preserves
