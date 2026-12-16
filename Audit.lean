@@ -45,3 +45,11 @@ open Zhebang
 #print axioms Fate.attribution
 #print axioms Fate.contractOptional
 #print axioms Fate.chanceModel
+#print axioms Cycles.loop
+#print axioms Cycles.stable
+#print axioms Cycles.branches
+#print axioms Cycles.unavoidable
+#print axioms Cycles.incomplete
+#print axioms Cycles.teleportInsufficient
+#print axioms Cycles.decree
+#print axioms Cycles.exceptionRequiresRevision
