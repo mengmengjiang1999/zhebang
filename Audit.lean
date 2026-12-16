@@ -130,3 +130,13 @@ open Zhebang
 #print axioms Signals.temporary
 #print axioms Signals.independent
 #print axioms Signals.notEvidence
+#print axioms Claims.dilution
+#print axioms Claims.exampleValue
+#print axioms Claims.twoObservers
+#print axioms Claims.lastWord
+#print axioms Claims.differentJobs
+#print axioms Claims.penultimate
+#print axioms Claims.chencang
+#print axioms Claims.flagStops
+#print axioms Claims.singleCity
+#print axioms Claims.highOnly
