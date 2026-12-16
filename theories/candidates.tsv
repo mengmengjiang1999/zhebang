@@ -366,7 +366,7 @@
 043	00:11:47,400	World		诶，你陈宫刚刚不是说	小沛是徐州的北大门吗	那袁术他也不在北边儿啊	https://www.bilibili.com/video/BV1ujcGeyEr5/?t=707
 043	00:12:21,200			把这20万粮饷赖下来不就得了吗	反正根据你陈宫的理论	袁术无论如何都想要徐州	https://www.bilibili.com/video/BV1ujcGeyEr5/?t=741
 044	00:00:03,600	Cycles		我是折棒	上回说到，感知到世界意志存在的刘备回到徐州	和吕布达成一致，暂住小沛	https://www.bilibili.com/video/BV1dBche3Eur/?t=3
-044	00:00:17,800	World		所以我合理怀疑	这小沛可能是徐州的卫星	它可以环绕徐州做圆周运动	https://www.bilibili.com/video/BV1dBche3Eur/?t=17
+044	00:00:17,800	World	satelliteGuess	所以我合理怀疑	这小沛可能是徐州的卫星	它可以环绕徐州做圆周运动	https://www.bilibili.com/video/BV1dBche3Eur/?t=17
 044	00:00:20,000	World	satellite	这小沛可能是徐州的卫星	它可以环绕徐州做圆周运动	在得知袁术发兵前来之后	https://www.bilibili.com/video/BV1dBche3Eur/?t=20
 044	00:00:54,800	World		请吕布发兵相援	来犯小沛不是犯徐州	不对呀	https://www.bilibili.com/video/BV1dBche3Eur/?t=54
 044	00:00:57,600	World		不对呀	那在历史上在小沛确实不属于徐州	咱们之前说过这个问题	https://www.bilibili.com/video/BV1dBche3Eur/?t=57
@@ -510,6 +510,7 @@
 054	00:01:01,600		angle	必是公孙瓒大营	只不过换了个角度拍	我觉得以后我们可以提出一个香炉定律	https://www.bilibili.com/video/BV1o1PdeWEhd/?t=61
 054	00:01:03,400	SpaceTime	incense	只不过换了个角度拍	我觉得以后我们可以提出一个香炉定律	当我们看到桌子左上角有香炉	https://www.bilibili.com/video/BV1o1PdeWEhd/?t=63
 054	00:01:06,000	SpaceTime	corner	我觉得以后我们可以提出一个香炉定律	当我们看到桌子左上角有香炉	基本上就可以直接锁定场景了	https://www.bilibili.com/video/BV1o1PdeWEhd/?t=66
+054	00:01:08,400		incenseScene	当我们看到桌子左上角有香炉	基本上就可以直接锁定场景了	再看到这种台阶式的木地板和两边的烛台	https://www.bilibili.com/video/BV1o1PdeWEhd/?t=68
 054	00:01:10,800		floor	基本上就可以直接锁定场景了	再看到这种台阶式的木地板和两边的烛台	那就百分之百是	https://www.bilibili.com/video/BV1o1PdeWEhd/?t=70
 054	00:01:13,800		certain	再看到这种台阶式的木地板和两边的烛台	那就百分之百是	你看这会儿刘备又不急了	https://www.bilibili.com/video/BV1o1PdeWEhd/?t=73
 054	00:03:07,600	Characters		哦对，我想起来了	新三品布有千里眼	他之前发动过这个技能	https://www.bilibili.com/video/BV1o1PdeWEhd/?t=187
@@ -609,10 +610,12 @@
 066	00:00:14,000	Cycles		成功抢夺了曹操的5万大军	在世界意志的压迫下	一代明主袁术走投无路	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=14
 066	00:01:12,800	Cycles		你说这前一个镜头	曹操还手捧玉玺	后面倒下的时候	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=72
 066	00:01:15,600	Cycles		后面倒下的时候	玉玺莫名其妙就消失了	难道是直接融入了曹操的身体？	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=75
-066	00:03:09,600	Discoveries		估计就16个字儿	胜兵必骄	骄兵必败	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=189
-066	00:03:10,800	Discoveries		胜兵必骄	骄兵必败	败兵必哀	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=190
-066	00:03:12,000	Discoveries		骄兵必败	败兵必哀	哀兵必胜	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=192
-066	00:03:13,000	Discoveries		败兵必哀	哀兵必胜	你等会儿	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=193
+066	00:03:06,600		caoBook	这个我熟	曹操给曹丕的兵书上面	估计就16个字儿	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=186
+066	00:03:08,400		sixteen	曹操给曹丕的兵书上面	估计就16个字儿	胜兵必骄	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=188
+066	00:03:09,600	Discoveries	winProud	估计就16个字儿	胜兵必骄	骄兵必败	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=189
+066	00:03:10,800	Discoveries	proudLoss	胜兵必骄	骄兵必败	败兵必哀	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=190
+066	00:03:12,000	Discoveries	lossSad	骄兵必败	败兵必哀	哀兵必胜	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=192
+066	00:03:13,000	Discoveries	sadWin	败兵必哀	哀兵必胜	你等会儿	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=193
 066	00:03:52,600			虽然前面刘皇叔北海救孔融的戏份完全没拍	但新三国里面人物突然刷新也不是一次两次了	我现在最想知道的就一件事儿	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=232
 066	00:04:12,400	SpaceTime		孔融死后16年，嵇康才生出来	就算新三国时空混乱	你也得混乱得有个度吧	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=252
 066	00:06:10,000	Cycles		增添了9万多的兵马	之前刘备靠心灵控制拐走的不是5万兵马吗	然后根据曹操的说法	https://www.bilibili.com/video/BV1mx9AYcEKf/?t=370
@@ -649,6 +652,8 @@
 070	00:01:09,200	Scenes		在新三国的剧里面出现了	跟长乐宫一样	这个镜头可以用来指代任何一支部队的大营	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=69
 070	00:01:13,600	Narrative	standard	这个镜头可以用来指代任何一支部队的大营	可见，新三国所有军队的大营都是制式的	应该是随身携带	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=73
 070	00:01:16,800		portable	可见，新三国所有军队的大营都是制式的	应该是随身携带	等到需要下营的时候	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=76
+070	00:01:18,200		campNeeded	应该是随身携带	等到需要下营的时候	把它扔出来	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=78
+070	00:01:19,800		campCast	等到需要下营的时候	把它扔出来	就会自动展开成这样一幅场面	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=79
 070	00:01:20,600		deploy	把它扔出来	就会自动展开成这样一幅场面	不是，就算是刘备派你糜芳前来见许攸	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=80
 070	00:11:09,800			咱们很久之前说过	成语穿越的问题	只要不涉及三国时期是不怎么管的	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=669
 070	00:14:30,400	World		按照设定	这个小沛不应该是守卫徐州的屏障吗	为什么小沛只能出现在内战的剧情中呢	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=870
@@ -2567,6 +2572,9 @@
 247	00:11:29,000	Regions		一些有能力的人	对于曹氏兵法是有更深的应用的	一般人，他就只会	https://www.bilibili.com/video/BV1BDfUBUELC/?t=689
 247	00:11:33,800	Discoveries		一般人，他就只会	胜兵必骄，骄兵必败，败兵必哀，哀兵必胜	靠elo机制吃保底	https://www.bilibili.com/video/BV1BDfUBUELC/?t=693
 247	00:11:37,000	Discoveries		胜兵必骄，骄兵必败，败兵必哀，哀兵必胜	靠elo机制吃保底	但曹操他就会用垫子战术	https://www.bilibili.com/video/BV1BDfUBUELC/?t=697
+247	00:11:39,000		cushion	靠elo机制吃保底	但曹操他就会用垫子战术	先小败、再大胜	https://www.bilibili.com/video/BV1BDfUBUELC/?t=699
+247	00:11:41,200		smallLoss	但曹操他就会用垫子战术	先小败、再大胜	而陆逊这边呢	https://www.bilibili.com/video/BV1BDfUBUELC/?t=701
+247	00:11:43,000		luStack	先小败、再大胜	而陆逊这边呢	他可以不立刻触发哀兵必胜	https://www.bilibili.com/video/BV1BDfUBUELC/?t=703
 247	00:11:44,200	Discoveries	postpone	而陆逊这边呢	他可以不立刻触发哀兵必胜	先叠加无数个哀兵	https://www.bilibili.com/video/BV1BDfUBUELC/?t=704
 247	00:11:46,800	Discoveries	stack	他可以不立刻触发哀兵必胜	先叠加无数个哀兵	给刘备那边上无数层骄兵	https://www.bilibili.com/video/BV1BDfUBUELC/?t=706
 247	00:11:49,000	Discoveries	opponent	先叠加无数个哀兵	给刘备那边上无数层骄兵	等到最关键的一战再全部爆发出来	https://www.bilibili.com/video/BV1BDfUBUELC/?t=709
@@ -2901,6 +2909,7 @@
 272	00:00:17,000	Regions		诸葛亮利用瞬间移动	和光学隐身两大能力再次设伏	终于成功将自带剑灵的张合骗入结界之中	https://www.bilibili.com/video/BV1RDQHBEEaH/?t=17
 272	00:01:09,600	Network		但也注定难逃陨落的命运	好家伙，姜维也会瞬间移动是吧	新三国的这个伏兵机制也确实神奇	https://www.bilibili.com/video/BV1RDQHBEEaH/?t=69
 272	00:01:12,400	Regions		好家伙，姜维也会瞬间移动是吧	新三国的这个伏兵机制也确实神奇	很多时候，只要你决定设伏	https://www.bilibili.com/video/BV1RDQHBEEaH/?t=72
+272	00:01:15,200		decideAmbush	新三国的这个伏兵机制也确实神奇	很多时候，只要你决定设伏	i就可以无视距离	https://www.bilibili.com/video/BV1RDQHBEEaH/?t=75
 272	00:01:17,400		ignoreDistance	很多时候，只要你决定设伏	i就可以无视距离	直接移动到敌军前方固定位置	https://www.bilibili.com/video/BV1RDQHBEEaH/?t=77
 272	00:01:18,800		spawnPoint	i就可以无视距离	直接移动到敌军前方固定位置	之前张郃那边都已经往外冲了	https://www.bilibili.com/video/BV1RDQHBEEaH/?t=78
 272	00:04:14,600	Network		虽然这个计谋的运作原理我不太懂	比如，诸葛亮到底是怎么从武都瞬移回来的	姜维又是怎么瞬移到张郃前面的	https://www.bilibili.com/video/BV1RDQHBEEaH/?t=254
@@ -3049,7 +3058,9 @@
 283	00:05:17,000		weak	但是，用人体炼成术练出来的兵力	战力远远无法和蜀军精锐相比	我们要注意啊	https://www.bilibili.com/video/BV1nBdABJEvC/?t=317
 283	00:07:42,600	Conversion		为什么会有这种单位	可能是按人体炼成术的标准算的	意思是30万石军粮能练出十几方兵马	https://www.bilibili.com/video/BV1nBdABJEvC/?t=462
 283	00:08:23,600			虽然我并不觉得新三诸葛亮懂兵法	但他这个理论我还是比较认可的	这其实对你理解新三兵法有很大的帮助	https://www.bilibili.com/video/BV1nBdABJEvC/?t=503
-283	00:08:46,600	Fate		而他们的本质，其实是道	是天意影响世界规则的具象化	你能完美契合天意	https://www.bilibili.com/video/BV1nBdABJEvC/?t=526
+283	00:08:42,400		classicSixteen	都是我们通过漫长时间总结出来的各种规律	比如我们的经典16字兵法	而他们的本质，其实是道	https://www.bilibili.com/video/BV1nBdABJEvC/?t=522
+283	00:08:44,400		dao	比如我们的经典16字兵法	而他们的本质，其实是道	是天意影响世界规则的具象化	https://www.bilibili.com/video/BV1nBdABJEvC/?t=524
+283	00:08:46,600	Fate	daoWorld	而他们的本质，其实是道	是天意影响世界规则的具象化	你能完美契合天意	https://www.bilibili.com/video/BV1nBdABJEvC/?t=526
 283	00:08:49,200	Fate		是天意影响世界规则的具象化	你能完美契合天意	自然就能熟练运用新三兵法	https://www.bilibili.com/video/BV1nBdABJEvC/?t=529
 283	00:11:00,200	Regions		善战者能将千军万马藏于无形	司马懿没开着光学隐身来	说明他是故意大张旗鼓	https://www.bilibili.com/video/BV1nBdABJEvC/?t=660
 283	00:13:36,800	Casting		我觉得大概率是	唐小虎与刘封先后登场	不知道是不是从这个时候开始	https://www.bilibili.com/video/BV1nBdABJEvC/?t=816
