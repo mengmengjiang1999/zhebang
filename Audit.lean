@@ -196,3 +196,8 @@ open Zhebang
 #print axioms Casting.keepsJob
 #print axioms Casting.tangCareer
 #print axioms Casting.distinctPromotions
+#print axioms Pace.scale
+#print axioms Pace.rates
+#print axioms Pace.beyondJing
+#print axioms Pace.nightRange
+#print axioms Pace.separate

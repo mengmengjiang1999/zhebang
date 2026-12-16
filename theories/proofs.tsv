@@ -111,6 +111,11 @@ Network.groupSpawn	Network.lean	53
 Network.fasterAtNight	Network.lean	61
 Network.localOnly	Network.lean	66
 Network.preserves	Network.lean	75
+Pace.scale	Pace.lean	11
+Pace.rates	Pace.lean	15
+Pace.beyondJing	Pace.lean	23
+Pace.nightRange	Pace.lean	30
+Pace.separate	Pace.lean	43
 People.sourceExists	Person.lean	37
 People.originalOnly	Person.lean	42
 People.symmetric	Person.lean	55

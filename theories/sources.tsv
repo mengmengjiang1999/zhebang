@@ -67,6 +67,8 @@ convergence	Signals	063	00:17:48,600	折棒	因为天意代表着世界收束之
 thunder	Signals	063	00:18:00,400	折棒	这道雷声应该是天意在提醒他	https://www.bilibili.com/video/BV1PSPFe5EzT/?t=1080
 half	Conversion	064	00:06:30,200	折棒	这荀彧在忠臣阵营才待了半集	https://www.bilibili.com/video/BV12KADeQEhN/?t=390
 back	Conversion	064	00:06:32,600	折棒	这又跳回来了	https://www.bilibili.com/video/BV12KADeQEhN/?t=392
+slowExample	Pace	064	00:15:26,200	折棒	哎呦，每关才行军150里啊	https://www.bilibili.com/video/BV12KADeQEhN/?t=926
+turtle	Pace	064	00:15:32,000	折棒	这个就是龟速啊	https://www.bilibili.com/video/BV12KADeQEhN/?t=932
 night	Narrative	068	00:00:48,600	折棒	由于新三国按照设定不能星夜处死人	https://www.bilibili.com/video/BV1bT9BYcEFz/?t=48
 travel	Narrative	068	00:00:52,000	折棒	只能星夜赶路	https://www.bilibili.com/video/BV1bT9BYcEFz/?t=52
 dawn	Narrative	068	00:00:53,400	折棒	董承下令将人天明处死	https://www.bilibili.com/video/BV1bT9BYcEFz/?t=53
@@ -75,6 +77,7 @@ portable	Narrative	070	00:01:16,800	折棒	应该是随身携带	https://www.bil
 deploy	Narrative	070	00:01:20,600	折棒	就会自动展开成这样一幅场面	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=80
 xuzhou	Regions	071	00:06:39,200	折棒	刘备只要在徐州城里，就是天下无敌的	https://www.bilibili.com/video/BV1UmRYYHEth/?t=399
 outsideCity	Regions	071	00:06:42,200	折棒	必须被引出城才能被消灭	https://www.bilibili.com/video/BV1UmRYYHEth/?t=402
+shortTrip	Pace	071	00:14:30,600	折棒	250里连一天都不需要	https://www.bilibili.com/video/BV1UmRYYHEth/?t=870
 wine	Narrative	072	00:16:53,400	折棒	新三国只要一提起酒	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=1013
 forget	Narrative	072	00:16:55,200	折棒	那么立马什么事都能放在脑后	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=1015
 auto	Claims	075	00:02:22,000	折棒	糜芳这设置了自动跟随吗	https://www.bilibili.com/video/BV1osXTYWE2h/?t=142
@@ -104,6 +107,10 @@ destined	Signals	095	00:11:19,200	折棒	一定会被天意扭转成应有的样
 weather	Abilities	096	00:18:56,400	折棒	我觉得你徐庶这天气预报的能力	https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1136
 weatherCompare	Abilities	096	00:18:59,200	折棒	比诸葛孔明厉害多了	https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1139
 extra	Narrative	106	00:01:14,000	折棒	有的候一集就能在三个阵营之间反复横跳啊	https://www.bilibili.com/video/BV1DsJGzpEdp/?t=74
+caoSpeed	Pace	108	00:01:26,400	折棒	这曹操可以做到一日行军500里	https://www.bilibili.com/video/BV1WkJWz6ENa/?t=86
+notElite	Pace	108	00:01:29,600	折棒	而且不是虎豹骑	https://www.bilibili.com/video/BV1WkJWz6ENa/?t=89
+commonUnit	Pace	108	00:01:31,200	折棒	就是他最普通的那支部队	https://www.bilibili.com/video/BV1WkJWz6ENa/?t=91
+speedPortal	Pace	108	00:01:34,600	折棒	开个传送门直接能从徐州瞬移回兖州	https://www.bilibili.com/video/BV1WkJWz6ENa/?t=94
 eight	Echoes	110	00:06:48,600	折棒	被整体向后移动了8到9年	https://www.bilibili.com/video/BV1a1jSzXEag/?t=408
 guarantee	Settlement	111	00:00:13,400	折棒	已经触发了保底机制	https://www.bilibili.com/video/BV1ctjBziEV1/?t=13
 truth	Narrative	111	00:00:27,200	折棒	双方犹如身处诚实大厅	https://www.bilibili.com/video/BV1ctjBziEV1/?t=27
@@ -130,6 +137,8 @@ date	Echoes	129	00:08:55,800	折棒	江东的公元208年	https://www.bilibili.c
 equiv	Echoes	129	00:08:58,000	折棒	差不多相当于真实时间线的公元200年	https://www.bilibili.com/video/BV1vt3gzPEAv/?t=538
 smell	Scenes	131	00:06:11,200	折棒	曹操的这个嗅觉灵敏度好像是概念级的	https://www.bilibili.com/video/BV13G3CzWEvx/?t=371
 truthBySmell	Scenes	131	00:06:14,600	折棒	他能闻出情报的真假	https://www.bilibili.com/video/BV13G3CzWEvx/?t=374
+marchBase	Pace	131	00:14:26,000	折棒	吕行300里	https://www.bilibili.com/video/BV13G3CzWEvx/?t=866
+normalPace	Pace	131	00:14:27,400	折棒	嗯，这个属于是新三国的基础行军速度啊	https://www.bilibili.com/video/BV13G3CzWEvx/?t=867
 dayThree	Settlement	134	00:03:12,800	折棒	事不过三，第三天就到目的地了	https://www.bilibili.com/video/BV1fUuAzUECo/?t=192
 third	Settlement	134	00:03:20,200	折棒	事不过三，第三天就该攻下来了	https://www.bilibili.com/video/BV1fUuAzUECo/?t=200
 threeDays	Conversion	138	00:04:42,200	折棒	第三天后就做不了曹冲的师傅了	https://www.bilibili.com/video/BV1xug7ziEEt/?t=282
@@ -157,8 +166,8 @@ ha	Characters	151	00:05:59,000	折棒	不得不说，哈哈确实是黄忠的被
 hasName	Casting	153	00:05:54,800	折棒	也是当上有名有姓的人物了	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=354
 liuXian	Casting	153	00:05:57,000	折棒	而且龙套哥出场演的是刘贤	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=357
 jiangQin	Casting	153	00:05:59,800	折棒	唐小虎演的是蒋钦	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=359
-starlight	Network	153	00:21:20,000	折棒	星夜赶路是有加成的	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1280
-daylight	Network	153	00:21:22,200	折棒	而相对应的白天行动可能会有诸多限制	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1282
+starlight	Network,Pace	153	00:21:20,000	折棒	星夜赶路是有加成的	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1280
+daylight	Network,Pace	153	00:21:22,200	折棒	而相对应的白天行动可能会有诸多限制	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1282
 pair	Discoveries	155	00:19:22,200	折棒	凡两人密谈则必被窃听	https://www.bilibili.com/video/BV1EPeHzfE3E/?t=1162
 lag	Echoes	156	00:03:15,400	折棒	他们的时间线和世界其他地方要差了七八年	https://www.bilibili.com/video/BV1LtvPzVEwY/?t=195
 earlyLink	Providence	157	00:00:46,000	折棒	然后触发灵魂锁链带死关张	https://www.bilibili.com/video/BV1duh2zDEwM/?t=46
@@ -202,7 +211,7 @@ anywhere	Network	182	00:10:02,400	折棒	不然怎么能做到想去哪儿就去
 xuGate	World	183	00:00:08,800	折棒	星夜走传送门，经新三国国道来到许昌	https://www.bilibili.com/video/BV1YSsNzDE6C/?t=8
 exclusive	Narrative	183	00:06:31,000	折棒	他好像是梦中杀人事件的专属触发者	https://www.bilibili.com/video/BV1YSsNzDE6C/?t=391
 drunk	Scenes	185	00:09:52,400	折棒	咋的，曹植一直醉酒无法选中吗？	https://www.bilibili.com/video/BV18Vs5zTEWz/?t=592
-nightBonus	Network	186	00:16:59,800	折棒	星夜有额外加成	https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1019
+nightBonus	Network,Pace	186	00:16:59,800	折棒	星夜有额外加成	https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1019
 chuJump	Abilities	187	00:00:18,200	折棒	许褚一个飞雷神闪现到曹操面前	https://www.bilibili.com/video/BV1cGsSzdEfi/?t=18
 maChao	Abilities	188	00:08:24,000	折棒	马超的神智就被天意侵蚀了	https://www.bilibili.com/video/BV1AfypBEEpR/?t=504
 point	Network	191	00:07:14,200	折棒	因为新三国国道本身就是传送点	https://www.bilibili.com/video/BV13s1nBdEgJ/?t=434
@@ -304,8 +313,8 @@ connected	Network	231	00:09:33,600	折棒	我们知道，新三国道连接着�
 oneWay	Discoveries	231	00:09:40,000	折棒	但是很多传送门是单向的，有去无回	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=580
 bonus	Discoveries	231	00:09:49,800	折棒	就能给军队提供每日百里的移速加持	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=589
 increment	Discoveries	231	00:09:53,200	折棒	这里的日行百里指的是提升幅度	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=593
-base	Discoveries	231	00:09:55,800	折棒	比如基础速度是日行300里	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=595
-boost	Discoveries	231	00:09:58,200	折棒	有了荆州就能日行400里	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=598
+base	Discoveries,Pace	231	00:09:55,800	折棒	比如基础速度是日行300里	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=595
+boost	Discoveries,Pace	231	00:09:58,200	折棒	有了荆州就能日行400里	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=598
 currency	Claims	232	00:14:47,200	折棒	那么，根据天子贬值论可知	https://www.bilibili.com/video/BV17vztB6EAF/?t=887
 value	Claims	232	00:14:49,800	折棒	称帝的人越多，天子越不值钱	https://www.bilibili.com/video/BV17vztB6EAF/?t=889
 inflation	Claims	232	00:15:01,000	折棒	这样才能天子超发，通货膨胀	https://www.bilibili.com/video/BV17vztB6EAF/?t=901
