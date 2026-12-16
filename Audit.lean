@@ -180,3 +180,10 @@ open Zhebang
 #print axioms ThreeGuan.compatible
 #print axioms People.sourceExists
 #print axioms People.originalOnly
+#print axioms Cast.identityAgrees
+#print axioms Cast.namedReturn
+#print axioms Cast.xunFinal
+#print axioms Cast.noTransfer
+#print axioms Cast.fourGovernors
+#print axioms Cast.actorLinks
+#print axioms Cast.audienceOnly

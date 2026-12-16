@@ -2,6 +2,14 @@ import Std
 namespace Zhebang.People
 
 -- 期号按语料目录排序。记录的是提及，不是剧中出场、生卒或真实身份。
+inductive Kind | observation | theory | conjecture | audience deriving DecidableEq
+
+structure Claim where
+  kind : Kind
+  anchor : String
+  episode : String
+  summary : String
+
 structure Profile where
   name : String
   forms : List String
@@ -12,6 +20,7 @@ structure Profile where
   lastEpisode : String
   sampleEpisode : String
   sampleTime : String
+  claims : List Claim
   supported : 0 < episodes ∧ episodes ≤ commentary + dialogue
 
 def MentionedByAuthor (p : Profile) := 0 < p.commentary
