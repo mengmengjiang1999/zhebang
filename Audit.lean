@@ -123,3 +123,10 @@ open Zhebang
 #print axioms Characters.noConstant
 #print axioms Characters.addsLayer
 #print axioms Characters.partialShield
+#print axioms Signals.defiance
+#print axioms Signals.deviation
+#print axioms Signals.stops
+#print axioms Signals.limited
+#print axioms Signals.temporary
+#print axioms Signals.independent
+#print axioms Signals.notEvidence
