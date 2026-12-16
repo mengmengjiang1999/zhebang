@@ -8,6 +8,12 @@
 
 [分批理论目录](#后续分批建模) · [分期覆盖](theories/coverage.tsv) · [候选与上下文](theories/candidates.tsv) · [正式引用与视频定位](theories/sources.tsv) · [定理索引](theories/proofs.tsv)
 
+## 折棒原理论库
+
+[按主题读折棒原话](theories/README.md) · [按名称、期号和蓝字检索](theories/originals.tsv)
+
+想知道折棒究竟怎么说，可以从[小沛环徐州运动](theories/README.md#小沛环徐州运动)、[曹氏兵法与胜负](theories/README.md#曹氏兵法与胜负)、[荀彧忠臣反贼横跳](theories/README.md#荀彧忠臣反贼横跳)读起。标题方便检索，正文只摘蓝字。每句都有视频定位。原理论独立收录，无需先做 Lean 建模。
+
 ## 新三国梗库
 
 [浏览梗库](memes/README.md) · [查台词与折棒点评](memes/index.tsv) · [查跨期复用](memes/reuses.tsv)
@@ -106,11 +112,14 @@ lake build
 lake env lean Audit.lean
 python3 scripts/check.py
 python3 scripts/check_evidence.py
+python3 scripts/originals.py --check
 python3 scripts/screen.py --check
 python3 scripts/people.py --check
 ```
 
 [证明依赖清单](Audit.lean)逐条输出定理所用的公理。[字幕核对脚本](scripts/check_evidence.py)按期号、来源、时间和原文核对所有引用点。它能发现字幕修订造成的引用变化。将台词解释成数学前提这一步仍需人工判断。
+
+补录原理论时，在 `theories/originals.tsv` 逐行填写主题、检索名、期号、开始时间和折棒蓝字，运行 `python3 scripts/originals.py` 核对原文并生成阅读页。
 
 更新字幕或 Lean 后，运行 `python3 scripts/screen.py` 重建 `theories/` 下四张表。加 `--check` 仅检查差异。它还核对扫描范围、引用标记唯一性与审计清单中的定理名。定理索引指向源码行，打开同一段注释中的英文标记即可在正式引用表找到原文和视频链接。
 
