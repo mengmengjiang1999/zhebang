@@ -29,3 +29,9 @@ open Zhebang
 #print axioms Discoveries.noFixedReply
 #print axioms Discoveries.eloImpliesLimit
 #print axioms Discoveries.limitAllowsThree
+#print axioms SpaceTime.diverge
+#print axioms SpaceTime.intervention
+#print axioms SpaceTime.unequalAfter
+#print axioms SpaceTime.weiCycle
+#print axioms SpaceTime.fixedExcludesBusy
+#print axioms SpaceTime.reuse
