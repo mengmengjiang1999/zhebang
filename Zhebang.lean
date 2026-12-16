@@ -26,3 +26,4 @@ import Zhebang.Pace
 import Zhebang.Readings
 import Zhebang.Atlas
 import Zhebang.Doctrine
+import Zhebang.Ensemble
