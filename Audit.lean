@@ -163,3 +163,12 @@ open Zhebang
 #print axioms Assembly.oneHan
 #print axioms Assembly.notMember
 #print axioms Assembly.globalImpossible
+#print axioms Scenes.ambiguous
+#print axioms Scenes.hiddenLoad
+#print axioms Scenes.soberScene
+#print axioms Scenes.secondPhase
+#print axioms Scenes.sameTone
+#print axioms Scenes.jump
+#print axioms Scenes.omitted
+#print axioms Scenes.indistinguishable
+#print axioms Scenes.songAtCut

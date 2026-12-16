@@ -33,7 +33,7 @@ theorem oneHan {han i j} (h : UniqueHan han) (a : han i) (b : han j) : i = j := 
   obtain ⟨_,only⟩ := h
   exact ((only i).mp a).trans ((only j).mp b).symm
 
--- #rebels 007 1108 #alliance 011 0411 #everyone 047 0941 #lock
+-- #rebels 007 1108 #alliance 011 0411 #allRebels 047 0941 #lock
 -- 将会盟上的“反贼”标签限制在成员和剧情时段内。全员全时段的强读法会与荀彧定格冲突。
 def League (member : Nat → Prop) (role : Nat → XunYu.Role) :=
   ∀ i, member i → role i = .rebel
