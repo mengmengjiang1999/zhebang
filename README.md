@@ -8,6 +8,12 @@
 
 [分批理论目录](#后续分批建模) · [分期覆盖](theories/coverage.tsv) · [候选与上下文](theories/candidates.tsv) · [正式引用与视频定位](theories/sources.tsv) · [定理索引](theories/proofs.tsv)
 
+## 新三国梗库
+
+[浏览梗库](memes/README.md) · [查台词与折棒点评](memes/index.tsv) · [查跨期复用](memes/reuses.tsv)
+
+“是啊，吃什么”“龙虎英雄傲苍穹”“接着奏乐，接着舞”都可以从这里查。梗库单独记录原片白字、折棒蓝字、梗点和视频时间，不计入 Lean 定理。
+
 ## 参与项目
 
 打开[任务认领与模型复核看板](https://github.com/users/mengmengjiang1999/projects/3/views/1)，选择待认领或待复核的任务，在对应 Issue 下留言说明范围。可以按任务类型（Track）、理论主题（Department）和所需技能（Skill Track）筛选。字幕考据可以直接在 Issue 中提交期号、时间点和原文。修改代码请关联 PR 并附验证结果。
