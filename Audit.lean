@@ -115,3 +115,11 @@ open Zhebang
 #print axioms Echoes.saturation
 #print axioms Echoes.noFreeRevival
 #print axioms Echoes.twoVisits
+#print axioms Characters.shared
+#print axioms Characters.supporting
+#print axioms Characters.blocked
+#print axioms Characters.noChorus
+#print axioms Characters.unequal
+#print axioms Characters.noConstant
+#print axioms Characters.addsLayer
+#print axioms Characters.partialShield

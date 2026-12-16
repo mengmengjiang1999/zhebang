@@ -12,3 +12,4 @@ import Zhebang.Settlement
 import Zhebang.Network
 import Zhebang.Providence
 import Zhebang.Echoes
+import Zhebang.Characters
