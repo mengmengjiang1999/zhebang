@@ -140,3 +140,12 @@ open Zhebang
 #print axioms Claims.flagStops
 #print axioms Claims.singleCity
 #print axioms Claims.highOnly
+#print axioms Traits.splitCost
+#print axioms Traits.substitute
+#print axioms Traits.abnormal
+#print axioms Traits.recovered
+#print axioms Traits.sealEffects
+#print axioms Traits.causeAmbiguous
+#print axioms Traits.stillInstalled
+#print axioms Traits.distinct
+#print axioms Traits.unchangedAbsence
