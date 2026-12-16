@@ -17,3 +17,4 @@ import Zhebang.Signals
 import Zhebang.Claims
 import Zhebang.Traits
 import Zhebang.Relics
+import Zhebang.Assembly

@@ -157,3 +157,9 @@ open Zhebang
 #print axioms Relics.beforeEnd
 #print axioms Relics.unification
 #print axioms Relics.intervened
+#print axioms Assembly.deficit
+#print axioms Assembly.exactlyTwo
+#print axioms Assembly.examples
+#print axioms Assembly.oneHan
+#print axioms Assembly.notMember
+#print axioms Assembly.globalImpossible
