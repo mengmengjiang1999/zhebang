@@ -95,3 +95,12 @@ open Zhebang
 #print axioms Network.fasterAtNight
 #print axioms Network.localOnly
 #print axioms Network.preserves
+#print axioms Providence.fixedResult
+#print axioms Providence.omitted
+#print axioms Providence.noAmbition
+#print axioms Providence.finiteUses
+#print axioms Providence.remaining
+#print axioms Providence.selective
+#print axioms Providence.delayed
+#print axioms Providence.separateTimes
+#print axioms Providence.expires
