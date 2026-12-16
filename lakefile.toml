@@ -1,0 +1,6 @@
+name = "zhebang"
+version = "0.1.0"
+defaultTargets = ["Zhebang"]
+
+[[lean_lib]]
+name = "Zhebang"
