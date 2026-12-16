@@ -104,3 +104,14 @@ open Zhebang
 #print axioms Providence.delayed
 #print axioms Providence.separateTimes
 #print axioms Providence.expires
+#print axioms Echoes.overlap
+#print axioms Echoes.calibration
+#print axioms Echoes.noReturn
+#print axioms Echoes.sixYears
+#print axioms Echoes.distinct
+#print axioms Echoes.notSufficient
+#print axioms Echoes.divergence
+#print axioms Echoes.noBreak
+#print axioms Echoes.saturation
+#print axioms Echoes.noFreeRevival
+#print axioms Echoes.twoVisits
