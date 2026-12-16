@@ -47,6 +47,28 @@ def locate(rows, at, white, blue):
     return [x[1] for x in take], min(choices('折棒', blue), key=lambda x: x[2])[1]
 
 
+def commentary(rows, anchor, note):
+    """Check attributed quotations against consecutive commentary cues."""
+    marker = '折棒：“'
+    if marker not in note:
+        return anchor[5]
+    quote = note.split(marker, 1)[1]
+    target = re.sub(r'[^\w]', '', quote)
+    if not quote.endswith('”') or not target:
+        raise ValueError(f'折棒引语格式错误：{note}')
+    parts = []
+    for i in range(rows.index(anchor), len(rows)):
+        if rows[i][3] != '折棒':
+            continue
+        parts.append(rows[i][5])
+        found = re.sub(r'[^\w]', '', ''.join(parts))
+        if found == target:
+            return ' / '.join(parts)
+        if not target.startswith(found):
+            break
+    raise ValueError(f'{anchor[0]} {anchor[1]} 折棒引语与连续蓝字不符：{quote}')
+
+
 def catalogue(index):
     out = ['# 新三国梗库 · 分期目录', '',
            f'共 {len(index)-1} 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。',
@@ -79,7 +101,7 @@ def build():
         lines, b = locate(episodes[ep], at, white, blue)
         used.add((ep, b[1], b[3]))
         w = lines[0] if lines else None
-        index.append([name,tags,ep,' / '.join(r[1] for r in lines) or '—',' / '.join(r[5] for r in lines) or '—',b[1],b[5],note,w[6] if w else '—',b[6]])
+        index.append([name,tags,ep,' / '.join(r[1] for r in lines) or '—',' / '.join(r[5] for r in lines) or '—',b[1],commentary(episodes[ep], b, note),note,w[6] if w else '—',b[6]])
     # Short or generic lines are candidates only. Keep the track and link for review.
     phrases = {}
     for name, _, _, _, white, _, _ in read(DB/'entries.tsv'):
