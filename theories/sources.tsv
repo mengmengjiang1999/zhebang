@@ -82,6 +82,7 @@ last	Claims	076	00:00:11,600	折棒	只要有人提出新的意见	https://www.b
 adopt	Claims	076	00:00:13,400	折棒	他就会立马欣然采纳	https://www.bilibili.com/video/BV1v9QfYaEad/?t=13
 discard	Claims	076	00:00:15,200	折棒	直接舍弃掉旧的方案	https://www.bilibili.com/video/BV1v9QfYaEad/?t=15
 lastTalk	Claims	076	00:00:18,800	折棒	让刘备最后和袁绍交谈	https://www.bilibili.com/video/BV1v9QfYaEad/?t=18
+knownPair	ThreeGuan	080	00:06:01,800	折棒	大部分时候是周仓和孙乾变身的	https://www.bilibili.com/video/BV11FZVYYE1n/?t=361
 seamless	Narrative	081	00:02:58,200	折棒	新三国经典特性对话永远无缝衔接	https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=178
 arrival	Narrative	081	00:03:05,400	折棒	他就正好来了	https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=185
 firstLaw	Discoveries	086	00:05:14,200	折棒	新三第一定律是败兵必哀	https://www.bilibili.com/video/BV1XadxYGEpB/?t=314
@@ -202,6 +203,7 @@ endRoad	Fate	203	00:20:42,200	折棒	或者他走到末路的时候	https://www.
 sense	Fate	203	00:20:44,200	折棒	他对于天意的感知力就会急剧上升	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=1244
 wildAura	Traits	204	00:01:10,400	折棒	是西凉军自带野性的呼唤光环是吗	https://www.bilibili.com/video/BV1fqSzBPEj1/?t=70
 patch	Traits	204	00:01:13,600	折棒	只要进入西凉军，立马卸载汉化补丁	https://www.bilibili.com/video/BV1fqSzBPEj1/?t=73
+oneCivil	ThreeGuan	206	00:16:49,400	折棒	文戏时刻只能有一个关羽	https://www.bilibili.com/video/BV1uk2vBeESw/?t=1009
 crowd	Fate	206	00:19:42,400	折棒	大庭广众之下密谋	https://www.bilibili.com/video/BV1uk2vBeESw/?t=1182
 silent	Fate	206	00:19:44,200	折棒	反正大家都听不见	https://www.bilibili.com/video/BV1uk2vBeESw/?t=1184
 watch	Providence	206	00:21:30,800	折棒	硬扛天意侵蚀观测天意是要付出巨大代价的	https://www.bilibili.com/video/BV1uk2vBeESw/?t=1290
@@ -236,12 +238,16 @@ fourth	Regions,Settlement	218	00:09:15,800	折棒	事不过三，第四次一定
 standIn	Characters	219	00:04:04,000	折棒	所以只好拉上其他人来临时变身一下关羽	https://www.bilibili.com/video/BV1E3veB2EKs/?t=244
 uncertain	Characters	219	00:04:09,400	折棒	不知道是哪一位上阵变身了	https://www.bilibili.com/video/BV1E3veB2EKs/?t=249
 risk	Fate	219	00:11:47,000	折棒	被天意侵蚀的可能性会大大增加	https://www.bilibili.com/video/BV1E3veB2EKs/?t=707
-rare	Traits	219	00:12:00,800	折棒	是他来现场的时间实在犬少了	https://www.bilibili.com/video/BV1E3veB2EKs/?t=720
-burden	Traits	219	00:12:03,200	折棒	所以寿命折损都被孙乾、周仓他们承担了	https://www.bilibili.com/video/BV1E3veB2EKs/?t=723
+rare	ThreeGuan,Traits	219	00:12:00,800	折棒	是他来现场的时间实在犬少了	https://www.bilibili.com/video/BV1E3veB2EKs/?t=720
+burden	ThreeGuan,Traits	219	00:12:03,200	折棒	所以寿命折损都被孙乾、周仓他们承担了	https://www.bilibili.com/video/BV1E3veB2EKs/?t=723
 double	Characters	220	00:05:03,000	折棒	导致周仓这边得被迫双开	https://www.bilibili.com/video/BV1QRvDBnE4i/?t=303
 accounts	Characters	220	00:05:05,400	折棒	一个人玩俩号	https://www.bilibili.com/video/BV1QRvDBnE4i/?t=305
 token	Characters	220	00:05:09,200	折棒	周仓拿不到变身器	https://www.bilibili.com/video/BV1QRvDBnE4i/?t=309
 reconnect	Characters	220	00:05:14,000	折棒	关羽才能重新上号	https://www.bilibili.com/video/BV1QRvDBnE4i/?t=314
+twoForms	ThreeGuan	221	00:08:57,000	折棒	他还有文关羽孙乾、武关羽周仓这两大化身	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=537
+beforeExit	ThreeGuan	221	00:09:04,000	折棒	在真正下线之前	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=544
+recallBoth	ThreeGuan	221	00:09:05,800	折棒	他要把两具分身召唤回来	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=545
+mergeGuan	ThreeGuan	221	00:09:08,000	折棒	三羽合一	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=548
 secondPhase	Scenes	225	00:19:05,600	折棒	触发二阶段了这是	https://www.bilibili.com/video/BV1gQ6oBjETp/?t=1145
 wineInsult	Scenes	225	00:19:14,200	折棒	一旦你侮辱了他的酒	https://www.bilibili.com/video/BV1gQ6oBjETp/?t=1154
 burst	Scenes	225	00:19:15,600	折棒	他就会毫无征兆的爆发	https://www.bilibili.com/video/BV1gQ6oBjETp/?t=1155
@@ -481,6 +487,9 @@ spoken	Cycles	re04	00:11:16,800	折棒	必须说出口才能生效	https://www.b
 ritual	Cycles	re04	00:11:21,200	折棒	其实就是一个灵魂锁链降临的仪式	https://www.bilibili.com/video/BV1GVVY6SEBh/?t=681
 cricket	Signals	re04	00:13:13,600	折棒	陈宫必然是有和蛐蛐儿心灵相通的能力	https://www.bilibili.com/video/BV1GVVY6SEBh/?t=793
 insect	Signals	re04	00:13:16,800	折棒	能派蛐蛐儿探查情报	https://www.bilibili.com/video/BV1GVVY6SEBh/?t=796
+otherForm	ThreeGuan	re07	00:11:40,400	折棒	这个关羽是另外一位化身啊	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=700
+notCivil	ThreeGuan	re07	00:11:43,400	折棒	既不是文关羽孙乾	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=703
+notMartial	ThreeGuan	re07	00:11:45,000	折棒	也不是武关羽周仓	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=705
 chorus	Discoveries	re08	00:00:48,400	折棒	新三国的经典群众附和机制	https://www.bilibili.com/video/BV1MUnP6UEWt/?t=48
 opinion	Discoveries	re08	00:00:56,200	折棒	不管谁发表什么意见	https://www.bilibili.com/video/BV1MUnP6UEWt/?t=56
 agree	Discoveries	re08	00:00:57,800	折棒	啊对对对就行了	https://www.bilibili.com/video/BV1MUnP6UEWt/?t=57

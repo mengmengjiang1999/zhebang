@@ -172,3 +172,9 @@ open Zhebang
 #print axioms Scenes.omitted
 #print axioms Scenes.indistinguishable
 #print axioms Scenes.songAtCut
+#print axioms ThreeGuan.twoRegular
+#print axioms ThreeGuan.exclusive
+#print axioms ThreeGuan.needBoth
+#print axioms ThreeGuan.temporaryOptional
+#print axioms ThreeGuan.accounted
+#print axioms ThreeGuan.compatible

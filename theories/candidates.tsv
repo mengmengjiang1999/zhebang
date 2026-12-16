@@ -713,7 +713,7 @@
 079	00:03:08,400	Regions		而关羽现在这不就跑来洛阳关了吗	在这个地形刷新这波野生中立伏兵不是很合理吗	孟坦韩福这俩人	https://www.bilibili.com/video/BV1cMotYhETx/?t=188
 079	00:03:13,600			孟坦韩福这俩人	应该就是巧妙利用了这个地形机制	这关羽真是闪避拉满了	https://www.bilibili.com/video/BV1cMotYhETx/?t=193
 080	00:00:06,800			上回说到，在攻略大神孙乾的指导下	关羽巧妙利用游戏机制	开启了邪道速通法	https://www.bilibili.com/video/BV11FZVYYE1n/?t=6
-080	00:06:01,800	Characters		新三国里面的关羽	大部分时候是周仓和孙乾变身的	而周仓去变身关羽的时候	https://www.bilibili.com/video/BV11FZVYYE1n/?t=361
+080	00:06:01,800	Characters	knownPair	新三国里面的关羽	大部分时候是周仓和孙乾变身的	而周仓去变身关羽的时候	https://www.bilibili.com/video/BV11FZVYYE1n/?t=361
 080	00:06:05,000	Characters		大部分时候是周仓和孙乾变身的	而周仓去变身关羽的时候	大部分时候于老师的本尊是不在现场的。	https://www.bilibili.com/video/BV11FZVYYE1n/?t=365
 080	00:07:53,800	World,Network		这镜头，这不是关羽刚离开曹操	走在新三国国道上的镜头吗	sv这又是你从哪听到的情报	https://www.bilibili.com/video/BV11FZVYYE1n/?t=473
 080	00:13:05,800			那之前不就除了周仓之外	还刷新出来一堆自称天公将军张角的强盗吗	一会儿把你嫂嫂劫走了我看你咋整	https://www.bilibili.com/video/BV11FZVYYE1n/?t=785
@@ -1803,6 +1803,7 @@
 206	00:07:53,000	Fate		这前两集，吕蒙都已经被授任江东副都督了	考虑到江东大都督就是江东之主	所以吕蒙现在已经是一人之下、万人之上	https://www.bilibili.com/video/BV1uk2vBeESw/?t=473
 206	00:16:38,400	Characters		这个青龙偃月刀呢	他应该是关羽变身器	周仓把刃往这一杵	https://www.bilibili.com/video/BV1uk2vBeESw/?t=998
 206	00:16:42,200	Characters		周仓把刃往这一杵	这是准备变身了	结果关羽一看急眼了	https://www.bilibili.com/video/BV1uk2vBeESw/?t=1002
+206	00:16:49,400		oneCivil	这关羽到底你是主还是我是主	文戏时刻只能有一个关羽	一把把变身器薅过来	https://www.bilibili.com/video/BV1uk2vBeESw/?t=1009
 206	00:16:51,800	Characters		文戏时刻只能有一个关羽	一把把变身器薅过来	这逼还得我来装	https://www.bilibili.com/video/BV1uk2vBeESw/?t=1011
 206	00:19:40,800			还得他亲自出手救关羽一命	新三经典机制	大庭广众之下密谋	https://www.bilibili.com/video/BV1uk2vBeESw/?t=1180
 206	00:19:42,400	Discoveries	crowd	新三经典机制	大庭广众之下密谋	反正大家都听不见	https://www.bilibili.com/video/BV1uk2vBeESw/?t=1182
@@ -2034,6 +2035,10 @@
 221	00:05:56,400	Fate		自打赤壁之战后	江东之主就变成了轮换制	从此，孙权每天都在想	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=356
 221	00:06:14,400	Fate		这才能真正让规则生效，解除制约	拿回江东之主的权限	当然，孙权毒杀吕蒙这事儿实在是太野了	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=374
 221	00:07:41,600	Discoveries,Providence		这好像也不值得奇怪	我推测这应该代表着灵魂锁链触发了	关羽你说你走就走吧	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=461
+221	00:08:57,000		twoForms	除了他本体之外	他还有文关羽孙乾、武关羽周仓这两大化身	所以关羽要走	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=537
+221	00:09:04,000		beforeExit	他也不是一个人走	在真正下线之前	他要把两具分身召唤回来	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=544
+221	00:09:05,800		recallBoth	在真正下线之前	他要把两具分身召唤回来	三羽合一	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=545
+221	00:09:08,000		mergeGuan	他要把两具分身召唤回来	三羽合一	保证自己能以一个最完满的状态进入地府	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=548
 221	00:10:03,600	Characters		表现的甚至像是关羽进门换了个装	变身成诸葛亮走出来了	刘备这第一个快进来	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=603
 221	00:13:44,400	Settlement		早知如此，投靠魏国又如何？	新三刘封、孟达都直接让廖化生死不明了	投靠魏国真不奇怪吧	https://www.bilibili.com/video/BV1yhiiBeEgM/?t=824
 222	00:00:09,000	Fate,Providence		陆逊为了保住自己的小命	决定撤销大都督这个持续受天意侵蚀的职位	孙权也终于能如愿以偿	https://www.bilibili.com/video/BV1r5iZBREkg/?t=9
@@ -3239,6 +3244,9 @@ re07	00:08:40,000	Cycles		刘关张一路跑过来这地儿还是新三国道啊
 re07	00:08:42,400	World,Network		咱们一周目的时候还是太浅薄了	虽然知道有新三国道	但是对新三国道的认知不够广泛	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=522
 re07	00:08:44,400	World,Network		虽然知道有新三国道	但是对新三国道的认知不够广泛	这是咱们第一次发现关羽是替身	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=524
 re07	00:09:39,800	Discoveries,Cycles,Providence		就瞬间全消失不见了	这是排除掉灵魂锁链咒文之外	新三国张飞的第一句正式台词	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=579
+re07	00:11:40,400		otherForm	从这一帧来看的话	这个关羽是另外一位化身啊	既不是文关羽孙乾	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=700
+re07	00:11:43,400		notCivil	这个关羽是另外一位化身啊	既不是文关羽孙乾	也不是武关羽周仓	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=703
+re07	00:11:45,000		notMartial	既不是文关羽孙乾	也不是武关羽周仓	那么姑且称之为马关羽	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=705
 re07	00:14:23,600	Cycles		那只能说，編剧是真爱用	这一段儿咱们一周目的时候也跳过了	没放出具体片段	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=863
 re07	00:14:30,200	Assembly		新三国这里确实是细节	1.8路诸侯搁这傻乐的时候	只有袁术一个人是一脸生无可恋的表情	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=870
 re07	00:16:01,000	Echoes		而且，张飞也是这时期这段历史的亲历者	他应该也只是觉醒了一点前世记忆碎片而已	刘什么姑且不提	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=961

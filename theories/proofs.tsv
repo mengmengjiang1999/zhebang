@@ -153,6 +153,12 @@ SpaceTime.unequalAfter	SpaceTime.lean	35
 SpaceTime.weiCycle	SpaceTime.lean	42
 SpaceTime.fixedExcludesBusy	SpaceTime.lean	52
 SpaceTime.reuse	SpaceTime.lean	67
+ThreeGuan.twoRegular	ThreeGuan.lean	19
+ThreeGuan.exclusive	ThreeGuan.lean	26
+ThreeGuan.needBoth	ThreeGuan.lean	42
+ThreeGuan.temporaryOptional	ThreeGuan.lean	46
+ThreeGuan.accounted	ThreeGuan.lean	57
+ThreeGuan.compatible	ThreeGuan.lean	71
 Traits.splitCost	Traits.lean	15
 Traits.substitute	Traits.lean	22
 Traits.abnormal	Traits.lean	32
