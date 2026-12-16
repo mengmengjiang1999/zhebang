@@ -4,7 +4,7 @@
 
 受 [lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) 启发，本项目把 B 站 UP 主「吃蛋挞的折棒」对《新三国》的解说整理成一套虚构世界的公理，用 Lean 4 推演后果。字幕里的猜想可以作为世界设定采纳。能从已有规则推出的结论，才在相应模型中称为定理。
 
-**当前进度**　已扫描 298 期的 88,312 条折棒蓝字，保留 3,297 条候选。模型引用 151 期的 504 处字幕，含 499 处蓝字与 5 处原片白字。Lean 已验证 186 条定理。文字仍在校对。
+**当前进度**　已扫描 298 期的 88,312 条折棒蓝字，保留 3,307 条候选。模型引用 168 期的 532 处字幕，含 527 处蓝字与 5 处原片白字。Lean 已验证 192 条定理。文字仍在校对。
 
 [分批理论目录](#后续分批建模) · [分期覆盖](theories/coverage.tsv) · [候选与上下文](theories/candidates.tsv) · [正式引用与视频定位](theories/sources.tsv) · [定理索引](theories/proofs.tsv)
 
@@ -22,9 +22,9 @@
 
 ## 人物模型
 
-[人物目录](people/README.md) · [413 个姓名及称呼条目](people/index.tsv) · [Lean 人物定义](Zhebang/People.lean) · [关羽本体与化身](Zhebang/ThreeGuan.lean)
+[人物卡片](people/cards.md) · [人物目录](people/README.md) · [413 个姓名及称呼条目](people/index.tsv) · [Lean 人物定义](Zhebang/People.lean) · [关羽本体与化身](Zhebang/ThreeGuan.lean)
 
-按人工整理的姓名与称呼检索两轨字幕，394 个条目有蓝字记录，19 个仅匹配白字。提及次数与剧情出场次数分开。只有提名证据的人物暂不赋予个人法则。
+按人工整理的姓名与称呼检索两轨字幕，394 个条目有蓝字记录，19 个仅匹配白字。提及次数与剧情出场次数分开。其中 76 个条目已关联 124 条具体说法，其余只记录提名。可从[关羽](people/cards.md#关羽)、[孙乾](people/cards.md#孙乾)、[周仓](people/cards.md#周仓)三张卡交叉查证。
 
 ## 折棒世界的公理与定理
 

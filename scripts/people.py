@@ -75,6 +75,14 @@ def claims(hits):
 
 def build(hits):
     rules = claims(hits)
+    refs = {r['引用标记']: r for r in rows(ROOT/'theories'/'sources.tsv')}
+    labels = {'observation':'观察', 'theory':'理论', 'conjecture':'猜想', 'audience':'观众猜想'}
+    cards = ['# 人物与证据', '', '每张卡列出一处姓名命中和已关联的说法。期数统计的是字幕提及，包含原著对照和猜想。', '',
+             '按说法数排列，点击姓名跳转。', '']
+    order = sorted(hits, key=lambda n: (-len(rules.get(n, [])), -len(hits[n]), n))
+    for i in range(0, len(order), 12):
+        cards.extend([' · '.join(f'[{n}](#{n})' for n in order[i:i+12]), ''])
+    sections = {}
     out = io.StringIO()
     index = csv.writer(out, delimiter='\t', lineterminator='\n')
     index.writerow(['人物', '命中称呼', '蓝字行', '白字行', '涉及期数', '首期', '末期',
@@ -91,6 +99,20 @@ def build(hits):
                         episodes[0], episodes[-1], key+' '+sample['开始']+' '+sample['来源'],
                         sample['字幕'], sample['视频定位'], len(lean)+1,
                         '；'.join(x[3] for x in rules.get(name, [])) or '仅提名'])
+        text = sample['字幕'].replace('<', '&lt;').replace('>', '&gt;')
+        sections[name] = [
+            f'## {name}', '',
+            f'[Lean 定义](../Zhebang/People.lean#L{len(lean)+1}) · {"、".join(forms)} · '
+            f'{len(episodes)} 期 · 蓝字 {len(blue)} 行 · 白字 {white} 行', '',
+            f'> [{key} {sample["开始"]} {sample["来源"]}]({sample["视频定位"]})　{text}', '']
+        for kind, tag, ep, summary in rules.get(name, []):
+            r = refs[tag]
+            sections[name].append(f'- **{labels[kind]}**　{summary}　'
+                                  f'[{ep} {r["开始"]}]({r["视频定位"]}) · `{tag}`')
+        if name in rules:
+            sections[name].append('')
+        else:
+            sections[name].extend(['仅有提名记录，未采纳个人规则。', ''])
         aliases = ', '.join(quote(x) for x in forms)
         facts = ', '.join(f'⟨.{kind}, "{tag}", "{ep}", {quote(summary)}⟩'
                           for kind, tag, ep, summary in rules.get(name, []))
@@ -102,7 +124,10 @@ def build(hits):
     for i in range(0, len(names), 8):
         lean.append('  ' + ', '.join(names[i:i+8]) + (',' if i+8 < len(names) else ''))
     lean.extend([']', '', 'end Zhebang.People', ''])
-    return {DIR / 'index.tsv': out.getvalue(),
+    for name in order:
+        cards.extend(sections[name])
+    return {DIR / 'cards.md': '\n'.join(cards).rstrip()+'\n',
+            DIR / 'index.tsv': out.getvalue(),
             ROOT / 'Zhebang' / 'People.lean': '\n'.join(lean)}
 
 

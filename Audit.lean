@@ -187,3 +187,9 @@ open Zhebang
 #print axioms Cast.fourGovernors
 #print axioms Cast.actorLinks
 #print axioms Cast.audienceOnly
+#print axioms Abilities.differentEvidence
+#print axioms Abilities.temporaryGold
+#print axioms Abilities.pair
+#print axioms Abilities.sharedHearing
+#print axioms Abilities.multiple
+#print axioms Abilities.differentReadings

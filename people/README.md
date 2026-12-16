@@ -1,5 +1,7 @@
 # 人物索引
 
+[人物卡片](cards.md)可按姓名跳转，包含原话、视频时间链接和独立 Lean 定义。
+
 [全表](index.tsv)按姓名排列。每行对应 [People.lean](../Zhebang/People.lean) 中一个独立的 `Profile`，可用 `Zhebang.People.«孙乾»` 一类的名字引用。Lean 检查每个条目至少有一期记录，期数不超过提及行数。人物条目和世界规则分开，单独提到一个人不自动赋予任何技能。
 
 [名字表](names.tsv)是检索词表，包含姓名、字、外号、折棒的游戏称呼及部分 OCR 异写。用最长词优先匹配，同一人在一行里被叫了两个名字仍只算一行。例如“文关羽孙乾”归给孙乾，“张翼德”归给张飞。引用原文不改字。人物跨时期同名、称谓歧义、OCR 漏字和连写仍可能造成误差。用来对照原著、史书、演员和游戏的名字也能入表，不能据此认定上镜或属于某阵营。同名不同人的记录需要回到具体场景辨认。
@@ -11,7 +13,7 @@ python3 scripts/people.py --find 文关羽
 python3 scripts/people.py --find 荀彧
 ```
 
-修改词表或字幕后执行 `python3 scripts/people.py`，再运行 `python3 scripts/people.py --check` 比对两份生成文件。索引按检索词提名，未对全剧镜头做演员识别。
+修改词表、说法表或字幕后执行 `python3 scripts/people.py`，再运行 `python3 scripts/people.py --check` 比对生成文件。索引按检索词提名，未对全剧镜头做演员识别。
 
 [人物说法](rules.tsv) 的每个证据键都对应 [正式引用](../theories/sources.tsv)，可查到期号、蓝字与视频。观察、理论、猜想、观众猜想分别标记。没有条目的角色只保留提名证据，缺少记录并不代表角色没有该能力。
 
