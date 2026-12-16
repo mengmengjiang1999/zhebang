@@ -75,6 +75,9 @@ dawn	Narrative	068	00:00:53,400	折棒	董承下令将人天明处死	https://ww
 standard	Narrative	070	00:01:13,600	折棒	可见，新三国所有军队的大营都是制式的	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=73
 portable	Narrative	070	00:01:16,800	折棒	应该是随身携带	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=76
 deploy	Narrative	070	00:01:20,600	折棒	就会自动展开成这样一幅场面	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=80
+caoGrief	Readings	071	00:04:13,800	折棒	曹操在这儿折损了几千人，已成哀兵	https://www.bilibili.com/video/BV1UmRYYHEth/?t=253
+caoRebound	Readings	071	00:04:17,000	折棒	而哀兵必胜呀	https://www.bilibili.com/video/BV1UmRYYHEth/?t=257
+onlyCount	Readings	071	00:04:27,200	折棒	因为这个机制只判定伤亡人数	https://www.bilibili.com/video/BV1UmRYYHEth/?t=267
 xuzhou	Regions	071	00:06:39,200	折棒	刘备只要在徐州城里，就是天下无敌的	https://www.bilibili.com/video/BV1UmRYYHEth/?t=399
 outsideCity	Regions	071	00:06:42,200	折棒	必须被引出城才能被消灭	https://www.bilibili.com/video/BV1UmRYYHEth/?t=402
 shortTrip	Pace	071	00:14:30,600	折棒	250里连一天都不需要	https://www.bilibili.com/video/BV1UmRYYHEth/?t=870
@@ -92,7 +95,7 @@ arrival	Narrative	081	00:03:05,400	折棒	他就正好来了	https://www.bilibil
 workAcross	Casting	082	00:08:07,600	折棒	来回在孙曹刘三家打工是吧	https://www.bilibili.com/video/BV1nKZpYnEXy/?t=487
 xuyouEar	Abilities	082	00:11:40,000	折棒	这许攸的顺风耳神通明显已经练至大成了	https://www.bilibili.com/video/BV1nKZpYnEXy/?t=700
 firstLaw	Discoveries	086	00:05:14,200	折棒	新三第一定律是败兵必哀	https://www.bilibili.com/video/BV1XadxYGEpB/?t=314
-grief	Discoveries	086	00:05:20,200	折棒	哀兵必胜啊	https://www.bilibili.com/video/BV1XadxYGEpB/?t=320
+grief	Discoveries,Readings	086	00:05:20,200	折棒	哀兵必胜啊	https://www.bilibili.com/video/BV1XadxYGEpB/?t=320
 elo	Discoveries	087	00:02:40,200	折棒	因为新三国有 ELO机制	https://www.bilibili.com/video/BV1Nmd5YYE69/?t=160
 pride	Discoveries	087	00:02:45,800	折棒	而胜兵必骄，骄兵必败	https://www.bilibili.com/video/BV1Nmd5YYE69/?t=165
 sideJobs	Casting	090	00:08:20,200	折棒	孙乾能游走于曹孙刘三家打工还游刃有余	https://www.bilibili.com/video/BV1jNogYzEFd/?t=500
@@ -168,7 +171,7 @@ liuXian	Casting	153	00:05:57,000	折棒	而且龙套哥出场演的是刘贤	htt
 jiangQin	Casting	153	00:05:59,800	折棒	唐小虎演的是蒋钦	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=359
 starlight	Network,Pace	153	00:21:20,000	折棒	星夜赶路是有加成的	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1280
 daylight	Network,Pace	153	00:21:22,200	折棒	而相对应的白天行动可能会有诸多限制	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1282
-pair	Discoveries	155	00:19:22,200	折棒	凡两人密谈则必被窃听	https://www.bilibili.com/video/BV1EPeHzfE3E/?t=1162
+pair	Discoveries,Readings	155	00:19:22,200	折棒	凡两人密谈则必被窃听	https://www.bilibili.com/video/BV1EPeHzfE3E/?t=1162
 lag	Echoes	156	00:03:15,400	折棒	他们的时间线和世界其他地方要差了七八年	https://www.bilibili.com/video/BV1LtvPzVEwY/?t=195
 earlyLink	Providence	157	00:00:46,000	折棒	然后触发灵魂锁链带死关张	https://www.bilibili.com/video/BV1duh2zDEwM/?t=46
 sharedFate	Providence	157	00:06:19,400	折棒	一旦触发灵魂锁链的同生共死效果	https://www.bilibili.com/video/BV1duh2zDEwM/?t=379
@@ -224,7 +227,10 @@ lifeCost	Providence	196	00:13:42,600	折棒	但后一项他就无能办力了	ht
 peak	Relics	196	00:17:43,400	折棒	他就可以短时间内回光返照	https://www.bilibili.com/video/BV1zvC3BgE4T/?t=1063
 brief	Relics	197	00:00:34,600	折棒	短暂抵抗天意，重返巅峰	https://www.bilibili.com/video/BV1LHCdBZEX1/?t=34
 carriage	Scenes	198	00:00:11,600	折棒	周善带着一辆装载了100甲士的异次元空间马车	https://www.bilibili.com/video/BV14XyVB8EJL/?t=11
-plan	Fate	199	00:06:02,400	折棒	直接说计划有概率触发世界公告	https://www.bilibili.com/video/BV1U8yABvErE/?t=362
+pSpy	Readings	199	00:05:59,400	折棒	但是呢，二人密谋会触发窃听	https://www.bilibili.com/video/BV1U8yABvErE/?t=359
+plan	Fate,Readings	199	00:06:02,400	折棒	直接说计划有概率触发世界公告	https://www.bilibili.com/video/BV1U8yABvErE/?t=362
+pWhisper	Readings	199	00:06:05,400	折棒	所以庞统就再加上一层耳语	https://www.bilibili.com/video/BV1U8yABvErE/?t=365
+pCancel	Readings	199	00:06:07,800	折棒	负负得正，卡bug 大师	https://www.bilibili.com/video/BV1U8yABvErE/?t=367
 pocket	Scenes	200	00:10:22,400	折棒	得是躲到异次元空间去了	https://www.bilibili.com/video/BV144UxB6E13/?t=622
 untargetable	Scenes	200	00:10:24,600	折棒	不可选中为目标	https://www.bilibili.com/video/BV144UxB6E13/?t=624
 horse	Cycles	200	00:16:35,200	折棒	借自己的死亡触发的卢马的妨主机制	https://www.bilibili.com/video/BV144UxB6E13/?t=995
@@ -376,8 +382,8 @@ postpone	Settlement	247	00:11:44,200	折棒	他可以不立刻触发哀兵必胜
 stack	Settlement	247	00:11:46,800	折棒	先叠加无数个哀兵	https://www.bilibili.com/video/BV1BDfUBUELC/?t=706
 opponent	Settlement	247	00:11:49,000	折棒	给刘备那边上无数层骄兵	https://www.bilibili.com/video/BV1BDfUBUELC/?t=709
 release	Settlement	247	00:11:51,400	折棒	等到最关键的一战再全部爆发出来	https://www.bilibili.com/video/BV1BDfUBUELC/?t=711
-exception	Discoveries	247	00:16:05,200	折棒	这次二人密谋不刷新窃听角色了	https://www.bilibili.com/video/BV1BDfUBUELC/?t=965
-three	Discoveries	247	00:20:21,200	折棒	就是要让二人密谋升级成三人会谈	https://www.bilibili.com/video/BV1BDfUBUELC/?t=1221
+exception	Discoveries,Readings	247	00:16:05,200	折棒	这次二人密谋不刷新窃听角色了	https://www.bilibili.com/video/BV1BDfUBUELC/?t=965
+three	Discoveries,Readings	247	00:20:21,200	折棒	就是要让二人密谋升级成三人会谈	https://www.bilibili.com/video/BV1BDfUBUELC/?t=1221
 loud	Fate	248	00:12:12,600	折棒	喊再大声别人都听不见	https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=732
 aura	Regions	248	00:15:36,600	折棒	陆逊在这儿把火无敌给吴军一套	https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=936
 immuneFire	Regions	248	00:15:39,600	折棒	，吴军就能立马无视一切火伤	https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=939
@@ -471,6 +477,12 @@ turn	Signals	285	00:00:34,400	折棒	终于成功扭转天意	https://www.bilibi
 storm	Signals	285	00:00:36,200	折棒	召唤来了暴雨倾盆	https://www.bilibili.com/video/BV1CY5t6sENm/?t=36
 required	Signals	285	00:01:18,000	折棒	而是说，这就是天意仪式的必然要求	https://www.bilibili.com/video/BV1CY5t6sENm/?t=78
 continueRain	Signals	285	00:01:30,800	折棒	这个雨就不下了	https://www.bilibili.com/video/BV1CY5t6sENm/?t=90
+routeVia	Readings	285	00:10:41,000	折棒	所以行动路线应该是祁山，汉中，五丈原	https://www.bilibili.com/video/BV1CY5t6sENm/?t=641
+jumpThere	Readings	286	00:07:19,600	折棒	这啥时候瞬移到五丈原来了	https://www.bilibili.com/video/BV1Cs526kE6B/?t=439
+noDirect	Readings	286	00:07:25,600	折棒	但是祁山是不能直通五丈原的	https://www.bilibili.com/video/BV1Cs526kE6B/?t=445
+nearGuess	Readings	287	00:01:48,800	折棒	我怀疑在新三国里面	https://www.bilibili.com/video/BV17f5i6zEWA/?t=108
+nearPlaces	Readings	287	00:01:50,600	折棒	祁山、五丈原、陈仓这几个地方	https://www.bilibili.com/video/BV17f5i6zEWA/?t=110
+touching	Readings	287	00:01:53,600	折棒	他们应该是贴在一块儿的	https://www.bilibili.com/video/BV17f5i6zEWA/?t=113
 water	Characters	287	00:08:23,400	折棒	不是什么水火无敌或者刀枪无敌了	https://www.bilibili.com/video/BV17f5i6zEWA/?t=503
 full	Characters	287	00:08:26,200	折棒	现在是纯纯的金身无敌	https://www.bilibili.com/video/BV17f5i6zEWA/?t=506
 againMountain	Claims	287	00:08:29,800	折棒	只喊杀不下山的行为也很眼熟啊	https://www.bilibili.com/video/BV17f5i6zEWA/?t=509

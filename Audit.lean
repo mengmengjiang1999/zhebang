@@ -201,3 +201,11 @@ open Zhebang
 #print axioms Pace.beyondJing
 #print axioms Pace.nightRange
 #print axioms Pace.separate
+#print axioms Readings.sameGrief
+#print axioms Readings.sameRebound
+#print axioms Readings.unknownCutoff
+#print axioms Readings.stillSpawned
+#print axioms Readings.thirdGuestRisk
+#print axioms Readings.clusterWithoutShortcut
+#print axioms Readings.shortcut
+#print axioms Readings.possibleScene

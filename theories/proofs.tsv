@@ -129,6 +129,14 @@ Providence.selective	Providence.lean	56
 Providence.delayed	Providence.lean	66
 Providence.separateTimes	Providence.lean	69
 Providence.expires	Providence.lean	77
+Readings.sameGrief	Readings.lean	16
+Readings.sameRebound	Readings.lean	21
+Readings.unknownCutoff	Readings.lean	27
+Readings.possibleScene	Readings.lean	42
+Readings.stillSpawned	Readings.lean	50
+Readings.thirdGuestRisk	Readings.lean	55
+Readings.clusterWithoutShortcut	Readings.lean	77
+Readings.shortcut	Readings.lean	82
 Regions.locate	Regions.lean	14
 Regions.streak	Regions.lean	21
 Regions.possible	Regions.lean	29

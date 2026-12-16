@@ -10,6 +10,7 @@ from check_evidence import ROOT, anchors
 
 # Overlapping themes are intentional. A line can concern two different models.
 TOPICS = {
+    'Readings': '伤亡人数|耳语|负负得正|祁山.*五丈原|贴在一块',
     'Pace': '行军速度|日行|一日行军|星夜赶路|龟速',
     'Casting': '打工|兼职|转正|化身|唐小虎|孙乾.*演',
     'Scenes': '长乐宫|异次元|零帧起手|时间长河|醉酒状态|醉酒无法选中|概念级.*嗅觉|嗅觉.*概念级|无法选中|不可选中|一律视为恳求',
