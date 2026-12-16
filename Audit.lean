@@ -188,3 +188,11 @@ open Zhebang
 #print axioms Abilities.differentReadings
 #print axioms People.symmetric
 #print axioms People.recorded
+#print axioms Casting.allThree
+#print axioms Casting.noSoleEmployer
+#print axioms Casting.concurrent
+#print axioms Casting.noInheritedPart
+#print axioms Casting.civilGuan
+#print axioms Casting.keepsJob
+#print axioms Casting.tangCareer
+#print axioms Casting.distinctPromotions

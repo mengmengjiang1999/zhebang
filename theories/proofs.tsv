@@ -18,6 +18,14 @@ Cast.noTransfer	Cast.lean	46
 Cast.fourGovernors	Cast.lean	57
 Cast.actorLinks	Cast.lean	71
 Cast.audienceOnly	Cast.lean	75
+Casting.allThree	Casting.lean	13
+Casting.noSoleEmployer	Casting.lean	16
+Casting.concurrent	Casting.lean	27
+Casting.noInheritedPart	Casting.lean	29
+Casting.civilGuan	Casting.lean	34
+Casting.keepsJob	Casting.lean	49
+Casting.tangCareer	Casting.lean	59
+Casting.distinctPromotions	Casting.lean	63
 Characters.shared	Characters.lean	16
 Characters.supporting	Characters.lean	22
 Characters.blocked	Characters.lean	28
