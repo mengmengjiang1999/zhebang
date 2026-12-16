@@ -79,3 +79,11 @@ open Zhebang
 #print axioms Narrative.sameExtra
 #print axioms Narrative.centaurIndependent
 #print axioms Narrative.distinction
+#print axioms Settlement.limits
+#print axioms Settlement.threeStacks
+#print axioms Settlement.paired
+#print axioms Settlement.savedWin
+#print axioms Settlement.noGuarantee
+#print axioms Settlement.linked
+#print axioms Settlement.reversible
+#print axioms Settlement.conflict
