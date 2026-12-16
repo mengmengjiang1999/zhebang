@@ -16,3 +16,4 @@ import Zhebang.Characters
 import Zhebang.Signals
 import Zhebang.Claims
 import Zhebang.Traits
+import Zhebang.Relics

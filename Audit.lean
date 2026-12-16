@@ -149,3 +149,11 @@ open Zhebang
 #print axioms Traits.stillInstalled
 #print axioms Traits.distinct
 #print axioms Traits.unchangedAbsence
+#print axioms Relics.constrained
+#print axioms Relics.visionOnly
+#print axioms Relics.publicKnowledge
+#print axioms Relics.stronger
+#print axioms Relics.transient
+#print axioms Relics.beforeEnd
+#print axioms Relics.unification
+#print axioms Relics.intervened
