@@ -62,3 +62,11 @@ open Zhebang
 #print axioms Regions.suppression
 #print axioms Regions.samePoint
 #print axioms Regions.hidden
+#print axioms Conversion.observed
+#print axioms Conversion.locked
+#print axioms Conversion.swapPair
+#print axioms Conversion.unlimited
+#print axioms Conversion.roundTrip
+#print axioms Conversion.separatePools
+#print axioms Conversion.halfToken
+#print axioms Conversion.noFourth
