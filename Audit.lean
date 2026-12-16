@@ -35,3 +35,13 @@ open Zhebang
 #print axioms SpaceTime.weiCycle
 #print axioms SpaceTime.fixedExcludesBusy
 #print axioms SpaceTime.reuse
+#print axioms Fate.sharedAndChanging
+#print axioms Fate.paysWhileBlind
+#print axioms Fate.lastNoLoop
+#print axioms Fate.lastsLonger
+#print axioms Fate.notGuaranteed
+#print axioms Fate.remoteOnly
+#print axioms Fate.separate
+#print axioms Fate.attribution
+#print axioms Fate.contractOptional
+#print axioms Fate.chanceModel

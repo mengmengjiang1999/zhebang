@@ -3,3 +3,4 @@ import Zhebang.Cases
 import Zhebang.World
 import Zhebang.Discoveries
 import Zhebang.SpaceTime
+import Zhebang.Fate
