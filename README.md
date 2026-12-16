@@ -8,6 +8,17 @@
 
 [分批理论目录](#后续分批建模) · [分期覆盖](theories/coverage.tsv) · [候选与上下文](theories/candidates.tsv) · [正式引用与视频定位](theories/sources.tsv) · [定理索引](theories/proofs.tsv)
 
+## 获取完整项目
+
+主仓库保留 Lean 模型、理论证据和工具脚本。[双轨字幕](https://github.com/new3-research/zhebang-subtitles)和[折棒梗库](https://github.com/new3-research/zhebang-memes)是两个独立仓库，分别挂载到 `data/` 和 `memes/`。首次克隆请带上子模块。
+
+```sh
+git clone --recurse-submodules https://github.com/new3-research/zhebang.git
+cd zhebang
+```
+
+已有工作副本在拉取主仓库后，运行 `git submodule update --init --recursive`。从迁移前的个人仓库克隆的用户可先执行 `git remote set-url origin https://github.com/new3-research/zhebang.git`。网页链接指向各库的最新版本，复现模型时以主仓库锁定的提交为准。
+
 ## 折棒原理论库
 
 [查看 87 条原理论与 Lean 模型的逐条对照](theories/models.md) · [下载对照表](theories/models.tsv)
@@ -20,7 +31,7 @@
 
 ## 新三国梗库
 
-[按期浏览梗库](memes/catalogue.md) · [梗的出处与收录规则](memes/README.md) · [查台词与折棒点评](memes/index.tsv) · [查跨期复用](memes/reuses.tsv)
+[按期浏览梗库](https://github.com/new3-research/zhebang-memes/blob/main/catalogue.md) · [梗的出处与收录规则](https://github.com/new3-research/zhebang-memes/blob/main/README.md) · [查台词与折棒点评](https://github.com/new3-research/zhebang-memes/blob/main/index.tsv) · [查跨期复用](https://github.com/new3-research/zhebang-memes/blob/main/reuses.tsv)
 
 “天子贬值了”“春秋胡言乱语”“兵法教出来的都是呆子”“医死的人越多，医术越高明”都可以从这里查。梗库单独记录原片白字、折棒蓝字、梗点和视频时间，不计入 Lean 定理。
 
@@ -30,7 +41,7 @@
 
 ## 第一次来，从哪里看起？
 
-- **想看一个梗如何变成定理**　从[小沛卫星说原视频](https://www.bilibili.com/video/BV1dBche3Eur/?t=20)开始，对照[第 044 期字幕](data/044/context.tsv)和[世界模型](Zhebang/World.lean)。
+- **想看一个梗如何变成定理**　从[小沛卫星说原视频](https://www.bilibili.com/video/BV1dBche3Eur/?t=20)开始，对照[第 044 期字幕](https://github.com/new3-research/zhebang-subtitles/blob/main/044/context.tsv)和[世界模型](Zhebang/World.lean)。
 - **想查某个人物**　打开[人物卡片](people/cards.md)，搜索姓名。卡片里的引用标记可以在[证据表](theories/sources.tsv)中查到期号、原文和视频时间点。
 - **想自己验证**　按[复核步骤](#复核)运行 Lean 和 Python 检查。只读理论和证明无需下载视频或重新识别字幕。
 
@@ -76,13 +87,13 @@
 
 | 采纳的公理 | 建模约定 | 推出的定理 |
 | --- | --- | --- |
-| [第 44 期](data/044/context.tsv) · 小沛环徐州运动 | 每转过四分之一圈记录一次相对方位，用北、东、南、西表示四个阶段。没有设定每圈需要几天。 | 从南边出发，半圈后在北边，一圈后回到原方位。 |
-| [第 127 期](data/127/context.tsv) · 国道可传送到东吴 | 将新三国国道抽象为一个入口，记录可达的目的地。 | 与下一条合用，入口不能唯一决定出口。 |
-| [第 183 期](data/183/context.tsv) · 国道可传送到许昌 | 两条通路在同一套规则下可用，未规定返程。 | 存在满足全部公理、却无法从东吴反向传回国道的世界。 |
+| [第 44 期](https://github.com/new3-research/zhebang-subtitles/blob/main/044/context.tsv) · 小沛环徐州运动 | 每转过四分之一圈记录一次相对方位，用北、东、南、西表示四个阶段。没有设定每圈需要几天。 | 从南边出发，半圈后在北边，一圈后回到原方位。 |
+| [第 127 期](https://github.com/new3-research/zhebang-subtitles/blob/main/127/context.tsv) · 国道可传送到东吴 | 将新三国国道抽象为一个入口，记录可达的目的地。 | 与下一条合用，入口不能唯一决定出口。 |
+| [第 183 期](https://github.com/new3-research/zhebang-subtitles/blob/main/183/context.tsv) · 国道可传送到许昌 | 两条通路在同一套规则下可用，未规定返程。 | 存在满足全部公理、却无法从东吴反向传回国道的世界。 |
 
 这里的四分之一圈是采样单位。将两次出行归入同一个入口也是模型选择。若后来发现不同路段、时辰或口令决定出口，就可以把这些条件加入模型，再检验新的预测。
 
-[分集目录](data/index.tsv) · [对照稿示例](data/043/context.tsv) · [跨期查找](#跨期查找) · [识别与校对](#识别与校对)
+[分集目录](https://github.com/new3-research/zhebang-subtitles/blob/main/index.tsv) · [对照稿示例](https://github.com/new3-research/zhebang-subtitles/blob/main/043/context.tsv) · [跨期查找](#跨期查找) · [识别与校对](#识别与校对)
 
 ## 从折棒蓝字提取的八条规则
 
@@ -90,14 +101,14 @@
 
 | 规则 | 解说出处 | 模型与推论 |
 | --- | --- | --- |
-| 荆益连携 | [231 · 08:53](data/231/context.tsv) 修正“益州有无尽资源”，[267 · 01:41](data/267/context.tsv) 再次使用 | 两州齐备是必要条件。失荆州后，即使保有益州也无法触发。具体实例允许两州齐备就触发，公理保留其他条件的可能。 |
-| 荆州移速加成 | [231 · 09:48](data/231/context.tsv) 每日多走百里 | 固定其他条件，失荆州同时失去这百里加成。用折棒的例子验证了基础日行 300 里加成后为 400 里。 |
-| 国道单向门 | [231 · 09:40](data/231/context.tsv) 很多门有去无回 | 保守地要求至少一条单向通路。由此排除所有门都能原路返回的地图，具体哪条门单向仍未确定。 |
-| 密谈刷新窃听角色 | [155 · 19:22](data/155/context.tsv) 提出，[194 · 03:50](data/194/context.tsv) 庞统刷新，[247 · 16:05、20:21](data/247/context.tsv) 出现例外和三人会谈，[re02 · 04:02](data/re02/context.tsv) 提出天意干预 | 采用人数恰好为二才刷新的强读法。天意化身或傀儡参与时解除约束。构造两种都符合规则的世界，说明有天意参与也未必失效。第 247 期的例外原因仍待核实。 |
-| 新三第一定律与 ELO | [086 · 05:14](data/086/context.tsv) 败兵必哀，哀兵必胜；[087 · 02:40](data/087/context.tsv) 胜兵必骄，骄兵必败；[284 · 00:24](data/284/context.tsv) 再用前半条 | 若同一方每场都立即结算且只有胜败，胜负隔场重复。把[211 · 18:53](data/211/context.tsv)的四连败代入，三次相邻结算都违反强版规则。 |
-| 事不过三 | [257 · 04:47](data/257/context.tsv) 折棒用它解释七擒孟获为何不合世界法则 | 只取第 211 期讨论的连败情形。强版 ELO 推出不能四连败，反过来不成立。三败一胜就是反例。 |
-| 灵魂锁链与天意侵蚀 | [233 · 17:11](data/233/context.tsv) 一人死亡后开始结算，其他人被加速侵蚀；[290 · 08:51](data/290/context.tsv) 另有侵蚀引发衰老的例子 | 将加速解释为每期侵蚀增量严格高于同期基线，以自然数计量。从相同起点经过 n 期，累计差至少为 n。没有假设固定死亡阈值，也没有把司马懿列为锁链成员。 |
-| 群众附和 | [re08 · 00:48](data/re08/context.tsv) 谁说什么都“啊对对对” | 将同一议题的两种相反意见编码为真假。群众跟着复述时，公开表态不可能恒定，内心立场仍未知。 |
+| 荆益连携 | [231 · 08:53](https://github.com/new3-research/zhebang-subtitles/blob/main/231/context.tsv) 修正“益州有无尽资源”，[267 · 01:41](https://github.com/new3-research/zhebang-subtitles/blob/main/267/context.tsv) 再次使用 | 两州齐备是必要条件。失荆州后，即使保有益州也无法触发。具体实例允许两州齐备就触发，公理保留其他条件的可能。 |
+| 荆州移速加成 | [231 · 09:48](https://github.com/new3-research/zhebang-subtitles/blob/main/231/context.tsv) 每日多走百里 | 固定其他条件，失荆州同时失去这百里加成。用折棒的例子验证了基础日行 300 里加成后为 400 里。 |
+| 国道单向门 | [231 · 09:40](https://github.com/new3-research/zhebang-subtitles/blob/main/231/context.tsv) 很多门有去无回 | 保守地要求至少一条单向通路。由此排除所有门都能原路返回的地图，具体哪条门单向仍未确定。 |
+| 密谈刷新窃听角色 | [155 · 19:22](https://github.com/new3-research/zhebang-subtitles/blob/main/155/context.tsv) 提出，[194 · 03:50](https://github.com/new3-research/zhebang-subtitles/blob/main/194/context.tsv) 庞统刷新，[247 · 16:05、20:21](https://github.com/new3-research/zhebang-subtitles/blob/main/247/context.tsv) 出现例外和三人会谈，[re02 · 04:02](https://github.com/new3-research/zhebang-subtitles/blob/main/re02/context.tsv) 提出天意干预 | 采用人数恰好为二才刷新的强读法。天意化身或傀儡参与时解除约束。构造两种都符合规则的世界，说明有天意参与也未必失效。第 247 期的例外原因仍待核实。 |
+| 新三第一定律与 ELO | [086 · 05:14](https://github.com/new3-research/zhebang-subtitles/blob/main/086/context.tsv) 败兵必哀，哀兵必胜；[087 · 02:40](https://github.com/new3-research/zhebang-subtitles/blob/main/087/context.tsv) 胜兵必骄，骄兵必败；[284 · 00:24](https://github.com/new3-research/zhebang-subtitles/blob/main/284/context.tsv) 再用前半条 | 若同一方每场都立即结算且只有胜败，胜负隔场重复。把[211 · 18:53](https://github.com/new3-research/zhebang-subtitles/blob/main/211/context.tsv)的四连败代入，三次相邻结算都违反强版规则。 |
+| 事不过三 | [257 · 04:47](https://github.com/new3-research/zhebang-subtitles/blob/main/257/context.tsv) 折棒用它解释七擒孟获为何不合世界法则 | 只取第 211 期讨论的连败情形。强版 ELO 推出不能四连败，反过来不成立。三败一胜就是反例。 |
+| 灵魂锁链与天意侵蚀 | [233 · 17:11](https://github.com/new3-research/zhebang-subtitles/blob/main/233/context.tsv) 一人死亡后开始结算，其他人被加速侵蚀；[290 · 08:51](https://github.com/new3-research/zhebang-subtitles/blob/main/290/context.tsv) 另有侵蚀引发衰老的例子 | 将加速解释为每期侵蚀增量严格高于同期基线，以自然数计量。从相同起点经过 n 期，累计差至少为 n。没有假设固定死亡阈值，也没有把司马懿列为锁链成员。 |
+| 群众附和 | [re08 · 00:48](https://github.com/new3-research/zhebang-subtitles/blob/main/re08/context.tsv) 谁说什么都“啊对对对” | 将同一议题的两种相反意见编码为真假。群众跟着复述时，公开表态不可能恒定，内心立场仍未知。 |
 
 复核时运行 `python3 scripts/check_evidence.py`，可按 Lean 注释中的英文标记找到对应字幕和视频秒级链接。上表是首批筛选结果，尚未逐句人工复核全系列。
 
@@ -133,7 +144,7 @@ python3 scripts/people.py --check
 
 ## 字幕语料
 
-解说与剧集内容的权利归各自权利人所有。仓库中的文字来自画面识别与人工校对，可能有漏字、错字或分轨错误。引用时请回看原视频。欢迎通过 [Issues](https://github.com/mengmengjiang1999/zhebang/issues) 提交校对或反馈权利问题，请附期号、时间点与对应片段。校对时请保留「苟卡」「开无双」等游戏术语。
+解说与剧集内容的权利归各自权利人所有。仓库中的文字来自画面识别与人工校对，可能有漏字、错字或分轨错误。引用时请回看原视频。欢迎通过 [Issues](https://github.com/new3-research/zhebang/issues) 提交校对或反馈权利问题，请附期号、时间点与对应片段。校对时请保留「苟卡」「开无双」等游戏术语。
 
 按[吃蛋挞的折棒的 B 站合集](https://space.bilibili.com/8878219/lists/4058111?type=season)编号。正篇用 `001` 至 `290`，重制版用 `re01` 至 `re08`。期号和时间都以折棒的剪辑为准，和电视剧集号、原片播放时间没有一一对应关系。
 
@@ -145,13 +156,13 @@ python3 scripts/people.py --check
 | 重制版 | 8 | 2,464 | 2,246 |
 | 合计 | 298 | 88,312 | 71,543 |
 
-[分集目录](data/index.tsv)记录标题、BV 号、aid、cid、时长（秒）和原视频链接。可以直接在 `data` 下按期号打开文件夹。
+[分集目录](https://github.com/new3-research/zhebang-subtitles/blob/main/index.tsv)记录标题、BV 号、aid、cid、时长（秒）和原视频链接。可以直接在 `data` 下按期号打开文件夹。
 
 | 文件 | 内容 |
 | --- | --- |
-| [blue.srt](data/001/blue.srt) | 画面下方带深蓝描边的折棒解说 |
-| [white.srt](data/001/white.srt) | 剪辑中可见的白色原片字幕，含对白、旁白和部分画面说明 |
-| [context.tsv](data/001/context.tsv) | 两轨按开始时间合排，保留起止时间、来源、轨内序号和 B 站定位链接 |
+| [blue.srt](https://github.com/new3-research/zhebang-subtitles/blob/main/001/blue.srt) | 画面下方带深蓝描边的折棒解说 |
+| [white.srt](https://github.com/new3-research/zhebang-subtitles/blob/main/001/white.srt) | 剪辑中可见的白色原片字幕，含对白、旁白和部分画面说明 |
+| [context.tsv](https://github.com/new3-research/zhebang-subtitles/blob/main/001/context.tsv) | 两轨按开始时间合排，保留起止时间、来源、轨内序号和 B 站定位链接 |
 
 对照稿中两轨可同时出现，静止画面中的一句台词可能覆盖多句解说。相邻两行只是播放顺序。引用时建议记录期号、轨道、开始时间，必要时回看视频。所有 TSV 均使用 UTF-8 编码和制表符分隔，期号请按文本读取。
 
@@ -165,17 +176,17 @@ python3 scripts/search.py -s 原片 -C 4 北大门
 python3 scripts/search.py -e 043-044 -E '小沛|南城门|环绕徐州'
 ```
 
-例如[第 43 期](data/043/context.tsv)中，原片先有[打开南城门](https://www.bilibili.com/video/BV1ujcGeyEr5/?t=79)和[看守徐州北大门](https://www.bilibili.com/video/BV1ujcGeyEr5/?t=379)两处台词。折棒在[回放时](https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403)比较两处方位，接着在[第 44 期片头](https://www.bilibili.com/video/BV1dBche3Eur/?t=20)讲到环绕徐州的圆周运动。区分原话和由原话推得的结论，有助于之后核对每一步推理。
+例如[第 43 期](https://github.com/new3-research/zhebang-subtitles/blob/main/043/context.tsv)中，原片先有[打开南城门](https://www.bilibili.com/video/BV1ujcGeyEr5/?t=79)和[看守徐州北大门](https://www.bilibili.com/video/BV1ujcGeyEr5/?t=379)两处台词。折棒在[回放时](https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403)比较两处方位，接着在[第 44 期片头](https://www.bilibili.com/video/BV1dBche3Eur/?t=20)讲到环绕徐州的圆周运动。区分原话和由原话推得的结论，有助于之后核对每一步推理。
 
-[主题检索示例](data/topics.tsv)只汇集几组关键词命中及邻近台词，方便试读。分集资料保留其他话题，所有字幕都可独立检索。主题标签不代表剧情事实或已验证的结论。
+[主题检索示例](https://github.com/new3-research/zhebang-subtitles/blob/main/topics.tsv)只汇集几组关键词命中及邻近台词，方便试读。分集资料保留其他话题，所有字幕都可独立检索。主题标签不代表剧情事实或已验证的结论。
 
 ## 识别与校对
 
 本库是硬字幕 OCR 初稿。录像以每秒 5 帧采样，根据位置、描边颜色和连续帧字形分离两轨，用本机 macOS Vision 识别中文。时间分辨率约为 0.2 秒。快速闪现的字、离开常规字幕区的内容、被遮挡的字和相似人名可能漏识、误识或重复。未以语音补写缺失内容。
 
-[校对记录](data/corrections.tsv)保留抽查时的 OCR 原值与画面核对结果。校对结果留空表示画面只有背景干扰。原片字幕保留画面用字，包括折棒讨论的错字。
+[校对记录](https://github.com/new3-research/zhebang-subtitles/blob/main/corrections.tsv)保留抽查时的 OCR 原值与画面核对结果。校对结果留空表示画面只有背景干扰。原片字幕保留画面用字，包括折棒讨论的错字。
 
-[蓝字笔误表](data/typos.tsv)单独记录能从上下文确认的笔误、画面原字、订正文字及理由。游戏术语、谐音梗、绰号、口语和刻意换字按场景保留，无法确认时不统一替换。例如“苟卡”和“狗卡”在不同期都有出现，“开无双”“主公技”“跳忠”也原样保留。
+[蓝字笔误表](https://github.com/new3-research/zhebang-subtitles/blob/main/typos.tsv)单独记录能从上下文确认的笔误、画面原字、订正文字及理由。游戏术语、谐音梗、绰号、口语和刻意换字按场景保留，无法确认时不统一替换。例如“苟卡”和“狗卡”在不同期都有出现，“开无双”“主公技”“跳忠”也原样保留。
 
 自动检查覆盖期号、时间顺序、轨道、对照稿和定位链接，不能替代逐字校对。
 

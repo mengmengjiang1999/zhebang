@@ -1,0 +1,6 @@
+[submodule "data"]
+	path = data
+	url = https://github.com/new3-research/zhebang-subtitles.git
+[submodule "memes"]
+	path = memes
+	url = https://github.com/new3-research/zhebang-memes.git
