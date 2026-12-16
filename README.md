@@ -8,6 +8,10 @@
 
 [分批理论目录](#后续分批建模) · [分期覆盖](theories/coverage.tsv) · [候选与上下文](theories/candidates.tsv) · [正式引用与视频定位](theories/sources.tsv) · [定理索引](theories/proofs.tsv)
 
+## 参与项目
+
+打开[任务认领与模型复核看板](https://github.com/users/mengmengjiang1999/projects/3/views/1)，选择待认领或待复核的任务，在对应 Issue 下留言说明范围。可以按任务类型（Track）、理论主题（Department）和所需技能（Skill Track）筛选。字幕考据可以直接在 Issue 中提交期号、时间点和原文。修改代码请关联 PR 并附验证结果。
+
 ## 第一次来，从哪里看起？
 
 - **想看一个梗如何变成定理**　从[小沛卫星说原视频](https://www.bilibili.com/video/BV1dBche3Eur/?t=20)开始，对照[第 044 期字幕](data/044/context.tsv)和[世界模型](Zhebang/World.lean)。
