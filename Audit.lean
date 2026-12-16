@@ -53,3 +53,12 @@ open Zhebang
 #print axioms Cycles.teleportInsufficient
 #print axioms Cycles.decree
 #print axioms Cycles.exceptionRequiresRevision
+#print axioms Regions.locate
+#print axioms Regions.streak
+#print axioms Regions.possible
+#print axioms Regions.mustLeave
+#print axioms Regions.longDetour
+#print axioms Regions.mixed
+#print axioms Regions.suppression
+#print axioms Regions.samePoint
+#print axioms Regions.hidden
