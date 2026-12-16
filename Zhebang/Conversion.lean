@@ -1,5 +1,11 @@
-import Zhebang.Cases
 import Zhebang.Discoveries
+
+namespace Zhebang.XunYu
+-- #rebel #loyal 折棒使用的两种身份牌。
+inductive Role where
+  | rebel | loyal
+  deriving DecidableEq
+end Zhebang.XunYu
 namespace Zhebang.Conversion
 open XunYu XunYu.Role
 

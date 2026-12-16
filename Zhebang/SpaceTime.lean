@@ -1,4 +1,26 @@
 import Std
+namespace Zhebang
+-- #clock 等速允许不同的时钟起点，比较的是两次共同事件之间的增量。
+namespace Clock
+structure Interval where
+  startDay : Int
+  endDay : Int
+def elapsed (i : Interval) := i.endDay - i.startDay
+
+theorem differentRates (x other : Interval) (yearDays : Int)
+    (year : 1 < yearDays) (hx : elapsed x = 1) (ho : elapsed other = yearDays) :
+    ¬ ∃ offset : Int, other.startDay = x.startDay + offset ∧
+                      other.endDay = x.endDay + offset := by
+  rintro ⟨d, a, b⟩
+  unfold elapsed at hx ho
+  omega
+
+-- 只有一次对时，任意两个读数都能用固定偏移解释。
+theorem oneReading (x y : Int) : ∃ d, y = x + d := by
+  exact ⟨y-x, by omega⟩
+end Clock
+end Zhebang
+
 namespace Zhebang.SpaceTime
 
 -- #slow 046 0309 #fast 046 0314 #clock 同一个徐州日为采样间隔，年长可变。

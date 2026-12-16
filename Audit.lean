@@ -1,15 +1,8 @@
 import Zhebang
 
 open Zhebang
-#print axioms Xiaopei.fixed_iff
-#print axioms Xiaopei.ambiguous
 #print axioms Clock.differentRates
 #print axioms Clock.oneReading
-#print axioms Portal.zeroTravelForced
-#print axioms Portal.spareTime
-#print axioms XunYu.stableCost
-#print axioms XunYu.perfectFit
-#print axioms Roster.sharpGap
 #print axioms World.opposite
 #print axioms World.southToNorth
 #print axioms World.returns

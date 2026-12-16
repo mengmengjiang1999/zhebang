@@ -1,6 +1,8 @@
 import Zhebang.Discoveries
 namespace Zhebang.Network
 
+-- #portal 折棒以国道传送解释半日行程，不把台词当作速度公理。
+
 -- #west 181 0904 #master 182 0958 #anywhere 182 1002 #delegate 182 0210
 -- #jingHub 231 0929 #connected 231 0933 #right 262 1623 #jieting 262 1627
 -- 将枢纽与使用权限分开，西凉的权限是强读法。授权只开放已有路径。
