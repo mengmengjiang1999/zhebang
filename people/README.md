@@ -18,3 +18,17 @@ python3 scripts/people.py --find 荀彧
 [人物说法](rules.tsv) 的每个证据键都对应 [正式引用](../theories/sources.tsv)，可查到期号、蓝字与视频。观察、理论、猜想、观众猜想分别标记。没有条目的角色只保留提名证据，缺少记录并不代表角色没有该能力。
 
 [人物与旧模型的对应](../Zhebang/Cast.lean) 把孙乾、周仓映射到两种关羽化身，把江东四大都督映射到具名人物。荀彧按所列事件顺序回放，不能把荀彧的定格规则套到荀攸身上。人物说法表的行序只在同一人物、同一规则的回放中有意义。
+
+## 按期查询
+
+每个条目有一张分期表，合计 6,151 条人物与期号的对应关系。Lean 对每个条目检查分期表长度与涉及期数相等。人物卡片可展开分期来源。下面的查询可放在导入项目的 Lean 文件里。
+
+```lean
+import Zhebang
+open Zhebang.People
+#eval trackAt «孙乾» "221"  -- some Track.blue
+#eval trackAt «周仓» "221"  -- some Track.both
+#eval trackAt «吴班» "235"  -- some Track.white
+```
+
+`none` 表示没有匹配该期字幕。`mentionedTogether` 只表示同一期内均有提名，即使相隔数分钟或一人只在对照原著时被提到也会成立。

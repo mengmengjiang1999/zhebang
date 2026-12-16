@@ -193,3 +193,5 @@ open Zhebang
 #print axioms Abilities.sharedHearing
 #print axioms Abilities.multiple
 #print axioms Abilities.differentReadings
+#print axioms People.symmetric
+#print axioms People.recorded

@@ -110,8 +110,10 @@ Network.groupSpawn	Network.lean	51
 Network.fasterAtNight	Network.lean	59
 Network.localOnly	Network.lean	64
 Network.preserves	Network.lean	73
-People.sourceExists	Person.lean	29
-People.originalOnly	Person.lean	34
+People.sourceExists	Person.lean	37
+People.originalOnly	Person.lean	42
+People.symmetric	Person.lean	55
+People.recorded	Person.lean	58
 Providence.fixedResult	Providence.lean	15
 Providence.omitted	Providence.lean	20
 Providence.noAmbition	Providence.lean	34

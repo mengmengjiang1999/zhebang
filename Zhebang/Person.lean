@@ -10,6 +10,12 @@ structure Claim where
   episode : String
   summary : String
 
+inductive Track | blue | white | both deriving DecidableEq, Repr
+
+structure Record where
+  episode : String
+  track : Track
+
 structure Profile where
   name : String
   forms : List String
@@ -21,6 +27,8 @@ structure Profile where
   sampleEpisode : String
   sampleTime : String
   claims : List Claim
+  timeline : List Record
+  lengthOK : timeline.length = episodes
   supported : 0 < episodes ∧ episodes ≤ commentary + dialogue
 
 def MentionedByAuthor (p : Profile) := 0 < p.commentary
@@ -37,5 +45,20 @@ theorem originalOnly {p : Profile} (h : OnlyDialogue p) :
   unfold MentionedByAuthor
   unfold OnlyDialogue at h
   omega
+
+def trackAt (p : Profile) (ep : String) : Option Track :=
+  (p.timeline.find? (fun r => r.episode == ep)).map Record.track
+
+def mentionedTogether (p q : Profile) (ep : String) :=
+  (trackAt p ep).isSome ∧ (trackAt q ep).isSome
+
+theorem symmetric (p q : Profile) (ep : String) :
+    mentionedTogether p q ep ↔ mentionedTogether q p ep := and_comm
+
+theorem recorded (p : Profile) : p.timeline ≠ [] := by
+  intro e
+  have h := p.lengthOK
+  rw [e] at h
+  exact (Nat.ne_of_gt p.supported.1) h.symm
 
 end Zhebang.People
