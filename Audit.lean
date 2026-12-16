@@ -178,3 +178,5 @@ open Zhebang
 #print axioms ThreeGuan.temporaryOptional
 #print axioms ThreeGuan.accounted
 #print axioms ThreeGuan.compatible
+#print axioms People.sourceExists
+#print axioms People.originalOnly
