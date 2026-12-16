@@ -7,3 +7,4 @@ import Zhebang.Fate
 import Zhebang.Cycles
 import Zhebang.Regions
 import Zhebang.Conversion
+import Zhebang.Narrative

@@ -70,3 +70,12 @@ open Zhebang
 #print axioms Conversion.separatePools
 #print axioms Conversion.halfToken
 #print axioms Conversion.noFourth
+#print axioms Narrative.notOnDuty
+#print axioms Narrative.noDecoder
+#print axioms Narrative.incompatible
+#print axioms Narrative.distracted
+#print axioms Narrative.skippedDays
+#print axioms Narrative.noFaction
+#print axioms Narrative.sameExtra
+#print axioms Narrative.centaurIndependent
+#print axioms Narrative.distinction
