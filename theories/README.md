@@ -283,14 +283,20 @@
 
 ### 人均分身术
 
+[关联剧情观测](../observations/README.md#人均分身术)
+
 - [005 · 00:29](https://www.bilibili.com/video/BV1vDSgYpEA5/?t=29)　这新三国明显人均会分身术
 
 ### 标袁绍和界袁绍
+
+[关联剧情观测](../observations/README.md#标袁绍和界袁绍)
 
 - [005 · 00:34](https://www.bilibili.com/video/BV1vDSgYpEA5/?t=34)　那可能在渤海起兵的诸侯是标袁绍
 - [005 · 00:37](https://www.bilibili.com/video/BV1vDSgYpEA5/?t=37)　在平阳起兵的诸侯是界袁绍
 
 ### 孙坚的降智光环
+
+[关联剧情观测](../observations/README.md#孙坚的降智光环)
 
 - [018 · 06:27](https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=387)　是不是孙坚不光是傻子
 - [018 · 06:29](https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=389)　他还自带降智光环啊
@@ -298,9 +304,13 @@
 
 ### 貂蝉瞬移
 
+[关联剧情观测](../observations/README.md#貂蝉瞬移)
+
 - [057 · 06:46](https://www.bilibili.com/video/BV1tpNDeZEpY/?t=406)　说起来，貂蝉好像也是会瞬移术是吧
 
 ### 荀彧忠臣反贼横跳
+
+[关联剧情观测](../observations/README.md#荀彧忠臣反贼横跳)
 
 - [037 · 00:06](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=6)　曹操和荀彧这一对反贼开始兴高采烈的谋划
 - [037 · 03:21](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=201)　这种一时失言被大汉忠臣荀彧察觉到
@@ -311,16 +321,22 @@
 
 ### 袁绍采纳最后一个意见
 
+[关联剧情观测](../observations/README.md#袁绍采纳最后一个意见)
+
 - [076 · 00:11](https://www.bilibili.com/video/BV1v9QfYaEad/?t=11)　只要有人提出新的意见
 - [076 · 00:13](https://www.bilibili.com/video/BV1v9QfYaEad/?t=13)　他就会立马欣然采纳
 - [076 · 00:15](https://www.bilibili.com/video/BV1v9QfYaEad/?t=15)　直接舍弃掉旧的方案
 
 ### 糜芳自动跟随
 
+[关联剧情观测](../observations/README.md#糜芳自动跟随)
+
 - [075 · 02:22](https://www.bilibili.com/video/BV1osXTYWE2h/?t=142)　糜芳这设置了自动跟随吗
 - [076 · 00:03](https://www.bilibili.com/video/BV1v9QfYaEad/?t=3)　刘备和他设置了自动跟随的宠物糜芳
 
 ### 孙乾跨阵营打工
+
+[关联剧情观测](../observations/README.md#孙乾跨阵营打工)
 
 - [090 · 08:20](https://www.bilibili.com/video/BV1jNogYzEFd/?t=500)　孙乾能游走于曹孙刘三家打工还游刃有余
 - [162 · 09:26](https://www.bilibili.com/video/BV1vqYEz1ECi/?t=566)　孙乾由简雍来演
@@ -331,6 +347,8 @@
 
 ### 唐小虎转正与兼职
 
+[关联剧情观测](../observations/README.md#唐小虎转正与兼职)
+
 - [153 · 05:59](https://www.bilibili.com/video/BV1NVeVzDEd7/?t=359)　唐小虎演的是蒋钦
 - [169 · 07:16](https://www.bilibili.com/video/BV1ExJRzXEx5/?t=436)　哎呦，唐小虎今天依然在勤勤恳恳的做兼职
 - [206 · 05:07](https://www.bilibili.com/video/BV1uk2vBeESw/?t=307)　确实是有正职的啊
@@ -338,6 +356,8 @@
 - [254 · 17:44](https://www.bilibili.com/video/BV1G4c9ztEeY/?t=1064)　新三国的秦宓是唐小虎变的
 
 ### 文关羽孙乾、武关羽周仓
+
+[关联剧情观测](../observations/README.md#文关羽孙乾武关羽周仓)
 
 - [080 · 06:00](https://www.bilibili.com/video/BV11FZVYYE1n/?t=360)　新三国里面的关羽
 - [080 · 06:01](https://www.bilibili.com/video/BV11FZVYYE1n/?t=361)　大部分时候是周仓和孙乾变身的
@@ -350,20 +370,28 @@
 
 ### 关羽的其他化身
 
+[关联剧情观测](../observations/README.md#关羽的其他化身)
+
 - [re07 · 11:40](https://www.bilibili.com/video/BV1YjEp6vEEG/?t=700)　这个关羽是另外一位化身啊
 - [re07 · 11:43](https://www.bilibili.com/video/BV1YjEp6vEEG/?t=703)　既不是文关羽孙乾
 - [re07 · 11:45](https://www.bilibili.com/video/BV1YjEp6vEEG/?t=705)　也不是武关羽周仓
 
 ### 孙乾周仓替关羽折寿
 
+[关联剧情观测](../observations/README.md#孙乾周仓替关羽折寿)
+
 - [219 · 12:00](https://www.bilibili.com/video/BV1E3veB2EKs/?t=720)　是他来现场的时间实在犬少了
 - [219 · 12:03](https://www.bilibili.com/video/BV1E3veB2EKs/?t=723)　所以寿命折损都被孙乾、周仓他们承担了
 
 ### 黄忠的被动技能
 
+[关联剧情观测](../observations/README.md#黄忠的被动技能)
+
 - [151 · 05:59](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=359)　不得不说，哈哈确实是黄忠的被动技能啊
 
 ### 鲁肃的老实人光环
+
+[关联剧情观测](../observations/README.md#鲁肃的老实人光环)
 
 - [115 · 06:11](https://www.bilibili.com/video/BV1MqT4ztE6p/?t=371)　新三的魯肃是不是老实人我不知道
 - [115 · 06:14](https://www.bilibili.com/video/BV1MqT4ztE6p/?t=374)　但我觉得他应该是自带一个老实人光环
@@ -372,20 +400,28 @@
 
 ### 曹操能闻出情报真假
 
+[关联剧情观测](../observations/README.md#曹操能闻出情报真假)
+
 - [131 · 06:11](https://www.bilibili.com/video/BV13G3CzWEvx/?t=371)　曹操的这个嗅觉灵敏度好像是概念级的
 - [131 · 06:14](https://www.bilibili.com/video/BV13G3CzWEvx/?t=374)　他能闻出情报的真假
 
 ### 许攸的顺风耳
 
+[关联剧情观测](../observations/README.md#许攸的顺风耳)
+
 - [082 · 11:40](https://www.bilibili.com/video/BV1nKZpYnEXy/?t=700)　这许攸的顺风耳神通明显已经练至大成了
 
 ### 江东之主轮班制
+
+[关联剧情观测](../observations/README.md#江东之主轮班制)
 
 - [169 · 20:31](https://www.bilibili.com/video/BV1ExJRzXEx5/?t=1231)　结果因为江东之主是轮班制
 - [169 · 20:34](https://www.bilibili.com/video/BV1ExJRzXEx5/?t=1234)　周瑜回到建康第一天他就下班了
 - [171 · 00:12](https://www.bilibili.com/video/BV1NJnhzYEwq/?t=12)　江东之主的位置再一次轮换给了周瑜和鲁肃
 
 ### 孙权锁定技祸首
+
+[关联剧情观测](../observations/README.md#孙权锁定技祸首)
 
 - [255 · 07:26](https://www.bilibili.com/video/BV16jcyz5EnL/?t=446)　我发现这新三孙权好像也有锁定技啊
 - [255 · 07:29](https://www.bilibili.com/video/BV16jcyz5EnL/?t=449)　只要江东之主的权限在他身上
@@ -394,16 +430,22 @@
 
 ### 江东大都督的代价
 
+[关联剧情观测](../observations/README.md#江东大都督的代价)
+
 - [174 · 01:25](https://www.bilibili.com/video/BV1hNHxzhEDv/?t=85)　当你成为大都督之后
 - [174 · 01:27](https://www.bilibili.com/video/BV1hNHxzhEDv/?t=87)　要时时刻刻承受天意侵蚀
 - [174 · 01:30](https://www.bilibili.com/video/BV1hNHxzhEDv/?t=90)　并且寿命大幅缩短
 
 ### 陈宫与蛐蛐心灵相通
 
+[关联剧情观测](../observations/README.md#陈宫与蛐蛐心灵相通)
+
 - [re04 · 13:13](https://www.bilibili.com/video/BV1GVVY6SEBh/?t=793)　陈宫必然是有和蛐蛐儿心灵相通的能力
 - [re04 · 13:16](https://www.bilibili.com/video/BV1GVVY6SEBh/?t=796)　能派蛐蛐儿探查情报
 
 ### 半人马华雄
+
+[关联剧情观测](../observations/README.md#半人马华雄)
 
 - [re08 · 19:25](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1165)　关羽斩杀半人马华雄
 - [re08 · 19:29](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1169)　新三国确实有半人马这种物种
@@ -477,6 +519,8 @@
 - [034 · 07:18](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=438)　新三国的马可能都是进行光合作用的
 
 ### 虚空诸侯
+
+[关联剧情观测](../observations/README.md#虚空诸侯)
 
 - [re08 · 09:15](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=555)　刘备和曹操都不是18路诸侯之一
 - [re08 · 09:19](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=559)　但是场地里面算上刘备和曹操—数
