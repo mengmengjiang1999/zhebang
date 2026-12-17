@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-106 条原理论 · 341 条蓝字摘录
+110 条原理论 · 353 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -146,3 +146,7 @@
 | [夷陵关隘投影拼接](README.md#夷陵关隘投影拼接) | [`Regions.Projection`](../Zhebang/Regions.lean#L52) | [`Regions.mixed`](../Zhebang/Regions.lean#L53) | 同一山脉可同时投影落凤坡与洛阳关。 |
 | [刘备徐州城内无敌](README.md#刘备徐州城内无敌) | [`Regions.Shield`](../Zhebang/Regions.lean#L34) | [`Regions.mustLeave`](../Zhebang/Regions.lean#L35) | 在徐州城内不会被消灭，出城只是必要条件。 |
 | [传送门空间扭曲后遗症](README.md#传送门空间扭曲后遗症) | [`Network.SideEffects`](../Zhebang/Network.lean#L65) | [`Network.localOnly`](../Zhebang/Network.lean#L66) | 区分局部颤动与板块漂移。局部扭曲可以单独出现。 |
+| [各地传送门与巴陵往返](README.md#各地传送门与巴陵往返) | [`Portals.examples`](../Zhebang/Portals.lean#L15) | [`Portals.returnTrip`](../Zhebang/Portals.lean#L19) | 逐例区分未指明方向、只提单程、明确往返。鲁肃往返巴陵的另一端未命名。不主张各期门同时开放。 |
+| [马腾传送门落点偏离许昌](README.md#马腾传送门落点偏离许昌) | [`Portals.offset`](../Zhebang/Portals.lean#L26) | [`Portals.outside`](../Zhebang/Portals.lean#L28) | 折棒猜测落点在城外，仍有路程。日行三百里不等于还剩三百里。 |
+| [荆州核心传送门迁到樊城](README.md#荆州核心传送门迁到樊城) | [`Portals.fanHub`](../Zhebang/Portals.lean#L34) | [`Portals.destinations`](../Zhebang/Portals.lean#L36) | 按迁址反问列举从樊城通向江东或汉中的备选出口，不认定发生了迁址。 |
+| [推进到固定地点解锁长安传送门](README.md#推进到固定地点解锁长安传送门) | [`Portals.unlock`](../Zhebang/Portals.lean#L42) | [`Portals.locked`](../Zhebang/Portals.lean#L44) | 到达未指名的触发点可开启长安路线。不要求所有路线都经此处。 |

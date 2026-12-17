@@ -13,6 +13,7 @@ sunQuestion	Ensemble	018	00:06:27,400	折棒	是不是孙坚不光是傻子	http
 sunAura	Ensemble,Traits	018	00:06:29,000	折棒	他还自带降智光环啊	https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=389
 nearby	Ensemble,Traits	018	00:06:30,800	折棒	周身一定范围内所有人跟他一块儿变傻子	https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=390
 caiElo	Abilities	020	00:00:03,600	折棒	上集说到，蔡瑁借三国ELO机制击杀孙坚	https://www.bilibili.com/video/BV1teBdYrERB/?t=3
+meiLink	Portals	028	00:08:31,200	折棒	长安和堳坞之间有传送门	https://www.bilibili.com/video/BV1XpBgYHE1i/?t=511
 eastSea	DragonKing	029	00:02:12,800	折棒	那徐州的东边它不是海吗	https://www.bilibili.com/video/BV1QsqfYHE8G/?t=132
 dragonKing	DragonKing	029	00:02:15,200	折棒	昨的，袁术是东海龙王啊！	https://www.bilibili.com/video/BV1QsqfYHE8G/?t=135
 eastBase	DragonKing	031	00:05:25,800	折棒	因为袁术在徐州东边嘛	https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=325
@@ -143,6 +144,7 @@ destined	Return,Signals	095	00:11:19,200	折棒	一定会被天意扭转成应�
 weather	Abilities	096	00:18:56,400	折棒	我觉得你徐庶这天气预报的能力	https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1136
 weatherCompare	Abilities	096	00:18:59,200	折棒	比诸葛孔明厉害多了	https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1139
 jiDrift	Geography	098	00:07:01,800	折棒	这新三国各州板块是真会漂移	https://www.bilibili.com/video/BV14hVjzVEit/?t=421
+xinLink	Portals	105	00:17:58,200	折棒	这近日新野和襄阳之间也开通了传送门呗	https://www.bilibili.com/video/BV12dEtzWEhu/?t=1078
 extra	Narrative	106	00:01:14,000	折棒	有的候一集就能在三个阵营之间反复横跳啊	https://www.bilibili.com/video/BV1DsJGzpEdp/?t=74
 caoSpeed	Pace	108	00:01:26,400	折棒	这曹操可以做到一日行军500里	https://www.bilibili.com/video/BV1WkJWz6ENa/?t=86
 notElite	Pace	108	00:01:29,600	折棒	而且不是虎豹骑	https://www.bilibili.com/video/BV1WkJWz6ENa/?t=89
@@ -151,6 +153,7 @@ speedPortal	Atlas,Pace	108	00:01:34,600	折棒	开个传送门直接能从徐州
 eight	Echoes	110	00:06:48,600	折棒	被整体向后移动了8到9年	https://www.bilibili.com/video/BV1a1jSzXEag/?t=408
 guarantee	Settlement	111	00:00:13,400	折棒	已经触发了保底机制	https://www.bilibili.com/video/BV1ctjBziEV1/?t=13
 truth	Narrative	111	00:00:27,200	折棒	双方犹如身处诚实大厅	https://www.bilibili.com/video/BV1ctjBziEV1/?t=27
+lakeLink	Portals	111	00:07:57,400	折棒	先一个传送门把他们瞬移到鄱阳湖	https://www.bilibili.com/video/BV1ctjBziEV1/?t=477
 huangGai	Abilities	113	00:00:29,000	折棒	剧情人物黄盖终于刷新了	https://www.bilibili.com/video/BV1iG7rzTEF4/?t=29
 ten	Echoes	113	00:08:42,200	折棒	顺延了10年嘛	https://www.bilibili.com/video/BV1iG7rzTEF4/?t=522
 local	Echoes	113	00:08:45,800	折棒	所以就得按照当前时间线来计算	https://www.bilibili.com/video/BV1iG7rzTEF4/?t=525
@@ -178,6 +181,8 @@ smell	Scenes	131	00:06:11,200	折棒	曹操的这个嗅觉灵敏度好像是概�
 truthBySmell	Scenes	131	00:06:14,600	折棒	他能闻出情报的真假	https://www.bilibili.com/video/BV13G3CzWEvx/?t=374
 marchBase	Pace	131	00:14:26,000	折棒	吕行300里	https://www.bilibili.com/video/BV13G3CzWEvx/?t=866
 normalPace	Pace	131	00:14:27,400	折棒	嗯，这个属于是新三国的基础行军速度啊	https://www.bilibili.com/video/BV13G3CzWEvx/?t=867
+farExit	Portals	131	00:14:34,200	折棒	看来这个传送门的落脚点是开的稍微远了点	https://www.bilibili.com/video/BV13G3CzWEvx/?t=874
+outsideXu	Portals	131	00:14:37,800	折棒	没直接开进许昌城里面来	https://www.bilibili.com/video/BV13G3CzWEvx/?t=877
 dayThree	Doctrine,Settlement	134	00:03:12,800	折棒	事不过三，第三天就到目的地了	https://www.bilibili.com/video/BV1fUuAzUECo/?t=192
 third	Doctrine,Settlement	134	00:03:20,200	折棒	事不过三，第三天就该攻下来了	https://www.bilibili.com/video/BV1fUuAzUECo/?t=200
 threeDays	Conversion	138	00:04:42,200	折棒	第三天后就做不了曹冲的师傅了	https://www.bilibili.com/video/BV1xug7ziEEt/?t=282
@@ -189,6 +194,8 @@ caoRen	Abilities	140	00:16:35,000	折棒	连曹操的垫子战术都学到了	ht
 nanField	Fields	141	00:08:14,400	折棒	这南郡城里面是设下了什么固有结界吗	https://www.bilibili.com/video/BV1Xs8GzUECQ/?t=494
 longer	Fields	141	00:08:28,400	折棒	越走路越长啊	https://www.bilibili.com/video/BV1Xs8GzUECQ/?t=508
 againSu	Characters	145	00:19:40,400	折棒	自带老实人光环呐	https://www.bilibili.com/video/BV1pXtVzYE7R/?t=1180
+jingSouth	Portals	146	00:04:33,600	折棒	咋的；曹军还能从许昌直接走传送门	https://www.bilibili.com/video/BV1PgtPzgEnX/?t=273
+jingArrival	Portals	146	00:04:36,600	折棒	，传送到荆南四郡跟刘备打呀	https://www.bilibili.com/video/BV1PgtPzgEnX/?t=276
 extraRegular	Casting	146	00:10:05,000	折棒	这是混出头了，转正了	https://www.bilibili.com/video/BV1PgtPzgEnX/?t=605
 zhaoGold	Abilities	148	00:20:41,400	折棒	赵云进入，了无敌金身状态	https://www.bilibili.com/video/BV161t8z3ExW/?t=1241
 zhaoJump	Abilities	149	00:13:20,800	折棒	不是，赵云也能瞬移是吧	https://www.bilibili.com/video/BV1S3tdz8EXo/?t=800
@@ -214,6 +221,7 @@ lag	Echoes	156	00:03:15,400	折棒	他们的时间线和世界其他地方要差
 earlyLink	Providence	157	00:00:46,000	折棒	然后触发灵魂锁链带死关张	https://www.bilibili.com/video/BV1duh2zDEwM/?t=46
 sharedFate	Providence	157	00:06:19,400	折棒	一旦触发灵魂锁链的同生共死效果	https://www.bilibili.com/video/BV1duh2zDEwM/?t=379
 boat	Atlas,Scenes	159	00:00:04,000	折棒	上回说到，刘备开着异次元空间船前往江东	https://www.bilibili.com/video/BV1sdaHzTEfw/?t=4
+balingReturn	Portals	160	00:02:32,000	折棒	就今天开传送门往返了一遍	https://www.bilibili.com/video/BV1cBarznEso/?t=152
 mother	Fate	161	00:00:25,000	折棒	江东之主的位置轮到了吴国太，	https://www.bilibili.com/video/BV15RaazmEbg/?t=25
 jade	Relics,Return	162	00:02:53,200	折棒	是凝聚着天意的传奇装备	https://www.bilibili.com/video/BV1vqYEz1ECi/?t=173
 bridge	Relics,Return	162	00:02:58,600	折棒	可以沟通阴阳	https://www.bilibili.com/video/BV1vqYEz1ECi/?t=178
@@ -377,6 +385,8 @@ boost	Discoveries,Pace	231	00:09:58,200	折棒	有了荆州就能日行400里	ht
 currency	Claims	232	00:14:47,200	折棒	那么，根据天子贬值论可知	https://www.bilibili.com/video/BV17vztB6EAF/?t=887
 value	Claims	232	00:14:49,800	折棒	称帝的人越多，天子越不值钱	https://www.bilibili.com/video/BV17vztB6EAF/?t=889
 inflation	Claims	232	00:15:01,000	折棒	这样才能天子超发，通货膨胀	https://www.bilibili.com/video/BV17vztB6EAF/?t=901
+fanChoice	Portals	233	00:12:48,400	折棒	你在樊城怎么才能做到南下江东西进汉中	https://www.bilibili.com/video/BV1DS6VBoEmd/?t=768
+hubMove	Portals	233	00:12:52,800	折棒	荆州的核心传送门迁到樊城了吗？	https://www.bilibili.com/video/BV1DS6VBoEmd/?t=772
 link	Discoveries	233	00:17:11,400	折棒	很显然，灵魂锁链上的其中一人死亡之后	https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1031
 delay	Discoveries,Providence	233	00:17:14,800	折棒	应该不是立刻带死剩下两人	https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1034
 settle	Discoveries	233	00:17:20,600	折棒	应该是灵魂锁链开始结算之后	https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1040
@@ -470,6 +480,8 @@ honest	Narrative	256	00:01:30,400	折棒	了不起，一开口便是大实话	ht
 threeLimit	Discoveries,Doctrine	257	00:04:47,800	折棒	可能是因为新三国固有的世界定律是事不过三	https://www.bilibili.com/video/BV1srwUziEi6/?t=287
 liaoHua	Casting	257	00:10:17,800	折棒	是唐小虎的化身之一	https://www.bilibili.com/video/BV1srwUziEi6/?t=617
 caoGate	Abilities	258	00:15:06,400	折棒	曹叡直接带军走传送门就过来了	https://www.bilibili.com/video/BV1k2wqzYEpu/?t=906
+fixedPoint	Portals	259	00:05:19,400	折棒	可能是推到固定地点	https://www.bilibili.com/video/BV11PAszqEDW/?t=319
+unlockGate	Portals	259	00:05:21,000	折棒	就能解锁一个通往长安的传送门	https://www.bilibili.com/video/BV11PAszqEDW/?t=321
 grantWord	Signals	259	00:16:05,400	折棒	天意临时授予诸葛亮一个言灵术	https://www.bilibili.com/video/BV11PAszqEDW/?t=965
 wei	SpaceTime	259	00:22:53,800	折棒	新三国的渭水可能也是个什么特殊领域	https://www.bilibili.com/video/BV11PAszqEDW/?t=1373
 switch	SpaceTime	259	00:22:57,000	折棒	它可以在道路和河流之间来回转换	https://www.bilibili.com/video/BV11PAszqEDW/?t=1377

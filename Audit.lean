@@ -287,3 +287,7 @@ open Zhebang
 #print axioms Fields.notShorter
 #print axioms Fields.changed
 #print axioms Fields.notUnique
+#print axioms Portals.returnTrip
+#print axioms Portals.outside
+#print axioms Portals.destinations
+#print axioms Portals.locked

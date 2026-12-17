@@ -105,3 +105,7 @@
 夷陵关隘投影拼接	Regions.Projection	Regions.mixed	同一山脉可同时投影落凤坡与洛阳关。
 刘备徐州城内无敌	Regions.Shield	Regions.mustLeave	在徐州城内不会被消灭，出城只是必要条件。
 传送门空间扭曲后遗症	Network.SideEffects	Network.localOnly	区分局部颤动与板块漂移。局部扭曲可以单独出现。
+各地传送门与巴陵往返	Portals.examples	Portals.returnTrip	逐例区分未指明方向、只提单程、明确往返。鲁肃往返巴陵的另一端未命名。不主张各期门同时开放。
+马腾传送门落点偏离许昌	Portals.offset	Portals.outside	折棒猜测落点在城外，仍有路程。日行三百里不等于还剩三百里。
+荆州核心传送门迁到樊城	Portals.fanHub	Portals.destinations	按迁址反问列举从樊城通向江东或汉中的备选出口，不认定发生了迁址。
+推进到固定地点解锁长安传送门	Portals.unlock	Portals.locked	到达未指名的触发点可开启长安路线。不要求所有路线都经此处。

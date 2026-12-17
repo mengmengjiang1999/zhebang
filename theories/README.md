@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 106 条说法 · 341 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 110 条说法 · 353 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -296,6 +296,38 @@
 - [re08 · 10:52](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=652)　走传送门有点外小的空间扭曲后遗症
 - [re08 · 19:13](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1153)　指不定是新三传送门开太频繁了
 - [re08 · 19:16](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1156)　触发了板块漂移机制
+
+### 各地传送门与巴陵往返
+
+[关联剧情观测](../observations/README.md#各地传送门与巴陵往返)
+
+- [028 · 08:31](https://www.bilibili.com/video/BV1XpBgYHE1i/?t=511)　长安和堳坞之间有传送门
+- [105 · 17:58](https://www.bilibili.com/video/BV12dEtzWEhu/?t=1078)　这近日新野和襄阳之间也开通了传送门呗
+- [111 · 07:57](https://www.bilibili.com/video/BV1ctjBziEV1/?t=477)　先一个传送门把他们瞬移到鄱阳湖
+- [146 · 04:33](https://www.bilibili.com/video/BV1PgtPzgEnX/?t=273)　咋的；曹军还能从许昌直接走传送门
+- [146 · 04:36](https://www.bilibili.com/video/BV1PgtPzgEnX/?t=276)　，传送到荆南四郡跟刘备打呀
+- [160 · 02:32](https://www.bilibili.com/video/BV1cBarznEso/?t=152)　就今天开传送门往返了一遍
+
+### 马腾传送门落点偏离许昌
+
+[关联剧情观测](../observations/README.md#马腾传送门落点偏离许昌)
+
+- [131 · 14:34](https://www.bilibili.com/video/BV13G3CzWEvx/?t=874)　看来这个传送门的落脚点是开的稍微远了点
+- [131 · 14:37](https://www.bilibili.com/video/BV13G3CzWEvx/?t=877)　没直接开进许昌城里面来
+
+### 荆州核心传送门迁到樊城
+
+[关联剧情观测](../observations/README.md#荆州核心传送门迁到樊城)
+
+- [233 · 12:48](https://www.bilibili.com/video/BV1DS6VBoEmd/?t=768)　你在樊城怎么才能做到南下江东西进汉中
+- [233 · 12:52](https://www.bilibili.com/video/BV1DS6VBoEmd/?t=772)　荆州的核心传送门迁到樊城了吗？
+
+### 推进到固定地点解锁长安传送门
+
+[关联剧情观测](../observations/README.md#推进到固定地点解锁长安传送门)
+
+- [259 · 05:19](https://www.bilibili.com/video/BV11PAszqEDW/?t=319)　可能是推到固定地点
+- [259 · 05:21](https://www.bilibili.com/video/BV11PAszqEDW/?t=321)　就能解锁一个通往长安的传送门
 
 ## 曹氏兵法与胜负
 

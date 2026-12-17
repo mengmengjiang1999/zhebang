@@ -19,6 +19,7 @@ import Zhebang.Geography
 import Zhebang.Narrative
 import Zhebang.Network
 import Zhebang.Pace
+import Zhebang.Portals
 import Zhebang.Providence
 import Zhebang.Readings
 import Zhebang.Regions
@@ -693,6 +694,30 @@ def theory_Network_localOnly : Theory :=
     ⟨⟨"re08", 494, 494, "00:19:13,800", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1153"⟩, "指不定是新三传送门开太频繁了"⟩,
     ⟨⟨"re08", 495, 495, "00:19:16,600", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1156"⟩, "触发了板块漂移机制"⟩]⟩
 
+def theory_Portals_returnTrip : Theory :=
+  ⟨"各地传送门与巴陵往返", ``Zhebang.Portals.examples, ``Zhebang.Portals.returnTrip,
+   [⟨⟨"028", 230, 230, "00:08:31,200", "https://www.bilibili.com/video/BV1XpBgYHE1i/?t=511"⟩, "长安和堳坞之间有传送门"⟩,
+    ⟨⟨"105", 485, 485, "00:17:58,200", "https://www.bilibili.com/video/BV12dEtzWEhu/?t=1078"⟩, "这近日新野和襄阳之间也开通了传送门呗"⟩,
+    ⟨⟨"111", 219, 219, "00:07:57,400", "https://www.bilibili.com/video/BV1ctjBziEV1/?t=477"⟩, "先一个传送门把他们瞬移到鄱阳湖"⟩,
+    ⟨⟨"146", 131, 131, "00:04:33,600", "https://www.bilibili.com/video/BV1PgtPzgEnX/?t=273"⟩, "咋的；曹军还能从许昌直接走传送门"⟩,
+    ⟨⟨"146", 132, 132, "00:04:36,600", "https://www.bilibili.com/video/BV1PgtPzgEnX/?t=276"⟩, "，传送到荆南四郡跟刘备打呀"⟩,
+    ⟨⟨"160", 94, 94, "00:02:32,000", "https://www.bilibili.com/video/BV1cBarznEso/?t=152"⟩, "就今天开传送门往返了一遍"⟩]⟩
+
+def theory_Portals_outside : Theory :=
+  ⟨"马腾传送门落点偏离许昌", ``Zhebang.Portals.offset, ``Zhebang.Portals.outside,
+   [⟨⟨"131", 349, 349, "00:14:34,200", "https://www.bilibili.com/video/BV13G3CzWEvx/?t=874"⟩, "看来这个传送门的落脚点是开的稍微远了点"⟩,
+    ⟨⟨"131", 350, 350, "00:14:37,800", "https://www.bilibili.com/video/BV13G3CzWEvx/?t=877"⟩, "没直接开进许昌城里面来"⟩]⟩
+
+def theory_Portals_destinations : Theory :=
+  ⟨"荆州核心传送门迁到樊城", ``Zhebang.Portals.fanHub, ``Zhebang.Portals.destinations,
+   [⟨⟨"233", 307, 307, "00:12:48,400", "https://www.bilibili.com/video/BV1DS6VBoEmd/?t=768"⟩, "你在樊城怎么才能做到南下江东西进汉中"⟩,
+    ⟨⟨"233", 308, 308, "00:12:52,800", "https://www.bilibili.com/video/BV1DS6VBoEmd/?t=772"⟩, "荆州的核心传送门迁到樊城了吗？"⟩]⟩
+
+def theory_Portals_locked : Theory :=
+  ⟨"推进到固定地点解锁长安传送门", ``Zhebang.Portals.unlock, ``Zhebang.Portals.locked,
+   [⟨⟨"259", 149, 149, "00:05:19,400", "https://www.bilibili.com/video/BV11PAszqEDW/?t=319"⟩, "可能是推到固定地点"⟩,
+    ⟨⟨"259", 150, 150, "00:05:21,000", "https://www.bilibili.com/video/BV11PAszqEDW/?t=321"⟩, "就能解锁一个通往长安的传送门"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -800,7 +825,11 @@ def allTheories : List Theory := [
   theory_Regions_longDetour,
   theory_Regions_mixed,
   theory_Regions_mustLeave,
-  theory_Network_localOnly]
+  theory_Network_localOnly,
+  theory_Portals_returnTrip,
+  theory_Portals_outside,
+  theory_Portals_destinations,
+  theory_Portals_locked]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -2173,6 +2202,62 @@ def obs_252_247 : Observation :=
    [],
    [theory_Fields_notUnique]⟩
 
+def obs_028_218 : Observation :=
+  ⟨"obs-028-218", ⟨"028", 218, 220, "00:08:04,200", "https://www.bilibili.com/video/BV1XpBgYHE1i/?t=484"⟩, .dialogue,
+   "台词命人去郿坞召吕布支援。",
+   ⟨.dialogue, .geography ⟨"长安", "派人求援的目的地", "郿坞", none, none⟩⟩,
+   [],
+   [theory_Portals_returnTrip]⟩
+
+def obs_105_479 : Observation :=
+  ⟨"obs-105-479", ⟨"105", 479, 484, "00:17:44,800", "https://www.bilibili.com/video/BV12dEtzWEhu/?t=1064"⟩, .dialogue,
+   "诸葛亮说该回去了，估计博望坡战事已近尾声，折棒感叹他说来就来。",
+   ⟨.dialogue, .character ⟨"诸葛亮", "谈回程", "提及博望坡战况"⟩⟩,
+   [],
+   [theory_Portals_returnTrip]⟩
+
+def obs_111_210 : Observation :=
+  ⟨"obs-111-210", ⟨"111", 210, 215, "00:07:30,600", "https://www.bilibili.com/video/BV1ctjBziEV1/?t=450"⟩, .dialogue,
+   "白字命水军出洞庭湖，折棒回放首播版时读作出鄱阳湖。",
+   ⟨.dialogue, .geography ⟨"水军出发水域", "白字与折棒所述首播版不同", "洞庭湖与鄱阳湖", none, none⟩⟩,
+   [],
+   [theory_Portals_returnTrip]⟩
+
+def obs_146_120 : Observation :=
+  ⟨"obs-146-120", ⟨"146", 120, 130, "00:04:03,000", "https://www.bilibili.com/video/BV1PgtPzgEnX/?t=243"⟩, .commentary,
+   "折棒回顾刘备已取南郡和襄阳，质疑曹操如何再联系荆南四郡。",
+   ⟨.commentary, .geography ⟨"曹操一方", "折棒质疑还能否联系", "荆南四郡", none, none⟩⟩,
+   [],
+   [theory_Portals_returnTrip]⟩
+
+def obs_160_90 : Observation :=
+  ⟨"obs-160-90", ⟨"160", 90, 93, "00:02:26,000", "https://www.bilibili.com/video/BV1cBarznEso/?t=146"⟩, .dialogue,
+   "鲁肃说亲自去了巴陵前线，折棒追问出行时间。",
+   ⟨.dialogue, .character ⟨"鲁肃", "自述到访", "巴陵前线"⟩⟩,
+   [],
+   [theory_Portals_returnTrip]⟩
+
+def obs_131_340 : Observation :=
+  ⟨"obs-131-340", ⟨"131", 340, 343, "00:14:20,200", "https://www.bilibili.com/video/BV13G3CzWEvx/?t=860"⟩, .dialogue,
+   "军报称马腾韩遂直奔许昌，马腾前锋已过乌石寨。",
+   ⟨.dialogue, .geography ⟨"乌石寨", "马腾前锋已过，目标为", "许昌", none, none⟩⟩,
+   [],
+   [theory_Portals_outside]⟩
+
+def obs_233_298 : Observation :=
+  ⟨"obs-233-298", ⟨"233", 298, 302, "00:12:33,800", "https://www.bilibili.com/video/BV1DS6VBoEmd/?t=753"⟩, .dialogue,
+   "台词假设曹丕屯兵樊城，视蜀吴胜负南下取江东或西进取汉中。",
+   ⟨.dialogue, .geography ⟨"樊城", "设想中的两路目标", "江东或汉中", none, none⟩⟩,
+   [],
+   [theory_Portals_destinations]⟩
+
+def obs_259_138 : Observation :=
+  ⟨"obs-259-138", ⟨"259", 138, 145, "00:05:00,800", "https://www.bilibili.com/video/BV11PAszqEDW/?t=300"⟩, .dialogue,
+   "台词称蜀军距长安不足百里，折棒认为只推进到渭水之西。",
+   ⟨.dialogue, .geography ⟨"蜀军", "台词称距不足百里", "长安", none, some ⟨.under, 100⟩⟩⟩,
+   [],
+   [theory_Portals_locked]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -2366,6 +2451,14 @@ def all : List Observation := [
   obs_168_71,
   obs_141_193,
   obs_271_447,
-  obs_252_247]
+  obs_252_247,
+  obs_028_218,
+  obs_105_479,
+  obs_111_210,
+  obs_146_120,
+  obs_160_90,
+  obs_131_340,
+  obs_233_298,
+  obs_259_138]
 
 end Zhebang.Observations

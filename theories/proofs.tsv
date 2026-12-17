@@ -179,6 +179,10 @@ People.sourceExists	Person.lean	37
 People.originalOnly	Person.lean	42
 People.symmetric	Person.lean	55
 People.recorded	Person.lean	58
+Portals.returnTrip	Portals.lean	19
+Portals.outside	Portals.lean	28
+Portals.destinations	Portals.lean	36
+Portals.locked	Portals.lean	44
 Providence.fixedResult	Providence.lean	15
 Providence.omitted	Providence.lean	20
 Providence.noAmbition	Providence.lean	34

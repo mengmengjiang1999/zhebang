@@ -42,6 +42,14 @@
 
 关联理论　[孙坚的降智光环](README.md#孙坚的降智光环)
 
+### obs-028-218
+
+[028 · 00:08:04](https://www.bilibili.com/video/BV1XpBgYHE1i/?t=484) · [双轨字幕 L218–220](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/028/context.tsv?plain=1#L218-L220) · 台词
+
+台词命人去郿坞召吕布支援。
+
+关联理论　[各地传送门与巴陵往返](README.md#各地传送门与巴陵往返)
+
 ### obs-029-59
 
 [029 · 00:01:50](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=110) · [双轨字幕 L59–68](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/029/context.tsv?plain=1#L59-L68) · 台词
@@ -434,6 +442,14 @@
 
 关联理论　[各州板块持续漂移](README.md#各州板块持续漂移)
 
+### obs-105-479
+
+[105 · 00:17:44](https://www.bilibili.com/video/BV12dEtzWEhu/?t=1064) · [双轨字幕 L479–484](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/105/context.tsv?plain=1#L479-L484) · 台词
+
+诸葛亮说该回去了，估计博望坡战事已近尾声，折棒感叹他说来就来。
+
+关联理论　[各地传送门与巴陵往返](README.md#各地传送门与巴陵往返)
+
 ### obs-108-46
 
 [108 · 00:01:07](https://www.bilibili.com/video/BV1WkJWz6ENa/?t=67) · [双轨字幕 L46–51](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/108/context.tsv?plain=1#L46-L51) · 台词
@@ -449,6 +465,14 @@
 折棒回顾追献帝时日行五百里的部队，特意说明并非虎豹骑，又提到从徐州赶回兖州的旧例。
 
 关联理论　[新三国道与传送门](README.md#新三国道与传送门) · [曹操普通部队日行五百里](README.md#曹操普通部队日行五百里)
+
+### obs-111-210
+
+[111 · 00:07:30](https://www.bilibili.com/video/BV1ctjBziEV1/?t=450) · [双轨字幕 L210–215](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/111/context.tsv?plain=1#L210-L215) · 台词
+
+白字命水军出洞庭湖，折棒回放首播版时读作出鄱阳湖。
+
+关联理论　[各地传送门与巴陵往返](README.md#各地传送门与巴陵往返)
 
 ### obs-114-145
 
@@ -538,6 +562,14 @@
 
 关联理论　[西凉的传送门技术](README.md#西凉的传送门技术) · [星夜赶路加成](README.md#星夜赶路加成)
 
+### obs-131-340
+
+[131 · 00:14:20](https://www.bilibili.com/video/BV13G3CzWEvx/?t=860) · [双轨字幕 L340–343](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/131/context.tsv?plain=1#L340-L343) · 台词
+
+军报称马腾韩遂直奔许昌，马腾前锋已过乌石寨。
+
+关联理论　[马腾传送门落点偏离许昌](README.md#马腾传送门落点偏离许昌)
+
 ### obs-131-342
 
 [131 · 00:14:22](https://www.bilibili.com/video/BV13G3CzWEvx/?t=862) · [双轨字幕 L342–344](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/131/context.tsv?plain=1#L342-L344) · 台词
@@ -569,6 +601,14 @@
 折棒称周瑜只走进城门两步，撤退时却往回厮杀了很久。
 
 关联理论　[南郡城退路越走越长](README.md#南郡城退路越走越长)
+
+### obs-146-120
+
+[146 · 00:04:03](https://www.bilibili.com/video/BV1PgtPzgEnX/?t=243) · [双轨字幕 L120–130](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/146/context.tsv?plain=1#L120-L130) · 转述
+
+折棒回顾刘备已取南郡和襄阳，质疑曹操如何再联系荆南四郡。
+
+关联理论　[各地传送门与巴陵往返](README.md#各地传送门与巴陵往返)
 
 ### obs-151-96
 
@@ -633,6 +673,14 @@
 孙权与鲁肃谈起刘备抵达建康，折棒说吴国太听见后大怒。
 
 关联理论　[二人密谋触发窃听](README.md#二人密谋触发窃听)
+
+### obs-160-90
+
+[160 · 00:02:26](https://www.bilibili.com/video/BV1cBarznEso/?t=146) · [双轨字幕 L90–93](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/160/context.tsv?plain=1#L90-L93) · 台词
+
+鲁肃说亲自去了巴陵前线，折棒追问出行时间。
+
+关联理论　[各地传送门与巴陵往返](README.md#各地传送门与巴陵往返)
 
 ### obs-162-78
 
@@ -1002,6 +1050,14 @@
 
 关联理论　[新三国道与传送门](README.md#新三国道与传送门) · [荆州核心传送门](README.md#荆州核心传送门) · [日行三百里与荆州加成](README.md#日行三百里与荆州加成)
 
+### obs-233-298
+
+[233 · 00:12:33](https://www.bilibili.com/video/BV1DS6VBoEmd/?t=753) · [双轨字幕 L298–302](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/233/context.tsv?plain=1#L298-L302) · 台词
+
+台词假设曹丕屯兵樊城，视蜀吴胜负南下取江东或西进取汉中。
+
+关联理论　[荆州核心传送门迁到樊城](README.md#荆州核心传送门迁到樊城)
+
 ### obs-233-398
 
 [233 · 00:17:09](https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1029) · [双轨字幕 L398–410](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/233/context.tsv?plain=1#L398-L410) · 转述
@@ -1185,6 +1241,14 @@
 折棒说七擒孟获在剧中只出现于台词，未见七次擒获的过程。
 
 关联理论　[事不过三](README.md#事不过三)
+
+### obs-259-138
+
+[259 · 00:05:00](https://www.bilibili.com/video/BV11PAszqEDW/?t=300) · [双轨字幕 L138–145](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/259/context.tsv?plain=1#L138-L145) · 台词
+
+台词称蜀军距长安不足百里，折棒认为只推进到渭水之西。
+
+关联理论　[推进到固定地点解锁长安传送门](README.md#推进到固定地点解锁长安传送门)
 
 ### obs-259-503
 

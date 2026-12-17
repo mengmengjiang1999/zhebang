@@ -1,6 +1,6 @@
 # 剧情观测库
 
-193 条观测 · 关联 106/106 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+201 条观测 · 关联 110/110 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -773,3 +773,31 @@
 [折棒原话](../theories/README.md#传送门空间扭曲后遗症) · [`Network.SideEffects`](../Zhebang/Network.lean#L65)
 
 - [obs-re08-289](scenes.md#obs-re08-289)　折棒复看关前画面，确认西凉军正中央出现颤动。
+
+### 各地传送门与巴陵往返
+
+[折棒原话](../theories/README.md#各地传送门与巴陵往返) · [`Portals.examples`](../Zhebang/Portals.lean#L15)
+
+- [obs-028-218](scenes.md#obs-028-218)　台词命人去郿坞召吕布支援。
+- [obs-105-479](scenes.md#obs-105-479)　诸葛亮说该回去了，估计博望坡战事已近尾声，折棒感叹他说来就来。
+- [obs-111-210](scenes.md#obs-111-210)　白字命水军出洞庭湖，折棒回放首播版时读作出鄱阳湖。
+- [obs-146-120](scenes.md#obs-146-120)　折棒回顾刘备已取南郡和襄阳，质疑曹操如何再联系荆南四郡。
+- [obs-160-90](scenes.md#obs-160-90)　鲁肃说亲自去了巴陵前线，折棒追问出行时间。
+
+### 马腾传送门落点偏离许昌
+
+[折棒原话](../theories/README.md#马腾传送门落点偏离许昌) · [`Portals.offset`](../Zhebang/Portals.lean#L26)
+
+- [obs-131-340](scenes.md#obs-131-340)　军报称马腾韩遂直奔许昌，马腾前锋已过乌石寨。
+
+### 荆州核心传送门迁到樊城
+
+[折棒原话](../theories/README.md#荆州核心传送门迁到樊城) · [`Portals.fanHub`](../Zhebang/Portals.lean#L34)
+
+- [obs-233-298](scenes.md#obs-233-298)　台词假设曹丕屯兵樊城，视蜀吴胜负南下取江东或西进取汉中。
+
+### 推进到固定地点解锁长安传送门
+
+[折棒原话](../theories/README.md#推进到固定地点解锁长安传送门) · [`Portals.unlock`](../Zhebang/Portals.lean#L42)
+
+- [obs-259-138](scenes.md#obs-259-138)　台词称蜀军距长安不足百里，折棒认为只推进到渭水之西。
