@@ -5,7 +5,7 @@ namespace Zhebang.World
 -- #satellite 以徐州为中心，按每转过四分之一圈采样。方位顺序是坐标约定。
 inductive Bearing where
   | north | east | south | west
-  deriving DecidableEq
+  deriving DecidableEq, Repr
 
 def quarter : Bearing → Bearing
   | .north => .east

@@ -1,4 +1,5 @@
 import Lean.Data.Name
+import Zhebang.World
 
 namespace Zhebang.Observations
 
@@ -29,16 +30,22 @@ structure Duration where
   unit : Period
   deriving Repr
 
+inductive TemporalRelation
+  | before | sameDay | during | comparison
+  deriving BEq, Repr
+
 structure Geography where
   place : String
   relation : String
   reference : String
+  bearing : Option World.Bearing
   distanceLi : Option Amount
   deriving Repr
 
 structure Time where
   first : String
-  later : String
+  second : String
+  relation : TemporalRelation
   elapsed : Option Duration
   deriving Repr
 
@@ -54,6 +61,7 @@ structure March where
   distanceLi : Option Amount
   duration : Option Duration
   dailyLi : Option Amount
+  purpose : Option String
   deriving Repr
 
 structure Character where

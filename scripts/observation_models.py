@@ -10,9 +10,9 @@ DEST = ROOT / 'Zhebang/Observations/Registry.lean'
 BASES = {'台词': 'dialogue', '画面': 'visualReport', '转述': 'commentary'}
 UNITS = dict(zip('日 夜 昼夜 半日 月 年 时辰'.split(), 'day night dayNight halfDay month year shichen'.split()))
 SCHEMA = {
-    '地理': ('geography', '地点 关系 参照地 距离里'),
-    '时间': ('time', '起始事件 后续事件 时长'),
-    '行军': ('march', '主体 状态 出发地 目的地 距离里 时长 日行里'),
+    '地理': ('geography', '地点 关系 参照地 方位 距离里'),
+    '时间': ('time', '起始事件 后续事件 时间关系 时长'),
+    '行军': ('march', '主体 状态 出发地 目的地 距离里 时长 日行里 行军目的'),
     '人物': ('character', '主体 行为 内容'),
     '信息': ('information', '传出者 接收者 时点 内容'),
     '社会': ('society', '主体 关系 对象'),
@@ -38,7 +38,12 @@ def field(k, v):
             return 'none'
         n, unit = re.fullmatch(r'([<>~]?[0-9]+)(.+)', v).groups()
         return f'some ⟨{amount(n)}, .{UNITS[unit]}⟩'
-    if k in ('出发地', '目的地', '传出者', '接收者'):
+    if k == '方位':
+        bearing = {'东': 'east', '南': 'south', '西': 'west', '北': 'north'}
+        return 'none' if v == '-' else 'some .' + bearing[v]
+    if k == '时间关系':
+        return '.' + {'先后': 'before', '同日': 'sameDay', '期间': 'during', '对照': 'comparison'}[v]
+    if k in ('行军目的', '出发地', '目的地', '传出者', '接收者'):
         return 'none' if v == '-' else 'some ' + quote(v)
     if k == '状态':
         if v not in ('reported', 'ordered', 'expected', 'questioned'):
@@ -54,6 +59,9 @@ def details():
     expected = {'观测编号', '类别', '记录方式'}
     for _, keys in SCHEMA.values():
         expected.update(keys.split())
+    tracks = defaultdict(set)
+    for _, _, _, track, _, _, oid, _, _ in rows(OUT / 'sources.tsv'):
+        tracks[oid].add(track)
     with (OUT / 'details.tsv').open() as f:
         reader = csv.DictReader(f, delimiter='\t')
         if set(reader.fieldnames) != expected or len(reader.fieldnames) != len(expected):
@@ -62,6 +70,9 @@ def details():
             oid = row.pop('观测编号')
             cat = row.pop('类别')
             basis = row.pop('记录方式')
+            track = '原片' if basis == '台词' else '折棒'
+            if track not in tracks[oid]:
+                raise ValueError((oid, basis, '来源轨道缺失'))
             tag, keys = SCHEMA[cat]
             if any(not v or v != v.strip() for v in row.values()):
                 raise ValueError((oid, row))
@@ -96,7 +107,7 @@ def generate():
         ep, first, last = re.split('[:-]', ref)
         oid = f'obs-{ep}-{first}'
         if oid not in facts:
-            continue
+            raise ValueError(f'观测缺少结构化记录 {oid}')
         records = facts.pop(oid)
         cue = transcript(ep)[int(first)-2]
         src = f'⟨"{ep}", {first}, {last}, "{cue[1]}", "{cue[-1]}"⟩'

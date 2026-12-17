@@ -210,49 +210,52 @@ def allTheories : List Theory := [
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
    "说到去看守徐州的北大门，折棒指出此行去的是小沛。",
-   ⟨.dialogue, .geography ⟨"徐州北大门", "守备任务指向", "小沛", none⟩⟩,
-   [],
+   ⟨.commentary, .geography ⟨"徐州北大门", "守备任务指向", "小沛", none, none⟩⟩,
+   [⟨.commentary, .geography ⟨"小沛", "折棒追问去小沛为何是守北大门", "徐州", some .north, none⟩⟩],
    [theory_Atlas_visits]⟩
 
 def obs_043_196 : Observation :=
   ⟨"obs-043-196", ⟨"043", 196, 199, "00:06:54,800", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=414"⟩, .dialogue,
    "陈宫让曹豹打开南城门。小沛在南边是折棒据进城方向提出的反问。",
-   ⟨.dialogue, .geography ⟨"南城门", "属于", "徐州", none⟩⟩,
-   [⟨.dialogue, .character ⟨"陈宫", "命曹豹开门", "南城门"⟩⟩],
+   ⟨.dialogue, .geography ⟨"南城门", "属于", "徐州", some .south, none⟩⟩,
+   [⟨.dialogue, .character ⟨"陈宫", "命曹豹开门", "南城门"⟩⟩,
+    ⟨.commentary, .geography ⟨"小沛", "折棒根据开南门反问", "徐州", some .south, none⟩⟩],
    [theory_Atlas_visits]⟩
 
 def obs_052_218 : Observation :=
   ⟨"obs-052-218", ⟨"052", 218, 228, "00:07:21,400", "https://www.bilibili.com/video/BV16XFjerEQu/?t=441"⟩, .dialogue,
    "吕布从徐州打小沛时下令到南关集结。折棒回顾此前两次相反的方向线索。",
-   ⟨.dialogue, .geography ⟨"南关", "出发集结点", "徐州", none⟩⟩,
-   [⟨.dialogue, .march ⟨"吕布军", .ordered, some "徐州", some "小沛", none, none, none⟩⟩],
+   ⟨.dialogue, .geography ⟨"南关", "出发集结点", "徐州", some .south, none⟩⟩,
+   [⟨.commentary, .march ⟨"吕布军", .ordered, some "徐州", some "小沛", none, none, none, none⟩⟩,
+    ⟨.commentary, .geography ⟨"小沛", "折棒根据南关集结判断", "徐州", some .south, none⟩⟩,
+    ⟨.commentary, .geography ⟨"小沛", "折棒回顾北大门说法", "徐州", some .north, none⟩⟩],
    [theory_Atlas_visits]⟩
 
 def obs_046_75 : Observation :=
   ⟨"obs-046-75", ⟨"046", 75, 86, "00:02:40,200", "https://www.bilibili.com/video/BV1TJwTecEpi/?t=160"⟩, .dialogue,
    "孙策对周瑜说这是十年来最高兴的一天。把十年从孙坚之死算起是折棒的读法。",
-   ⟨.dialogue, .time ⟨"孙策所说十年起点未明", "对周瑜称最高兴的一天", some ⟨⟨.exact, 10⟩, .year⟩⟩⟩,
+   ⟨.dialogue, .time ⟨"孙策所说十年起点未明", "对周瑜称最高兴的一天", .before, some ⟨⟨.exact, 10⟩, .year⟩⟩⟩,
    [],
    [theory_Atlas_changing]⟩
 
 def obs_171_153 : Observation :=
   ⟨"obs-171-153", ⟨"171", 153, 161, "00:04:50,000", "https://www.bilibili.com/video/BV1NJnhzYEwq/?t=290"⟩, .dialogue,
    "鲁肃说借地之约在两年前，折棒按甘夫人去世、赴吴娶亲的顺序回顾，称刘备在东吴只待了半年。",
-   ⟨.dialogue, .time ⟨"借地之约", "鲁肃催还", some ⟨⟨.exact, 2⟩, .year⟩⟩⟩,
-   [⟨.commentary, .time ⟨"刘备赴吴", "刘备返程", some ⟨⟨.exact, 6⟩, .month⟩⟩⟩],
+   ⟨.dialogue, .time ⟨"借地之约", "鲁肃催还", .before, some ⟨⟨.exact, 2⟩, .year⟩⟩⟩,
+   [⟨.commentary, .time ⟨"刘备赴吴", "刘备返程", .before, some ⟨⟨.exact, 6⟩, .month⟩⟩⟩],
    [theory_Atlas_changing]⟩
 
 def obs_123_222 : Observation :=
   ⟨"obs-123-222", ⟨"123", 222, 231, "00:12:04,000", "https://www.bilibili.com/video/BV1CxNmzBEkA/?t=724"⟩, .commentary,
    "折棒把江东的春水泛滥与曹操一侧的十一月隆冬并列。",
-   ⟨.commentary, .time ⟨"江东已是春暖时", "对岸曹军仍过十一月", none⟩⟩,
-   [⟨.commentary, .geography ⟨"江东", "隔江相对", "曹营", none⟩⟩],
+   ⟨.commentary, .time ⟨"江东已是春暖时", "对岸曹军仍过十一月", .comparison, none⟩⟩,
+   [⟨.commentary, .geography ⟨"江东", "隔江相对", "曹营", none, none⟩⟩],
    [theory_Atlas_driftApart]⟩
 
 def obs_127_186 : Observation :=
   ⟨"obs-127-186", ⟨"127", 186, 191, "00:06:33,200", "https://www.bilibili.com/video/BV18P3AzqEVP/?t=393"⟩, .visualReport,
    "剧中介绍华容道崎岖却近五十里，折棒认出镜头里又是那条大路，追问为何能把曹操赶往东吴。",
-   ⟨.visualReport, .geography ⟨"华容道", "比另一条路近", "另一条路", some ⟨.exact, 50⟩⟩⟩,
+   ⟨.dialogue, .geography ⟨"华容道", "比另一条路近", "另一条路", none, some ⟨.exact, 50⟩⟩⟩,
    [⟨.visualReport, .other ⟨"华容道", "镜头辨认", "折棒认作反复出现的大路"⟩⟩],
    [theory_Atlas_directed]⟩
 
@@ -266,64 +269,64 @@ def obs_191_202 : Observation :=
 def obs_108_54 : Observation :=
   ⟨"obs-108-54", ⟨"108", 54, 60, "00:01:24,000", "https://www.bilibili.com/video/BV1WkJWz6ENa/?t=84"⟩, .commentary,
    "折棒回顾追献帝时日行五百里的部队，特意说明并非虎豹骑，又提到从徐州赶回兖州的旧例。",
-   ⟨.commentary, .march ⟨"追献帝的曹军", .reported, none, none, none, none, some ⟨.exact, 500⟩⟩⟩,
-   [⟨.commentary, .march ⟨"曹军", .reported, some "徐州", some "兖州", none, none, none⟩⟩],
+   ⟨.commentary, .march ⟨"追献帝的曹军", .reported, none, none, none, none, some ⟨.exact, 500⟩, some "追献帝"⟩⟩,
+   [⟨.commentary, .march ⟨"曹军", .reported, some "徐州", some "兖州", none, none, none, none⟩⟩],
    [theory_Atlas_directed, theory_Pace_beyondJing]⟩
 
 def obs_181_233 : Observation :=
   ⟨"obs-181-233", ⟨"181", 233, 246, "00:08:55,000", "https://www.bilibili.com/video/BV1Wy4qzwE7D/?t=535"⟩, .dialogue,
    "马腾之子提出趁南下先取长安再占许昌。折棒又提起马腾从西凉赶到陈留会盟。",
-   ⟨.dialogue, .march ⟨"西凉军", .expected, some "西凉", some "长安", none, none, none⟩⟩,
-   [⟨.dialogue, .march ⟨"西凉军", .expected, some "长安", some "许昌", none, none, none⟩⟩,
-    ⟨.commentary, .march ⟨"马腾", .reported, some "西凉", some "陈留", none, none, none⟩⟩],
+   ⟨.dialogue, .march ⟨"西凉军", .expected, some "西凉", some "长安", none, none, none, none⟩⟩,
+   [⟨.dialogue, .march ⟨"西凉军", .expected, some "长安", some "许昌", none, none, none, none⟩⟩,
+    ⟨.commentary, .march ⟨"马腾", .reported, some "西凉", some "陈留", none, none, none, none⟩⟩],
    [theory_Atlas_sharedLead]⟩
 
 def obs_182_256 : Observation :=
   ⟨"obs-182-256", ⟨"182", 256, 267, "00:09:49,800", "https://www.bilibili.com/video/BV1RDWHzcEWf/?t=589"⟩, .dialogue,
    "镜头已到曹丕出城三十里迎接马腾，折棒追问马腾如何到得这么快。",
-   ⟨.dialogue, .march ⟨"曹丕", .reported, some "城内", some "城外迎接马腾处", some ⟨.exact, 30⟩, none, none⟩⟩,
+   ⟨.dialogue, .march ⟨"曹丕", .reported, some "城内", some "城外迎接马腾处", some ⟨.exact, 30⟩, none, none, some "迎接马腾"⟩⟩,
    [⟨.dialogue, .information ⟨none, some "马腾", "曹丕出迎", "曹丞相已接纳"⟩⟩],
    [theory_Atlas_sharedLead]⟩
 
 def obs_231_244 : Observation :=
   ⟨"obs-231-244", ⟨"231", 244, 248, "00:09:13,600", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=553"⟩, .dialogue,
    "诸葛亮说由荆州起兵，南征北伐，车船步马皆可日行百里。台词没有说是额外增加百里。",
-   ⟨.dialogue, .march ⟨"荆州出征部队", .expected, some "荆州", none, none, none, some ⟨.exact, 100⟩⟩⟩,
-   [⟨.dialogue, .geography ⟨"荆州", "四通八达", "南北各地", none⟩⟩],
+   ⟨.dialogue, .march ⟨"荆州出征部队", .expected, some "荆州", none, none, none, some ⟨.exact, 100⟩, none⟩⟩,
+   [⟨.dialogue, .geography ⟨"荆州", "四通八达", "南北各地", none, none⟩⟩],
    [theory_Atlas_directed, theory_Atlas_jingChoices, theory_Pace_rates]⟩
 
 def obs_262_450 : Observation :=
   ⟨"obs-262-450", ⟨"262", 450, 455, "00:16:03,200", "https://www.bilibili.com/video/BV1rGX4BCEft/?t=963"⟩, .commentary,
    "折棒回顾诸葛亮已推进至长安附近，还约孟达取洛阳，此时却又要回头守街亭。",
-   ⟨.commentary, .geography ⟨"街亭", "折棒认为应已在后方", "长安", none⟩⟩,
-   [⟨.commentary, .march ⟨"诸葛亮军", .reported, none, some "长安附近", none, none, none⟩⟩],
+   ⟨.commentary, .geography ⟨"街亭", "折棒认为应已在后方", "长安", none, none⟩⟩,
+   [⟨.commentary, .march ⟨"诸葛亮军", .reported, none, some "长安附近", none, none, none, none⟩⟩],
    [theory_Network_twoCities]⟩
 
 def obs_re08_489 : Observation :=
   ⟨"obs-re08-489", ⟨"re08", 489, 493, "00:19:05,000", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1145"⟩, .visualReport,
    "关羽出城斩华雄，折棒读出城门上的地名是当阳。",
-   ⟨.visualReport, .geography ⟨"出城斩华雄处", "城门题字", "当阳", none⟩⟩,
+   ⟨.visualReport, .geography ⟨"出城斩华雄处", "城门题字", "当阳", none, none⟩⟩,
    [],
    [theory_SpaceTime_fixedExcludesBusy]⟩
 
 def obs_287_74 : Observation :=
   ⟨"obs-287-74", ⟨"287", 74, 79, "00:01:35,800", "https://www.bilibili.com/video/BV17f5i6zEWA/?t=95"⟩, .commentary,
    "折棒把部队所在位置认作五丈原附近，随后复述司马懿沿渭水向祁山进军的命令。",
-   ⟨.commentary, .geography ⟨"司马懿部", "折棒定位于附近", "五丈原", none⟩⟩,
-   [⟨.commentary, .march ⟨"司马懿部", .ordered, none, some "祁山", none, none, none⟩⟩],
+   ⟨.commentary, .geography ⟨"司马懿部", "折棒定位于附近", "五丈原", none, none⟩⟩,
+   [⟨.commentary, .march ⟨"司马懿部", .ordered, none, some "祁山", none, none, none, none⟩⟩],
    [theory_Readings_clusterWithoutShortcut]⟩
 
 def obs_259_503 : Observation :=
   ⟨"obs-259-503", ⟨"259", 503, 509, "00:22:38,800", "https://www.bilibili.com/video/BV11PAszqEDW/?t=1358"⟩, .dialogue,
    "姜维与诸葛亮讨论渡河进攻时曹真可能趁半渡袭击。",
-   ⟨.dialogue, .geography ⟨"魏蜀两军", "隔河对峙", "渭水", none⟩⟩,
+   ⟨.commentary, .geography ⟨"魏蜀两军", "隔河对峙", "渭水", none, none⟩⟩,
    [⟨.dialogue, .information ⟨none, none, "渡河讨论", "曹真可能半渡而袭"⟩⟩],
    [theory_SpaceTime_weiCycle]⟩
 
 def obs_259_516 : Observation :=
   ⟨"obs-259-516", ⟨"259", 516, 520, "00:23:07,600", "https://www.bilibili.com/video/BV11PAszqEDW/?t=1387"⟩, .visualReport,
    "回看诸葛亮骂王朗的场面，折棒指出两军之间看不到刚才讨论的河。",
-   ⟨.visualReport, .geography ⟨"诸葛亮与王朗对阵处", "镜头中未见相隔的", "渭水", none⟩⟩,
+   ⟨.visualReport, .geography ⟨"诸葛亮与王朗对阵处", "镜头中未见相隔的", "渭水", none, none⟩⟩,
    [],
    [theory_SpaceTime_weiCycle]⟩
 
@@ -331,14 +334,14 @@ def obs_re01_473 : Observation :=
   ⟨"obs-re01-473", ⟨"re01", 473, 478, "00:18:44,400", "https://www.bilibili.com/video/BV1DHG66YE1i/?t=1124"⟩, .dialogue,
    "曹操说可取董卓首级，悬在长乐宫门。",
    ⟨.dialogue, .character ⟨"曹操", "声称取董卓首级", "悬于长乐宫门"⟩⟩,
-   [⟨.dialogue, .geography ⟨"长乐宫门", "曹操提及悬首位置", "长乐宫", none⟩⟩],
+   [⟨.dialogue, .geography ⟨"长乐宫门", "曹操提及悬首位置", "长乐宫", none, none⟩⟩],
    [theory_Atlas_otherBranch]⟩
 
 def obs_208_99 : Observation :=
   ⟨"obs-208-99", ⟨"208", 99, 105, "00:04:02,200", "https://www.bilibili.com/video/BV1U222B8Egs/?t=242"⟩, .commentary,
    "说到邺城漳水与铜雀台，折棒回顾曹操上回出场和长乐宫所在的许都。",
-   ⟨.commentary, .geography ⟨"铜雀台", "位于", "邺城", none⟩⟩,
-   [⟨.commentary, .geography ⟨"长乐宫", "折棒回顾所在地", "许都", none⟩⟩],
+   ⟨.commentary, .geography ⟨"铜雀台", "位于", "邺城", none, none⟩⟩,
+   [⟨.commentary, .geography ⟨"长乐宫", "折棒回顾所在地", "许都", none, none⟩⟩],
    [theory_Atlas_otherBranch]⟩
 
 def obs_054_54 : Observation :=
@@ -359,7 +362,7 @@ def obs_158_207 : Observation :=
   ⟨"obs-158-207", ⟨"158", 207, 214, "00:08:20,600", "https://www.bilibili.com/video/BV1j5hzzNEsj/?t=500"⟩, .visualReport,
    "刘备赴吴的镜头里折棒只数到一艘三桅快船，船上却要装五百士卒和大批聘礼。",
    ⟨.visualReport, .other ⟨"三桅快船", "装载", "五百士卒与大批聘礼"⟩⟩,
-   [⟨.visualReport, .march ⟨"刘备一行", .reported, none, some "江东", none, none, none⟩⟩],
+   [⟨.visualReport, .march ⟨"刘备一行", .reported, none, some "江东", none, none, none, none⟩⟩],
    [theory_Atlas_boatVariants]⟩
 
 def obs_200_240 : Observation :=
@@ -414,7 +417,7 @@ def obs_140_421 : Observation :=
 def obs_247_290 : Observation :=
   ⟨"obs-247-290", ⟨"247", 290, 298, "00:11:06,600", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=666"⟩, .dialogue,
    "司马懿回顾陆逊数月屡败、继而坚守，等待刘备师老兵疲再出击。",
-   ⟨.dialogue, .time ⟨"陆逊屡败", "坚守不战", none⟩⟩,
+   ⟨.dialogue, .time ⟨"陆逊屡败", "坚守不战", .before, none⟩⟩,
    [⟨.dialogue, .character ⟨"司马懿", "评价陆逊", "等待刘备师老兵疲"⟩⟩],
    [theory_Doctrine_deferred]⟩
 
@@ -428,15 +431,15 @@ def obs_213_157 : Observation :=
 def obs_269_316 : Observation :=
   ⟨"obs-269-316", ⟨"269", 316, 324, "00:10:09,800", "https://www.bilibili.com/video/BV1JWDtBME4o/?t=609"⟩, .commentary,
    "蜀军诈降胜过曹真，又撤进汉中埋伏追兵，诸葛亮另拨五万兵取陈仓。",
-   ⟨.commentary, .march ⟨"蜀军", .reported, none, some "汉中", none, none, none⟩⟩,
-   [⟨.commentary, .march ⟨"蜀军五万人", .ordered, none, some "陈仓", none, none, none⟩⟩,
-    ⟨.commentary, .time ⟨"诈降胜曹真", "撤回汉中埋伏追兵", none⟩⟩],
+   ⟨.commentary, .march ⟨"蜀军", .reported, none, some "汉中", none, none, none, none⟩⟩,
+   [⟨.dialogue, .march ⟨"蜀军五万人", .ordered, none, some "陈仓", none, none, none, none⟩⟩,
+    ⟨.commentary, .time ⟨"诈降胜曹真", "撤回汉中埋伏追兵", .before, none⟩⟩],
    [theory_Doctrine_cancelled, theory_Doctrine_preserved]⟩
 
 def obs_134_70 : Observation :=
   ⟨"obs-134-70", ⟨"134", 70, 74, "00:02:46,600", "https://www.bilibili.com/video/BV1fUuAzUECo/?t=166"⟩, .commentary,
    "曹操头两天都没回来，剧中据此判断第三天该回来，折棒质疑这个推法。",
-   ⟨.commentary, .time ⟨"曹操两日未归", "第三日被预计返回", none⟩⟩,
+   ⟨.commentary, .time ⟨"曹操两日未归", "第三日被预计返回", .before, none⟩⟩,
    [],
    [theory_Doctrine_differentLimits]⟩
 
@@ -458,42 +461,42 @@ def obs_283_567 : Observation :=
   ⟨"obs-283-567", ⟨"283", 567, 576, "00:19:17,000", "https://www.bilibili.com/video/BV1nBdABJEvC/?t=1157"⟩, .dialogue,
    "军报称魏延万骑已到、魏军溃败。折棒提到此前已报大寨被破，但画面里看不出来。",
    ⟨.dialogue, .information ⟨some "军士", some "诸葛亮", "报大寨被破之后", "魏延万骑已到魏军溃败"⟩⟩,
-   [⟨.dialogue, .time ⟨"大寨被报攻破", "魏延援军到达", none⟩⟩],
+   [⟨.commentary, .time ⟨"大寨被报攻破", "魏延援军到达", .before, none⟩⟩],
    [theory_Settlement_linked]⟩
 
 def obs_108_46 : Observation :=
   ⟨"obs-108-46", ⟨"108", 46, 51, "00:01:07,000", "https://www.bilibili.com/video/BV1WkJWz6ENa/?t=67"⟩, .dialogue,
    "刘备一行昨日走二十八里，今日十余里，估计曹军两日便能赶上。折棒由此对比早期追击速度。",
-   ⟨.dialogue, .march ⟨"刘备一行昨日", .reported, none, none, some ⟨.exact, 28⟩, some ⟨⟨.exact, 1⟩, .day⟩, none⟩⟩,
-   [⟨.dialogue, .march ⟨"刘备一行今日", .reported, none, none, some ⟨.over, 10⟩, none, none⟩⟩,
-    ⟨.dialogue, .march ⟨"曹军", .expected, none, none, none, some ⟨⟨.exact, 2⟩, .day⟩, none⟩⟩],
+   ⟨.dialogue, .march ⟨"刘备一行昨日", .reported, none, none, some ⟨.exact, 28⟩, some ⟨⟨.exact, 1⟩, .day⟩, none, some "赶往江夏"⟩⟩,
+   [⟨.dialogue, .march ⟨"刘备一行今日", .reported, none, none, some ⟨.over, 10⟩, none, none, some "赶往江夏"⟩⟩,
+    ⟨.dialogue, .march ⟨"曹军", .expected, none, none, none, some ⟨⟨.exact, 2⟩, .day⟩, none, some "追赶刘备"⟩⟩],
    [theory_Pace_beyondJing]⟩
 
 def obs_153_527 : Observation :=
   ⟨"obs-153-527", ⟨"153", 527, 533, "00:20:56,200", "https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1256"⟩, .dialogue,
    "鲁肃见明月当头，要马上渡江，说明天便可进荆州城，谢绝留宿。",
-   ⟨.dialogue, .march ⟨"鲁肃", .expected, none, some "荆州城", none, none, none⟩⟩,
-   [⟨.dialogue, .time ⟨"鲁肃当夜渡江计划", "次日预计进入荆州城", none⟩⟩],
+   ⟨.dialogue, .march ⟨"鲁肃", .expected, none, some "荆州城", none, none, none, none⟩⟩,
+   [⟨.dialogue, .time ⟨"鲁肃当夜渡江计划", "次日预计进入荆州城", .before, none⟩⟩],
    [theory_Pace_nightRange]⟩
 
 def obs_186_352 : Observation :=
   ⟨"obs-186-352", ⟨"186", 352, 355, "00:16:44,000", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1004"⟩, .dialogue,
    "曹操命各部星夜渡渭河，到河北扎营迎敌。",
-   ⟨.dialogue, .march ⟨"曹军", .ordered, none, some "渭河北岸", none, none, none⟩⟩,
-   [⟨.dialogue, .time ⟨"星夜渡河", "北岸扎营待敌", none⟩⟩],
+   ⟨.dialogue, .march ⟨"曹军", .ordered, none, some "渭河北岸", none, none, none, some "渡河扎营"⟩⟩,
+   [⟨.dialogue, .time ⟨"星夜渡河", "北岸扎营待敌", .before, none⟩⟩],
    [theory_Pace_nightRange]⟩
 
 def obs_068_41 : Observation :=
   ⟨"obs-068-41", ⟨"068", 41, 48, "00:00:47,200", "https://www.bilibili.com/video/BV1bT9BYcEFz/?t=47"⟩, .dialogue,
    "董承下令先锁起来，天明处死。折棒随即交代下人逃走。",
-   ⟨.dialogue, .time ⟨"董承下令锁人", "天明处死的计划", none⟩⟩,
+   ⟨.dialogue, .time ⟨"董承下令锁人", "天明处死的计划", .before, none⟩⟩,
    [⟨.dialogue, .character ⟨"董承", "命令", "天亮处死被捕下人"⟩⟩],
    [theory_Narrative_distinction]⟩
 
 def obs_272_35 : Observation :=
   ⟨"obs-272-35", ⟨"272", 35, 43, "00:00:36,600", "https://www.bilibili.com/video/BV1RDQHBEEaH/?t=36"⟩, .dialogue,
    "姜维受命带弓弩手伏击张郃，镜头转到险地，折棒追问姜维怎么先到了。",
-   ⟨.dialogue, .march ⟨"姜维所部", .ordered, none, some "剑阁", none, none, none⟩⟩,
+   ⟨.dialogue, .march ⟨"姜维所部", .ordered, none, some "剑阁", none, none, none, some "伏击张郃"⟩⟩,
    [⟨.dialogue, .character ⟨"姜维", "受命", "伏击张郃"⟩⟩],
    [theory_Doctrine_fixedFrame]⟩
 
@@ -535,15 +538,15 @@ def obs_248_355 : Observation :=
 def obs_260_345 : Observation :=
   ⟨"obs-260-345", ⟨"260", 345, 354, "00:12:00,600", "https://www.bilibili.com/video/BV1tqQXBbEZV/?t=720"⟩, .commentary,
    "诸葛亮给孟达指定出兵日期，折棒指出双方约在同一天分别攻打洛阳和长安。",
-   ⟨.commentary, .time ⟨"约定同日攻长安", "同日另一路攻洛阳", none⟩⟩,
-   [⟨.commentary, .march ⟨"孟达部", .ordered, none, some "洛阳", none, none, none⟩⟩],
+   ⟨.commentary, .time ⟨"约定同日攻长安", "同日另一路攻洛阳", .sameDay, none⟩⟩,
+   [⟨.commentary, .march ⟨"孟达部", .ordered, none, some "洛阳", none, none, none, none⟩⟩],
    [theory_Claims_singleCity]⟩
 
 def obs_037_27 : Observation :=
   ⟨"obs-037-27", ⟨"037", 27, 33, "00:00:37,800", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=37"⟩, .dialogue,
    "登上芒砀山时有人报出一天一夜走了五百多里。是否普通部队另见第 108 期回顾。",
-   ⟨.dialogue, .march ⟨"曹军", .reported, none, some "芒砀山", some ⟨.over, 500⟩, some ⟨⟨.exact, 1⟩, .dayNight⟩, none⟩⟩,
-   [⟨.dialogue, .time ⟨"出发", "登上芒砀山", some ⟨⟨.exact, 1⟩, .dayNight⟩⟩⟩],
+   ⟨.dialogue, .march ⟨"曹军", .reported, none, some "芒砀山", some ⟨.over, 500⟩, some ⟨⟨.exact, 1⟩, .dayNight⟩, none, none⟩⟩,
+   [⟨.dialogue, .time ⟨"出发", "登上芒砀山", .before, some ⟨⟨.exact, 1⟩, .dayNight⟩⟩⟩],
    [theory_Pace_beyondJing]⟩
 
 def obs_005_10 : Observation :=
@@ -551,7 +554,7 @@ def obs_005_10 : Observation :=
    "陈宫说袁绍已在平阳起兵，折棒问渤海太守为何去平阳起兵。两地同时起兵并非台词明说。",
    ⟨.dialogue, .information ⟨some "陈宫", some "曹操", "讨论投奔袁绍", "袁绍在平阳起兵"⟩⟩,
    [⟨.commentary, .society ⟨"袁绍", "太守辖地", "渤海"⟩⟩,
-    ⟨.commentary, .geography ⟨"平阳", "袁绍起兵地与任所对照", "渤海", none⟩⟩],
+    ⟨.commentary, .geography ⟨"平阳", "袁绍起兵地与任所对照", "渤海", none, none⟩⟩],
    [theory_Ensemble_possibleForAll, theory_Ensemble_yuanEditions]⟩
 
 def obs_005_23 : Observation :=
@@ -578,7 +581,7 @@ def obs_018_192 : Observation :=
 def obs_054_350 : Observation :=
   ⟨"obs-054-350", ⟨"054", 350, 354, "00:11:10,400", "https://www.bilibili.com/video/BV1o1PdeWEhd/?t=670"⟩, .commentary,
    "折棒回顾吕布把一家老小留在徐州，镜头里貂蝉却在下邳，也提出她可能随军出征。",
-   ⟨.commentary, .geography ⟨"下邳", "貂蝉出现处与此前家眷所在相异", "徐州", none⟩⟩,
+   ⟨.commentary, .geography ⟨"下邳", "貂蝉出现处与此前家眷所在相异", "徐州", none, none⟩⟩,
    [⟨.commentary, .character ⟨"貂蝉", "出现", "下邳"⟩⟩],
    [theory_Ensemble_diao]⟩
 
@@ -628,7 +631,7 @@ def obs_075_71 : Observation :=
   ⟨"obs-075-71", ⟨"075", 71, 76, "00:02:11,000", "https://www.bilibili.com/video/BV1osXTYWE2h/?t=131"⟩, .commentary,
    "折棒回顾刘备独自跑到山崖上，被许攸带去投袁绍。这时糜芳又在身边，中间如何会合没有交代。",
    ⟨.commentary, .character ⟨"糜芳", "出现在刘备身边", "许攸带刘备去投袁绍后"⟩⟩,
-   [⟨.commentary, .time ⟨"刘备独上山崖", "糜芳出现在刘备身边", none⟩⟩],
+   [⟨.commentary, .time ⟨"刘备独上山崖", "糜芳出现在刘备身边", .before, none⟩⟩],
    [theory_Ensemble_miFang]⟩
 
 def obs_076_2 : Observation :=
@@ -692,7 +695,7 @@ def obs_162_185 : Observation :=
    "甘露寺中赵云拔刀，折棒依次指出刘备身旁的简雍、孙乾单人镜头和赵云身后吴军中的同一张脸。",
    ⟨.visualReport, .character ⟨"孙乾", "折棒辨认替演", "赵云身后的东吴伏兵"⟩⟩,
    [⟨.visualReport, .character ⟨"简雍", "折棒辨认替演", "刘备身边的孙乾"⟩⟩,
-    ⟨.visualReport, .time ⟨"赵云拔刀", "吴军伏兵镜头", none⟩⟩],
+    ⟨.visualReport, .time ⟨"赵云拔刀", "吴军伏兵镜头", .before, none⟩⟩],
    [theory_Ensemble_workRecord]⟩
 
 def obs_263_55 : Observation :=
@@ -713,7 +716,7 @@ def obs_095_148 : Observation :=
   ⟨"obs-095-148", ⟨"095", 148, 151, "00:05:24,000", "https://www.bilibili.com/video/BV1hjLfz6Ex6/?t=324"⟩, .commentary,
    "折棒说前两天还在客馆当馆主的熟面孔，这回又成了荆州官员。",
    ⟨.commentary, .character ⟨"唐小虎", "折棒辨认出镜", "客馆馆主和荆州官员"⟩⟩,
-   [⟨.commentary, .time ⟨"客馆馆主镜头", "荆州官员镜头", none⟩⟩],
+   [⟨.commentary, .time ⟨"客馆馆主镜头", "荆州官员镜头", .before, none⟩⟩],
    [theory_Casting_tangCareer]⟩
 
 def obs_153_162 : Observation :=
@@ -791,7 +794,7 @@ def obs_219_298 : Observation :=
   ⟨"obs-219-298", ⟨"219", 298, 302, "00:11:30,400", "https://www.bilibili.com/video/BV1E3veB2EKs/?t=690"⟩, .visualReport,
    "前一个镜头关羽看起来与三十年前相仿，转过镜头眉毛胡子就全白了。镜头没有交代谁替他折寿。",
    ⟨.visualReport, .character ⟨"关羽", "外貌变化", "眉毛胡子突然全白"⟩⟩,
-   [⟨.visualReport, .time ⟨"上一镜仍与三十年前相仿", "下一镜须眉皆白", none⟩⟩],
+   [⟨.visualReport, .time ⟨"上一镜仍与三十年前相仿", "下一镜须眉皆白", .before, none⟩⟩],
    [theory_Ensemble_substitutes]⟩
 
 def obs_151_134 : Observation :=
@@ -827,7 +830,7 @@ def obs_169_469 : Observation :=
   ⟨"obs-169-469", ⟨"169", 469, 477, "00:20:22,000", "https://www.bilibili.com/video/BV1ExJRzXEx5/?t=1222"⟩, .commentary,
    "折棒按周瑜的说法回顾，刘备在江东时荆州空虚，但周瑜回建康后没有趁机进攻。",
    ⟨.commentary, .character ⟨"周瑜", "未趁机进攻", "刘备在江东时荆州空虚"⟩⟩,
-   [⟨.commentary, .time ⟨"周瑜回建康", "未能利用荆州空虚的机会", none⟩⟩],
+   [⟨.commentary, .time ⟨"周瑜回建康", "未能利用荆州空虚的机会", .before, none⟩⟩],
    [theory_Fate_sharedAndChanging]⟩
 
 def obs_171_11 : Observation :=
@@ -877,7 +880,7 @@ def obs_re08_499 : Observation :=
 def obs_131_342 : Observation :=
   ⟨"obs-131-342", ⟨"131", 342, 344, "00:14:22,800", "https://www.bilibili.com/video/BV13G3CzWEvx/?t=862"⟩, .dialogue,
    "军情中特别提到马腾所部日行三百里，未称所有部队都能达到这个速度。",
-   ⟨.dialogue, .march ⟨"马腾所部", .reported, none, none, none, none, some ⟨.exact, 300⟩⟩⟩,
+   ⟨.dialogue, .march ⟨"马腾所部", .reported, none, none, none, none, some ⟨.exact, 300⟩, none⟩⟩,
    [⟨.dialogue, .information ⟨none, none, "报马腾行军速度时", "前锋已过乌石寨"⟩⟩],
    [theory_Pace_rates]⟩
 
@@ -906,7 +909,7 @@ def obs_247_480 : Observation :=
   ⟨"obs-247-480", ⟨"247", 480, 491, "00:19:04,800", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=1144"⟩, .dialogue,
    "父子交谈期间静姝端着羹出现，司马懿夸她手艺见长。是否听见先前谈话并未明说。",
    ⟨.dialogue, .character ⟨"静姝", "送羹", "司马懿与司马昭交谈期间"⟩⟩,
-   [⟨.commentary, .time ⟨"父子谈话", "静姝端羹出现", none⟩⟩],
+   [⟨.commentary, .time ⟨"父子谈话", "静姝端羹出现", .during, none⟩⟩],
    [theory_Discoveries_thirdGuest, theory_Readings_thirdGuestRisk]⟩
 
 def obs_247_498 : Observation :=
@@ -934,7 +937,7 @@ def obs_199_138 : Observation :=
   ⟨"obs-199-138", ⟨"199", 138, 145, "00:05:03,800", "https://www.bilibili.com/video/BV1U8yABvErE/?t=303"⟩, .dialogue,
    "庞统说张松与张肃两府斜对门，交代如何送信时改用耳语，魏延接着问张松岂不要大祸临头。",
    ⟨.dialogue, .information ⟨some "庞统", some "魏延", "交代如何送信", "说两张府斜对门后改用耳语"⟩⟩,
-   [⟨.dialogue, .geography ⟨"张松府", "斜对", "张肃府", none⟩⟩,
+   [⟨.dialogue, .geography ⟨"张松府", "斜对", "张肃府", none, none⟩⟩,
     ⟨.dialogue, .society ⟨"张肃", "弟弟", "张松"⟩⟩],
    [theory_Ensemble_whisperBoundary]⟩
 
@@ -963,7 +966,7 @@ def obs_081_82 : Observation :=
   ⟨"obs-081-82", ⟨"081", 82, 89, "00:02:37,800", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=157"⟩, .dialogue,
    "谈到关张为何停在古城，话音刚落到要问大哥刘备，马上就有人报刘备来访。",
    ⟨.dialogue, .information ⟨some "报信者", none, "刚提要问刘备时", "刘备来访"⟩⟩,
-   [⟨.dialogue, .time ⟨"提到要问刘备", "报刘备来访", none⟩⟩],
+   [⟨.dialogue, .time ⟨"提到要问刘备", "报刘备来访", .before, none⟩⟩],
    [theory_Narrative_skippedDays]⟩
 
 def obs_121_221 : Observation :=
@@ -977,8 +980,8 @@ def obs_284_178 : Observation :=
   ⟨"obs-284-178", ⟨"284", 178, 188, "00:05:31,000", "https://www.bilibili.com/video/BV14gRRBiETx/?t=331"⟩, .dialogue,
    "说起祁山大营相距八十多里，折棒回放姜维说自己从寨楼上看见上方谷太平无事。",
    ⟨.dialogue, .information ⟨some "姜维", none, "寨楼观察后", "上方谷太平无事"⟩⟩,
-   [⟨.dialogue, .geography ⟨"祁山大营", "距离", "上方谷", some ⟨.over, 80⟩⟩⟩,
-    ⟨.dialogue, .march ⟨"祁山大营方向部队", .expected, some "祁山大营", some "上方谷", some ⟨.over, 80⟩, some ⟨⟨.over, 2⟩, .shichen⟩, none⟩⟩],
+   [⟨.dialogue, .geography ⟨"祁山大营", "距离", "上方谷", none, some ⟨.over, 80⟩⟩⟩,
+    ⟨.dialogue, .march ⟨"蜀军", .expected, some "祁山大营", some "上方谷", some ⟨.over, 80⟩, some ⟨⟨.over, 2⟩, .shichen⟩, none, none⟩⟩],
    [theory_Ensemble_jiangWei]⟩
 
 def obs_072_464 : Observation :=
@@ -1033,7 +1036,7 @@ def obs_re08_255 : Observation :=
 def obs_059_406 : Observation :=
   ⟨"obs-059-406", ⟨"059", 406, 416, "00:14:34,000", "https://www.bilibili.com/video/BV1BoNfeqEz1/?t=874"⟩, .dialogue,
    "徐州百姓回忆刘备担任徐州牧的九个月最太平，折棒对照陶谦死后的剧情，追问九个月从哪里算起。",
-   ⟨.dialogue, .time ⟨"刘备任徐州牧", "任期结束", some ⟨⟨.exact, 9⟩, .month⟩⟩⟩,
+   ⟨.dialogue, .time ⟨"刘备任徐州牧", "任期结束", .before, some ⟨⟨.exact, 9⟩, .month⟩⟩⟩,
    [⟨.dialogue, .society ⟨"刘备", "担任", "徐州牧"⟩⟩],
    [theory_Atlas_changing]⟩
 
@@ -1041,29 +1044,29 @@ def obs_123_235 : Observation :=
   ⟨"obs-123-235", ⟨"123", 235, 239, "00:12:34,200", "https://www.bilibili.com/video/BV1CxNmzBEkA/?t=754"⟩, .commentary,
    "折棒回述周瑜吐血倒地，醒后感叹人算不如天算。两岸时间被同步是他对这段反应的解释。",
    ⟨.commentary, .character ⟨"周瑜", "吐血后醒来", "感叹人算不如天算"⟩⟩,
-   [⟨.commentary, .time ⟨"吐血倒地", "醒后感慨", none⟩⟩],
+   [⟨.commentary, .time ⟨"吐血倒地", "醒后感慨", .before, none⟩⟩],
    [theory_Atlas_driftApart]⟩
 
 def obs_033_427 : Observation :=
   ⟨"obs-033-427", ⟨"033", 427, 436, "00:15:18,200", "https://www.bilibili.com/video/BV16FCjYFESW/?t=918"⟩, .dialogue,
    "报信说曹操半日大败吕布，折棒把返回兖州的行程与半日收复兖州分开谈。",
-   ⟨.dialogue, .time ⟨"曹操与吕布交战", "吕布战败", some ⟨⟨.exact, 1⟩, .halfDay⟩⟩⟩,
+   ⟨.dialogue, .time ⟨"曹操与吕布交战", "吕布战败", .before, some ⟨⟨.exact, 1⟩, .halfDay⟩⟩⟩,
    [⟨.dialogue, .information ⟨none, none, "刚接报时", "曹操半日大败吕布"⟩⟩,
-    ⟨.commentary, .march ⟨"曹军", .reported, some "徐州", some "兖州", none, none, none⟩⟩],
+    ⟨.commentary, .march ⟨"曹军", .reported, some "徐州", some "兖州", none, none, none, none⟩⟩],
    [theory_Atlas_directed]⟩
 
 def obs_048_284 : Observation :=
   ⟨"obs-048-284", ⟨"048", 284, 291, "00:10:32,200", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=632"⟩, .dialogue,
    "诏书要求各方出兵助讨袁术，名单里有马腾，折棒追问马腾怎样从西凉赶来。",
-   ⟨.dialogue, .march ⟨"马腾部", .ordered, none, none, none, none, none⟩⟩,
+   ⟨.dialogue, .march ⟨"马腾部", .ordered, none, none, none, none, none, some "讨袁术"⟩⟩,
    [⟨.dialogue, .information ⟨none, some "马腾等", "下诏讨袁术", "速速派兵"⟩⟩],
    [theory_Atlas_sharedLead]⟩
 
 def obs_131_246 : Observation :=
   ⟨"obs-131-246", ⟨"131", 246, 257, "00:10:06,000", "https://www.bilibili.com/video/BV13G3CzWEvx/?t=606"⟩, .commentary,
    "折棒区分进攻许昌与星夜突袭许昌，追问马腾韩遂如何一夜走完西凉到许昌的路并绕过沿途关卡。",
-   ⟨.commentary, .march ⟨"马腾韩遂部", .questioned, some "西凉", some "许昌", none, some ⟨⟨.exact, 1⟩, .night⟩, none⟩⟩,
-   [⟨.commentary, .march ⟨"马腾", .reported, some "西凉", some "陈留", none, none, none⟩⟩],
+   ⟨.commentary, .march ⟨"马腾韩遂部", .questioned, some "西凉", some "许昌", none, some ⟨⟨.exact, 1⟩, .night⟩, none, none⟩⟩,
+   [⟨.commentary, .march ⟨"马腾", .reported, some "西凉", some "陈留", none, none, none, none⟩⟩],
    [theory_Atlas_sharedLead, theory_Pace_nightRange]⟩
 
 def obs_088_528 : Observation :=
@@ -1086,6 +1089,277 @@ def obs_251_185 : Observation :=
    ⟨.commentary, .society ⟨"东吴前几任大都督", "任职", "东吴"⟩⟩,
    [⟨.commentary, .character ⟨"诸葛亮", "议论功高震主", "称前几任东吴大都督均不长寿"⟩⟩],
    [theory_Ensemble_price]⟩
+
+def obs_063_483 : Observation :=
+  ⟨"obs-063-483", ⟨"063", 483, 490, "00:17:23,400", "https://www.bilibili.com/video/BV1PSPFe5EzT/?t=1043"⟩, .dialogue,
+   "被问英雄为何怕打雷，刘备说迅雷乃天意，世人谁敢不畏天意。",
+   ⟨.dialogue, .character ⟨"刘备", "解释怕雷", "称迅雷乃天意"⟩⟩,
+   [],
+   [theory_Return_sameEnding]⟩
+
+def obs_095_254 : Observation :=
+  ⟨"obs-095-254", ⟨"095", 254, 268, "00:09:51,400", "https://www.bilibili.com/video/BV1hjLfz6Ex6/?t=591"⟩, .dialogue,
+   "有人催刘备从偏门逃走，他却说一辈子总在逃命，问能不能不逃，随后说听天由命。",
+   ⟨.dialogue, .character ⟨"刘备", "拒绝继续逃命", "询问能否不逃并说听天由命"⟩⟩,
+   [⟨.dialogue, .information ⟨none, some "刘备", "得知有性命之忧时", "催从偏门快走"⟩⟩],
+   [theory_Return_sameEnding, theory_Return_sameKnowledge]⟩
+
+def obs_276_143 : Observation :=
+  ⟨"obs-276-143", ⟨"276", 143, 154, "00:05:37,400", "https://www.bilibili.com/video/BV1jroTBoEQy/?t=337"⟩, .dialogue,
+   "司马懿说八卦阵变两仪太极阵，又谈两仪生八卦和八卦生两仪。折棒注意到顺序颠倒、四象也被跳过。",
+   ⟨.dialogue, .other ⟨"八卦阵", "阵法变化", "剧中既说两仪生八卦也说八卦生两仪"⟩⟩,
+   [⟨.dialogue, .character ⟨"司马懿", "介绍阵法", "八卦阵变两仪太极阵"⟩⟩],
+   [theory_Return_priority]⟩
+
+def obs_239_170 : Observation :=
+  ⟨"obs-239-170", ⟨"239", 170, 176, "00:06:44,400", "https://www.bilibili.com/video/BV18ncPzEER6/?t=404"⟩, .dialogue,
+   "张昭说上降表则东吴必胜，理由是刘备称帝后三足鼎立，缺一足天下必然崩塌。",
+   ⟨.dialogue, .character ⟨"张昭", "主张上降表", "称天下三足缺一必崩"⟩⟩,
+   [⟨.dialogue, .society ⟨"刘备", "身份变化", "称帝"⟩⟩],
+   [theory_Relics_beforeEnd]⟩
+
+def obs_200_169 : Observation :=
+  ⟨"obs-200-169", ⟨"200", 169, 175, "00:06:30,600", "https://www.bilibili.com/video/BV144UxB6E13/?t=390"⟩, .dialogue,
+   "庞统听说地名落凤坡，联想到自己的道号凤雏，称这里是上天赐的葬身之地，紧接着响起放箭令。",
+   ⟨.dialogue, .information ⟨some "报信者", some "庞统", "行至落凤坡", "得知地名为落凤坡"⟩⟩,
+   [⟨.dialogue, .character ⟨"庞统", "感叹葬身之地", "自称上天所赐"⟩⟩,
+    ⟨.dialogue, .time ⟨"庞统说出葬身之地", "放箭令响起", .before, none⟩⟩],
+   [theory_Return_sameEnding, theory_Return_fall, theory_Fate_lastNoLoop]⟩
+
+def obs_200_179 : Observation :=
+  ⟨"obs-200-179", ⟨"200", 179, 188, "00:07:01,600", "https://www.bilibili.com/video/BV144UxB6E13/?t=421"⟩, .dialogue,
+   "先前命令是放过前哨，等刘备大队再打。折棒指出庞统走在最前却已经遭到射击。",
+   ⟨.dialogue, .information ⟨none, none, "前哨到达时", "先放过前哨等刘备大队再打"⟩⟩,
+   [⟨.commentary, .time ⟨"下令放过前哨", "走在最前的庞统遭射击", .before, none⟩⟩],
+   [theory_Return_fall]⟩
+
+def obs_200_202 : Observation :=
+  ⟨"obs-200-202", ⟨"200", 202, 211, "00:07:49,000", "https://www.bilibili.com/video/BV144UxB6E13/?t=469"⟩, .visualReport,
+   "有人喊放箭，折棒回看镜头，提出张任本人可能没在场。发令者的身份未能据此确认。",
+   ⟨.visualReport, .other ⟨"放箭镜头", "发令者未明", "折棒质疑张任在场与否"⟩⟩,
+   [],
+   [theory_Return_fall]⟩
+
+def obs_200_368 : Observation :=
+  ⟨"obs-200-368", ⟨"200", 368, 375, "00:14:58,000", "https://www.bilibili.com/video/BV144UxB6E13/?t=898"⟩, .dialogue,
+   "刘备告诉将士前部遇袭、军师被射杀，号召为军师报仇。魏延如何幸免另见本期较早的追问。",
+   ⟨.dialogue, .information ⟨some "刘备", some "将士", "庞统遇袭后", "称军师已被射杀并号召报仇"⟩⟩,
+   [],
+   [theory_Atlas_pocketShield, theory_Return_fall]⟩
+
+def obs_228_273 : Observation :=
+  ⟨"obs-228-273", ⟨"228", 273, 278, "00:11:42,000", "https://www.bilibili.com/video/BV17zr9BDEux/?t=702"⟩, .visualReport,
+   "交出玉玺时，折棒对比从前的玉玺，称现在盒子的尺寸还不到原来玉玺本体的一半。",
+   ⟨.visualReport, .other ⟨"玉玺", "尺寸比较", "折棒称盒子不到从前玉玺本体一半大"⟩⟩,
+   [],
+   [theory_Return_moreThanPuppet]⟩
+
+def obs_162_78 : Observation :=
+  ⟨"obs-162-78", ⟨"162", 78, 84, "00:02:32,600", "https://www.bilibili.com/video/BV1vqYEz1ECi/?t=152"⟩, .dialogue,
+   "吴国太说每次面对江东故地吹起这支箫，就能看见孙坚和孙策。",
+   ⟨.dialogue, .character ⟨"吴国太", "自述见到亡者", "面对江东故地吹箫时见孙坚孙策"⟩⟩,
+   [⟨.dialogue, .other ⟨"玉箫", "吴国太自述", "吹箫能见孙坚孙策"⟩⟩],
+   [theory_Return_flute]⟩
+
+def obs_285_13 : Observation :=
+  ⟨"obs-285-13", ⟨"285", 13, 32, "00:00:09,400", "https://www.bilibili.com/video/BV1CY5t6sENm/?t=9"⟩, .commentary,
+   "上方谷火起，魏军齐唱风萧萧兮易水寒，司马懿正要自刎时下起暴雨。三件事按解说顺序记录。",
+   ⟨.commentary, .time ⟨"上方谷起火", "魏军合唱", .before, none⟩⟩,
+   [⟨.commentary, .time ⟨"魏军合唱", "司马懿将自刎时降雨", .before, none⟩⟩,
+    ⟨.commentary, .other ⟨"上方谷", "天气变化", "火起后暴雨"⟩⟩],
+   [theory_Return_downpour]⟩
+
+def obs_203_528 : Observation :=
+  ⟨"obs-203-528", ⟨"203", 528, 537, "00:20:04,200", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=1204"⟩, .dialogue,
+   "东城守将开门投降，刘璋听说刘备已入城，说自己不开城也会有人开城，感叹都是天意。此处是末路感言。",
+   ⟨.dialogue, .information ⟨some "报信者", some "刘璋", "东城开门后", "守将出降刘备已入城"⟩⟩,
+   [⟨.dialogue, .character ⟨"刘璋", "归因天意", "自己不开城也有人开"⟩⟩],
+   [theory_Fate_lastNoLoop]⟩
+
+def obs_206_466 : Observation :=
+  ⟨"obs-206-466", ⟨"206", 466, 477, "00:21:02,200", "https://www.bilibili.com/video/BV1uk2vBeESw/?t=1262"⟩, .commentary,
+   "关羽在长沙三郡问题上松口后，现场连喊大都督，折棒指出鲁肃单刀赴会刚结束就要退场。",
+   ⟨.commentary, .character ⟨"鲁肃", "单刀赴会后", "折棒称即将退场"⟩⟩,
+   [⟨.commentary, .time ⟨"关羽在长沙三郡问题上松口", "现场连喊大都督", .before, none⟩⟩],
+   [theory_Ensemble_price, theory_Providence_finiteUses]⟩
+
+def obs_208_7 : Observation :=
+  ⟨"obs-208-7", ⟨"208", 7, 11, "00:00:04,000", "https://www.bilibili.com/video/BV1U222B8Egs/?t=4"⟩, .commentary,
+   "下一段回顾把鲁肃走完单刀赴会剧情与即将下线连在一起。",
+   ⟨.commentary, .time ⟨"鲁肃单刀赴会", "折棒称已到退场时刻", .before, none⟩⟩,
+   [⟨.commentary, .society ⟨"鲁肃", "任职", "大都督"⟩⟩],
+   [theory_Ensemble_price, theory_Providence_finiteUses]⟩
+
+def obs_290_205 : Observation :=
+  ⟨"obs-290-205", ⟨"290", 205, 212, "00:08:44,600", "https://www.bilibili.com/video/BV1kCLb68E9X/?t=524"⟩, .visualReport,
+   "折棒比较高平陵之变前后的造型，称此前跨过二十年几乎不变，之后短短两年司马懿已明显衰老。",
+   ⟨.visualReport, .time ⟨"高平陵之变前对照起点", "经过二十年造型未变", .before, some ⟨⟨.exact, 20⟩, .year⟩⟩⟩,
+   [⟨.commentary, .time ⟨"高平陵之变", "司马懿去世的历史间隔", .before, some ⟨⟨.exact, 2⟩, .year⟩⟩⟩,
+    ⟨.visualReport, .character ⟨"司马懿", "造型变化", "高平陵之变后明显衰老"⟩⟩],
+   [theory_Return_acceleratedAge]⟩
+
+def obs_290_195 : Observation :=
+  ⟨"obs-290-195", ⟨"290", 195, 203, "00:08:22,000", "https://www.bilibili.com/video/BV1kCLb68E9X/?t=502"⟩, .visualReport,
+   "静姝墓前除了司马懿还有老太监。折棒回顾此人曾为曹睿赴前线传旨，高平陵之变后仍然出场。",
+   ⟨.visualReport, .character ⟨"老太监", "出现在静姝墓前", "高平陵之变后仍与司马懿同场"⟩⟩,
+   [⟨.commentary, .society ⟨"老太监", "曾奉命传旨", "曹睿"⟩⟩],
+   [theory_Return_detachedYetLimited]⟩
+
+def obs_290_213 : Observation :=
+  ⟨"obs-290-213", ⟨"290", 213, 222, "00:09:05,000", "https://www.bilibili.com/video/BV1kCLb68E9X/?t=545"⟩, .dialogue,
+   "司马懿问起当年谁送来静姝，老太监说是你的旧主，直呼曹丕的名字。",
+   ⟨.dialogue, .information ⟨some "老太监", some "司马懿", "墓前问起谁赠静姝时", "称赠送者为旧主曹丕"⟩⟩,
+   [⟨.dialogue, .society ⟨"司马懿", "旧主", "曹丕"⟩⟩,
+    ⟨.dialogue, .time ⟨"静姝被送到司马府", "司马懿问起此事", .before, some ⟨⟨.exact, 18⟩, .year⟩⟩⟩],
+   [theory_Return_detachedYetLimited]⟩
+
+def obs_290_229 : Observation :=
+  ⟨"obs-290-229", ⟨"290", 229, 233, "00:09:49,200", "https://www.bilibili.com/video/BV1kCLb68E9X/?t=589"⟩, .dialogue,
+   "老太监回顾十八年前曹丕送静姝到司马懿身边，命她听其言、观其行。",
+   ⟨.dialogue, .information ⟨some "曹丕", some "静姝", "十八年前", "命她听司马懿言语并观察其行事"⟩⟩,
+   [⟨.dialogue, .information ⟨some "老太监", some "司马懿", "墓前交谈时", "追述静姝当年受命"⟩⟩],
+   [theory_Discoveries_thirdGuest, theory_Return_detachedYetLimited]⟩
+
+def obs_re02_82 : Observation :=
+  ⟨"obs-re02-82", ⟨"re02", 82, 90, "00:02:13,200", "https://www.bilibili.com/video/BV17PG46BEer/?t=133"⟩, .visualReport,
+   "曹操刚被架出宴席，王允的管家已在门口等候。折棒追问坐在主位的王允何时传的令。",
+   ⟨.visualReport, .time ⟨"曹操被架离宴席", "刚到门口管家已在等候", .comparison, none⟩⟩,
+   [⟨.visualReport, .character ⟨"王允管家", "在门口等待", "曹操刚出门时已等候多时"⟩⟩],
+   [theory_Return_psychic]⟩
+
+def obs_re04_279 : Observation :=
+  ⟨"obs-re04-279", ⟨"re04", 279, 289, "00:10:38,000", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=638"⟩, .visualReport,
+   "结义报名时刘备一人念了三个名字。折棒观察关张何时张嘴，指出两人只跟着说了其中两句。",
+   ⟨.visualReport, .character ⟨"刘备", "结义报名", "一人念了三人的名字"⟩⟩,
+   [⟨.visualReport, .character ⟨"关羽和张飞", "结义时开口", "折棒只数到两句"⟩⟩,
+    ⟨.visualReport, .society ⟨"刘备", "结义", "关羽和张飞"⟩⟩],
+   [theory_Return_missingLine]⟩
+
+def obs_233_398 : Observation :=
+  ⟨"obs-233-398", ⟨"233", 398, 410, "00:17:09,200", "https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1029"⟩, .commentary,
+   "折棒按死亡先后回顾，关羽死时刘备和张飞都还活着，后来张飞遇害，刘备仍在。",
+   ⟨.commentary, .time ⟨"关羽死亡", "张飞遇害时刘备仍活着", .before, none⟩⟩,
+   [⟨.commentary, .society ⟨"关羽", "结义兄弟", "刘备和张飞"⟩⟩],
+   [theory_Return_missingLine, theory_Return_fork]⟩
+
+def obs_233_414 : Observation :=
+  ⟨"obs-233-414", ⟨"233", 414, 422, "00:17:51,400", "https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1071"⟩, .dialogue,
+   "张飞催问为何暂缓出兵，答复提到文武重臣认为国之巨贼是曹魏而非东吴。",
+   ⟨.dialogue, .information ⟨none, some "张飞", "追问暂缓出兵时", "众臣认为国之巨贼是曹魏而非东吴"⟩⟩,
+   [],
+   [theory_Return_fork]⟩
+
+def obs_236_50 : Observation :=
+  ⟨"obs-236-50", ⟨"236", 50, 63, "00:02:44,000", "https://www.bilibili.com/video/BV1eeFMzwELk/?t=164"⟩, .dialogue,
+   "刘备哭张飞时后悔没有早些伐吴，折棒另述范疆张达因完不成任务而杀张飞。这里没有成功复仇的例子。",
+   ⟨.dialogue, .character ⟨"刘备", "哭张飞", "后悔未早伐吴"⟩⟩,
+   [⟨.commentary, .time ⟨"范疆张达接到任务", "张飞被杀", .before, none⟩⟩],
+   [theory_Return_fork]⟩
+
+def obs_re01_77 : Observation :=
+  ⟨"obs-re01-77", ⟨"re01", 77, 87, "00:02:25,800", "https://www.bilibili.com/video/BV1DHG66YE1i/?t=145"⟩, .visualReport,
+   "折棒对照开头董卓拜相和结尾司马炎灭吴的镜头，指出同一画面在全剧首尾各出现一次。",
+   ⟨.visualReport, .other ⟨"开篇与结尾", "镜头重复", "董卓拜相与司马炎灭吴"⟩⟩,
+   [⟨.visualReport, .time ⟨"开篇董卓拜相", "结尾天下归司马氏", .before, none⟩⟩],
+   [theory_Return_endless]⟩
+
+def obs_re04_423 : Observation :=
+  ⟨"obs-re04-423", ⟨"re04", 423, 431, "00:16:39,600", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=999"⟩, .commentary,
+   "陈宫谈起曹操一向轻狂傲慢，折棒觉得口气像是早已熟识曹操。",
+   ⟨.commentary, .character ⟨"陈宫", "评价曹操", "一向轻狂傲慢"⟩⟩,
+   [],
+   [theory_Return_memoryExample]⟩
+
+def obs_re07_438 : Observation :=
+  ⟨"obs-re07-438", ⟨"re07", 438, 445, "00:15:33,000", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=933"⟩, .dialogue,
+   "张飞叫人请袁绍出来接驾，折棒将这句话与后来袁绍迎接刘备的场面相对照。",
+   ⟨.dialogue, .information ⟨some "张飞", none, "叫人请袁绍时", "要袁绍出来接驾"⟩⟩,
+   [⟨.dialogue, .character ⟨"张飞", "要求接驾", "请袁绍出来"⟩⟩],
+   [theory_Return_memoryExample]⟩
+
+def obs_re08_280 : Observation :=
+  ⟨"obs-re08-280", ⟨"re08", 280, 287, "00:10:09,600", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=609"⟩, .commentary,
+   "曹操把情报归于侍奉董卓的半年，折棒指出那时十八路诸侯还没有起兵讨董。",
+   ⟨.commentary, .time ⟨"曹操侍奉董卓搜集情报", "十八路诸侯起兵在后", .before, none⟩⟩,
+   [⟨.commentary, .information ⟨none, some "曹操", "自述侍奉董卓半年多时", "摸清后来用于讨董的情报"⟩⟩],
+   [theory_Return_memoryExample]⟩
+
+def obs_re02_300 : Observation :=
+  ⟨"obs-re02-300", ⟨"re02", 300, 307, "00:11:28,800", "https://www.bilibili.com/video/BV17PG46BEer/?t=688"⟩, .dialogue,
+   "曹操去见董卓，门卫已经放行，他却主动问为何不搜身看自己有没有带兵刃。",
+   ⟨.dialogue, .information ⟨some "曹操", some "门卫", "见董卓前主动发问", "为何不搜身检查兵刃"⟩⟩,
+   [⟨.dialogue, .character ⟨"曹操", "主动问为何不搜身", "门卫已放行"⟩⟩],
+   [theory_Return_endless, theory_Return_sameKnowledge]⟩
+
+def obs_223_201 : Observation :=
+  ⟨"obs-223-201", ⟨"223", 201, 206, "00:09:24,800", "https://www.bilibili.com/video/BV16Zi2BdEo1/?t=564"⟩, .dialogue,
+   "曹操说死不可怕，把死比作可以无忧安眠的凉爽夏夜。",
+   ⟨.dialogue, .character ⟨"曹操", "谈死亡", "比作可供安眠的凉爽夏夜"⟩⟩,
+   [],
+   [theory_Return_breakExists]⟩
+
+def obs_re02_334 : Observation :=
+  ⟨"obs-re02-334", ⟨"re02", 334, 338, "00:12:32,400", "https://www.bilibili.com/video/BV17PG46BEer/?t=752"⟩, .commentary,
+   "重看刺董情节时，折棒重新引用曹操临终时关于安眠的说法。",
+   ⟨.commentary, .other ⟨"刺董段落", "回引临终台词", "死是凉爽的夏夜"⟩⟩,
+   [],
+   [theory_Return_breakExists]⟩
+
+def obs_re02_469 : Observation :=
+  ⟨"obs-re02-469", ⟨"re02", 469, 478, "00:17:39,400", "https://www.bilibili.com/video/BV17PG46BEer/?t=1059"⟩, .dialogue,
+   "董卓当着曹操的面骂袁绍，说他今天纠集了十八路诸侯起兵反自己。",
+   ⟨.dialogue, .information ⟨some "董卓", some "曹操", "谈袁绍起兵时", "称今天纠集了十八路诸侯"⟩⟩,
+   [⟨.dialogue, .society ⟨"袁绍", "据董卓说召集", "十八路诸侯"⟩⟩],
+   [theory_Assembly_exactlyTwo, theory_Return_corrected]⟩
+
+def obs_re02_492 : Observation :=
+  ⟨"obs-re02-492", ⟨"re02", 492, 495, "00:18:27,000", "https://www.bilibili.com/video/BV17PG46BEer/?t=1107"⟩, .dialogue,
+   "曹操安抚董卓，说袁绍徒有虚名，十八镇诸侯也不是西凉军的对手。",
+   ⟨.dialogue, .information ⟨some "曹操", some "董卓", "听到袁绍起兵后", "称十八镇诸侯敌不过西凉军"⟩⟩,
+   [],
+   [theory_Return_corrected]⟩
+
+def obs_044_8 : Observation :=
+  ⟨"obs-044-8", ⟨"044", 8, 13, "00:00:03,600", "https://www.bilibili.com/video/BV1dBche3Eur/?t=3"⟩, .commentary,
+   "折棒回顾刘备回徐州后与吕布商定暂住小沛，随即列出东、西、南、北。这里是回顾，不能当成四次独立方位记录。",
+   ⟨.commentary, .geography ⟨"小沛", "折棒并列东、西、南、北四种说法", "徐州", none, none⟩⟩,
+   [⟨.commentary, .character ⟨"刘备", "与吕布商定", "暂住小沛"⟩⟩],
+   [theory_Atlas_visits]⟩
+
+def obs_159_7 : Observation :=
+  ⟨"obs-159-7", ⟨"159", 7, 10, "00:00:04,000", "https://www.bilibili.com/video/BV1sdaHzTEfw/?t=4"⟩, .commentary,
+   "折棒回顾刘备乘船赴江东，赵云带五百甲士在庐江镇置办聘礼，呼应上一期的船舱容量问题。",
+   ⟨.commentary, .march ⟨"刘备一行", .reported, none, some "江东", none, none, none, none⟩⟩,
+   [⟨.commentary, .character ⟨"赵云", "带五百甲士", "在庐江镇置办聘礼"⟩⟩],
+   [theory_Atlas_boatVariants]⟩
+
+def obs_159_11 : Observation :=
+  ⟨"obs-159-11", ⟨"159", 11, 16, "00:00:15,000", "https://www.bilibili.com/video/BV1sdaHzTEfw/?t=15"⟩, .commentary,
+   "孙权与鲁肃谈起刘备抵达建康，折棒说吴国太听见后大怒。",
+   ⟨.commentary, .information ⟨some "孙权和鲁肃", some "吴国太", "两人谈话期间", "刘备已抵达建康"⟩⟩,
+   [⟨.commentary, .character ⟨"吴国太", "得知消息后大怒", "刘备抵达建康"⟩⟩],
+   [theory_Discoveries_thirdGuest]⟩
+
+def obs_211_78 : Observation :=
+  ⟨"obs-211-78", ⟨"211", 78, 89, "00:02:15,800", "https://www.bilibili.com/video/BV1yPmqBwEDG/?t=135"⟩, .dialogue,
+   "司马懿建议联合孙权攻荆襄、事后平分。折棒指出汉中之战尚未开打，曹营已经在考虑联吴。",
+   ⟨.dialogue, .information ⟨some "司马懿", none, "汉中战前", "建议致书孙权合取荆襄事后平分"⟩⟩,
+   [⟨.dialogue, .march ⟨"孙权部", .expected, none, some "荆襄", none, none, none, some "合取荆襄"⟩⟩],
+   [theory_Conversion_unlimited]⟩
+
+def obs_214_8 : Observation :=
+  ⟨"obs-214-8", ⟨"214", 8, 18, "00:00:04,000", "https://www.bilibili.com/video/BV1JHqCBmEqu/?t=4"⟩, .dialogue,
+   "有人说魏王把所有将军都派上了战场，随后又说曹军锐气已尽。折棒回顾曹操在汉中的败仗。",
+   ⟨.dialogue, .information ⟨none, none, "汉中战事回顾时", "魏王已派所有将军上阵"⟩⟩,
+   [⟨.dialogue, .other ⟨"曹军", "士气", "被评价为锐气已尽"⟩⟩],
+   [theory_Doctrine_cancelled]⟩
+
+def obs_256_9 : Observation :=
+  ⟨"obs-256-9", ⟨"256", 9, 15, "00:00:09,000", "https://www.bilibili.com/video/BV1tfwbzpEoK/?t=9"⟩, .dialogue,
+   "朝臣又把伐蜀无功归咎于孙权。折棒接着讲到曹丕决定发兵伐吴。",
+   ⟨.dialogue, .information ⟨some "朝臣", some "曹丕", "伐蜀无功后", "归咎孙权"⟩⟩,
+   [⟨.commentary, .march ⟨"曹丕部", .expected, none, none, none, none, none, some "伐吴"⟩⟩],
+   [theory_Ensemble_rotation]⟩
 
 def all : List Observation := [
   obs_043_190,
@@ -1211,6 +1485,44 @@ def all : List Observation := [
   obs_131_246,
   obs_088_528,
   obs_131_145,
-  obs_251_185]
+  obs_251_185,
+  obs_063_483,
+  obs_095_254,
+  obs_276_143,
+  obs_239_170,
+  obs_200_169,
+  obs_200_179,
+  obs_200_202,
+  obs_200_368,
+  obs_228_273,
+  obs_162_78,
+  obs_285_13,
+  obs_203_528,
+  obs_206_466,
+  obs_208_7,
+  obs_290_205,
+  obs_290_195,
+  obs_290_213,
+  obs_290_229,
+  obs_re02_82,
+  obs_re04_279,
+  obs_233_398,
+  obs_233_414,
+  obs_236_50,
+  obs_re01_77,
+  obs_re04_423,
+  obs_re07_438,
+  obs_re08_280,
+  obs_re02_300,
+  obs_223_201,
+  obs_re02_334,
+  obs_re02_469,
+  obs_re02_492,
+  obs_044_8,
+  obs_159_7,
+  obs_159_11,
+  obs_211_78,
+  obs_214_8,
+  obs_256_9]
 
 end Zhebang.Observations
