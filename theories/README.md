@@ -10,10 +10,14 @@
 
 ### 小沛环徐州运动
 
+[关联剧情观测](../observations/README.md#小沛环徐州运动)
+
 - [044 · 00:17](https://www.bilibili.com/video/BV1dBche3Eur/?t=17)　这小沛可能是徐州的卫星
 - [044 · 00:20](https://www.bilibili.com/video/BV1dBche3Eur/?t=20)　它可以环绕徐州做圆周运动
 
 ### 时间流速不同
+
+[关联剧情观测](../observations/README.md#时间流速不同)
 
 - [046 · 03:09](https://www.bilibili.com/video/BV1TJwTecEpi/?t=189)　徐州那边流速最慢
 - [046 · 03:11](https://www.bilibili.com/video/BV1TJwTecEpi/?t=191)　徐州一天等于其他地方一年
@@ -22,11 +26,15 @@
 
 ### 隔江两岸的时间流速
 
+[关联剧情观测](../observations/README.md#隔江两岸的时间流速)
+
 - [123 · 12:15](https://www.bilibili.com/video/BV1CxNmzBEkA/?t=735)　这江的两岸时间流速不同
 - [123 · 12:17](https://www.bilibili.com/video/BV1CxNmzBEkA/?t=737)　他这边虽然已经天暖花开、春水泛滥了
 - [123 · 12:23](https://www.bilibili.com/video/BV1CxNmzBEkA/?t=743)　依然是隆冬严寒
 
 ### 新三国道与传送门
+
+[关联剧情观测](../observations/README.md#新三国道与传送门)
 
 - [127 · 06:50](https://www.bilibili.com/video/BV18P3AzqEVP/?t=410)　就能通过国道上的传送门去东吴是吧
 - [191 · 07:14](https://www.bilibili.com/video/BV13s1nBdEgJ/?t=434)　因为新三国国道本身就是传送点
@@ -36,25 +44,35 @@
 
 ### 西凉的传送门技术
 
+[关联剧情观测](../observations/README.md#西凉的传送门技术)
+
 - [181 · 09:04](https://www.bilibili.com/video/BV1Wy4qzwE7D/?t=544)　西凉应该掌握着最为发达的传送门技术
 - [182 · 09:58](https://www.bilibili.com/video/BV1RDWHzcEWf/?t=598)　西凉必定掌握着新三国道这个传送枢纽
 - [182 · 02:10](https://www.bilibili.com/video/BV1RDWHzcEWf/?t=130)　难道指的是让马腾给孙权开放传送门权限
 
 ### 荆州核心传送门
 
+[关联剧情观测](../observations/README.md#荆州核心传送门)
+
 - [231 · 09:29](https://www.bilibili.com/video/BV1LNzuBEE1z/?t=569)　荆州应该是具有新三国道的一个核心传送门
 
 ### 街亭传送枢纽
+
+[关联剧情观测](../observations/README.md#街亭传送枢纽)
 
 - [262 · 16:27](https://www.bilibili.com/video/BV1rGX4BCEft/?t=987)　街亭就是新三国道的传送枢纽之一
 - [262 · 16:23](https://www.bilibili.com/video/BV1rGX4BCEft/?t=983)　其实就是获得了街亭这边的至尊传送门权限
 
 ### 传送门与板块漂移
 
+[关联剧情观测](../observations/README.md#传送门与板块漂移)
+
 - [re08 · 19:13](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1153)　指不定是新三传送门开太频繁了
 - [re08 · 19:16](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1156)　触发了板块漂移机制
 
 ### 祁山、五丈原、陈仓贴在一起
+
+[关联剧情观测](../observations/README.md#祁山五丈原陈仓贴在一起)
 
 - [287 · 01:48](https://www.bilibili.com/video/BV17f5i6zEWA/?t=108)　我怀疑在新三国里面
 - [287 · 01:50](https://www.bilibili.com/video/BV17f5i6zEWA/?t=110)　祁山、五丈原、陈仓这几个地方
@@ -62,14 +80,20 @@
 
 ### 渭水特殊领域
 
+[关联剧情观测](../observations/README.md#渭水特殊领域)
+
 - [259 · 22:53](https://www.bilibili.com/video/BV11PAszqEDW/?t=1373)　新三国的渭水可能也是个什么特殊领域
 
 ### 长乐宫连锁酒店
+
+[关联剧情观测](../observations/README.md#长乐宫连锁酒店)
 
 - [re01 · 18:57](https://www.bilibili.com/video/BV1DHG66YE1i/?t=1137)　因为新三国的长乐宫是连锁大酒店嘛
 - [208 · 04:15](https://www.bilibili.com/video/BV1U222B8Egs/?t=255)　这个连锁长乐宫不也是在许都盖的吗
 
 ### 香炉定律
+
+[关联剧情观测](../observations/README.md#香炉定律)
 
 - [054 · 01:03](https://www.bilibili.com/video/BV1o1PdeWEhd/?t=63)　我觉得以后我们可以提出一个香炉定律
 - [054 · 01:06](https://www.bilibili.com/video/BV1o1PdeWEhd/?t=66)　当我们看到桌子左上角有香炉
@@ -77,6 +101,8 @@
 - [054 · 01:10](https://www.bilibili.com/video/BV1o1PdeWEhd/?t=70)　再看到这种台阶式的木地板和两边的烛台
 
 ### 随身携带的制式大营
+
+[关联剧情观测](../observations/README.md#随身携带的制式大营)
 
 - [070 · 01:13](https://www.bilibili.com/video/BV1ph92Y2EZg/?t=73)　可见，新三国所有军队的大营都是制式的
 - [070 · 01:16](https://www.bilibili.com/video/BV1ph92Y2EZg/?t=76)　应该是随身携带
@@ -86,9 +112,13 @@
 
 ### 异次元空间船
 
+[关联剧情观测](../observations/README.md#异次元空间船)
+
 - [159 · 00:04](https://www.bilibili.com/video/BV1sdaHzTEfw/?t=4)　上回说到，刘备开着异次元空间船前往江东
 
 ### 异次元空间与不可选中
+
+[关联剧情观测](../observations/README.md#异次元空间与不可选中)
 
 - [200 · 10:22](https://www.bilibili.com/video/BV144UxB6E13/?t=622)　得是躲到异次元空间去了
 - [200 · 10:24](https://www.bilibili.com/video/BV144UxB6E13/?t=624)　不可选中为目标
@@ -96,6 +126,8 @@
 ## 曹氏兵法与胜负
 
 ### 曹氏十六字兵法（ELO机制）
+
+[关联剧情观测](../observations/README.md#曹氏十六字兵法elo机制)
 
 - [066 · 03:06](https://www.bilibili.com/video/BV1mx9AYcEKf/?t=186)　曹操给曹丕的兵书上面
 - [066 · 03:08](https://www.bilibili.com/video/BV1mx9AYcEKf/?t=188)　估计就16个字儿
@@ -110,16 +142,22 @@
 
 ### 哀兵的伤亡人数判定
 
+[关联剧情观测](../observations/README.md#哀兵的伤亡人数判定)
+
 - [071 · 04:13](https://www.bilibili.com/video/BV1UmRYYHEth/?t=253)　曹操在这儿折损了几千人，已成哀兵
 - [071 · 04:17](https://www.bilibili.com/video/BV1UmRYYHEth/?t=257)　而哀兵必胜呀
 - [071 · 04:27](https://www.bilibili.com/video/BV1UmRYYHEth/?t=267)　因为这个机制只判定伤亡人数
 
 ### 曹操的垫子战术
 
+[关联剧情观测](../observations/README.md#曹操的垫子战术)
+
 - [247 · 11:39](https://www.bilibili.com/video/BV1BDfUBUELC/?t=699)　但曹操他就会用垫子战术
 - [247 · 11:41](https://www.bilibili.com/video/BV1BDfUBUELC/?t=701)　先小败、再大胜
 
 ### 陆逊延迟结算哀兵
+
+[关联剧情观测](../observations/README.md#陆逊延迟结算哀兵)
 
 - [247 · 11:43](https://www.bilibili.com/video/BV1BDfUBUELC/?t=703)　而陆逊这边呢
 - [247 · 11:44](https://www.bilibili.com/video/BV1BDfUBUELC/?t=704)　他可以不立刻触发哀兵必胜
@@ -129,6 +167,8 @@
 
 ### 汉中禁魔领域
 
+[关联剧情观测](../observations/README.md#汉中禁魔领域)
+
 - [213 · 05:49](https://www.bilibili.com/video/BV1y2qDBCEVC/?t=349)　这汉中应该是有什么天意展开的禁魔领域
 - [213 · 05:55](https://www.bilibili.com/video/BV1y2qDBCEVC/?t=355)　曹操先是事不过三失效
 - [213 · 05:57](https://www.bilibili.com/video/BV1y2qDBCEVC/?t=357)　然后骄兵必败失效
@@ -137,12 +177,16 @@
 
 ### 汉中胜负规则
 
+[关联剧情观测](../observations/README.md#汉中胜负规则)
+
 - [269 · 10:33](https://www.bilibili.com/video/BV1JWDtBME4o/?t=633)　胜兵必胜
 - [269 · 10:34](https://www.bilibili.com/video/BV1JWDtBME4o/?t=634)　骄兵必骄
 - [269 · 10:35](https://www.bilibili.com/video/BV1JWDtBME4o/?t=635)　败兵必败
 - [269 · 10:36](https://www.bilibili.com/video/BV1JWDtBME4o/?t=636)　哀兵必哀
 
 ### 事不过三
+
+[关联剧情观测](../observations/README.md#事不过三)
 
 - [257 · 04:47](https://www.bilibili.com/video/BV1srwUziEi6/?t=287)　可能是因为新三国固有的世界定律是事不过三
 - [134 · 03:12](https://www.bilibili.com/video/BV1fUuAzUECo/?t=192)　事不过三，第三天就到目的地了
@@ -151,6 +195,8 @@
 
 ### 中军大寨与败阵判定
 
+[关联剧情观测](../observations/README.md#中军大寨与败阵判定)
+
 - [283 · 19:35](https://www.bilibili.com/video/BV1nBdABJEvC/?t=1175)　中军大寨被攻破了
 - [283 · 19:37](https://www.bilibili.com/video/BV1nBdABJEvC/?t=1177)　才会判定为蜀军败阵
 - [283 · 19:40](https://www.bilibili.com/video/BV1nBdABJEvC/?t=1180)　那蜀军就成了哀兵
@@ -158,10 +204,14 @@
 
 ### 日行三百里与荆州加成
 
+[关联剧情观测](../observations/README.md#日行三百里与荆州加成)
+
 - [231 · 09:55](https://www.bilibili.com/video/BV1LNzuBEE1z/?t=595)　比如基础速度是日行300里
 - [231 · 09:58](https://www.bilibili.com/video/BV1LNzuBEE1z/?t=598)　有了荆州就能日行400里
 
 ### 曹操普通部队日行五百里
+
+[关联剧情观测](../observations/README.md#曹操普通部队日行五百里)
 
 - [108 · 01:26](https://www.bilibili.com/video/BV1WkJWz6ENa/?t=86)　这曹操可以做到一日行军500里
 - [108 · 01:29](https://www.bilibili.com/video/BV1WkJWz6ENa/?t=89)　而且不是虎豹骑
@@ -169,16 +219,22 @@
 
 ### 星夜赶路加成
 
+[关联剧情观测](../observations/README.md#星夜赶路加成)
+
 - [153 · 21:20](https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1280)　星夜赶路是有加成的
 - [153 · 21:22](https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1282)　而相对应的白天行动可能会有诸多限制
 - [186 · 16:59](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1019)　星夜有额外加成
 
 ### 星夜不能处决
 
+[关联剧情观测](../observations/README.md#星夜不能处决)
+
 - [068 · 00:48](https://www.bilibili.com/video/BV1bT9BYcEFz/?t=48)　由于新三国按照设定不能星夜处死人
 - [068 · 00:52](https://www.bilibili.com/video/BV1bT9BYcEFz/?t=52)　只能星夜赶路
 
 ### 伏兵无视距离
+
+[关联剧情观测](../observations/README.md#伏兵无视距离)
 
 - [272 · 01:15](https://www.bilibili.com/video/BV1RDQHBEEaH/?t=75)　很多时候，只要你决定设伏
 - [272 · 01:17](https://www.bilibili.com/video/BV1RDQHBEEaH/?t=77)　i就可以无视距离
@@ -186,10 +242,14 @@
 
 ### 野生中立伏兵不下山
 
+[关联剧情观测](../observations/README.md#野生中立伏兵不下山)
+
 - [275 · 06:03](https://www.bilibili.com/video/BV1A6dDBWEEW/?t=363)　新三世界的野生中立伏兵是从不下山的
 - [287 · 08:29](https://www.bilibili.com/video/BV17f5i6zEWA/?t=509)　只喊杀不下山的行为也很眼熟啊
 
 ### 荆益连携与无尽资源
+
+[关联剧情观测](../observations/README.md#荆益连携与无尽资源)
 
 - [231 · 08:53](https://www.bilibili.com/video/BV1LNzuBEE1z/?t=533)　之前说益州有无尽资源
 - [231 · 08:57](https://www.bilibili.com/video/BV1LNzuBEE1z/?t=537)　这是不准确的
@@ -199,6 +259,8 @@
 
 ### 诸葛亮的人体炼成术
 
+[关联剧情观测](../observations/README.md#诸葛亮的人体炼成术)
+
 - [210 · 20:27](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1227)　诸葛亮的人体炼成术他就是吃钱粮
 - [210 · 20:30](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1230)　只要钱粮充足
 - [210 · 20:32](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1232)　要多少兵马就有多少兵马
@@ -206,10 +268,14 @@
 
 ### 陆逊的火无敌光环
 
+[关联剧情观测](../observations/README.md#陆逊的火无敌光环)
+
 - [248 · 15:36](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=936)　陆逊在这儿把火无敌给吴军一套
 - [248 · 15:39](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=939)　，吴军就能立马无视一切火伤
 
 ### 长安洛阳联动
+
+[关联剧情观测](../observations/README.md#长安洛阳联动)
 
 - [260 · 12:19](https://www.bilibili.com/video/BV1tqQXBbEZV/?t=739)　长安洛阳必须被一起攻打才能掉血？
 

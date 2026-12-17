@@ -19,6 +19,12 @@ cd zhebang
 
 已有工作副本在拉取主仓库后，运行 `git submodule update --init --recursive`。从迁移前的个人仓库克隆的用户可先执行 `git remote set-url origin https://github.com/new3-research/zhebang.git`。网页链接指向各库的最新版本，复现模型时以主仓库锁定的提交为准。
 
+## 剧情观测库
+
+[按理论查观测](observations/README.md) · [按期查史料与关联理论](observations/scenes.md) · [观测数据表](observations/events.tsv)
+
+例如[小沛](observations/README.md#小沛环徐州运动)的北大门、南城门和南关集结分别记录。每条观测可回看双轨字幕与视频，也能查到折棒提出解释时的蓝字和已有 Lean 定义。台词、镜头描述和解说转述分开标注。
+
 ## 折棒原理论库
 
 [查看 87 条原理论与 Lean 模型的逐条对照](theories/models.md) · [下载对照表](theories/models.tsv)
