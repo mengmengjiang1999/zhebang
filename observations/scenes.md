@@ -282,6 +282,14 @@
 
 关联理论　[哀兵的伤亡人数判定](README.md#哀兵的伤亡人数判定)
 
+### obs-071-196
+
+[071 · 00:06:32](https://www.bilibili.com/video/BV1UmRYYHEth/?t=392) · [双轨字幕 L196–197](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/071/context.tsv?plain=1#L196-L197) · 台词
+
+曹军说必须把刘备引出城才能消灭他。
+
+关联理论　[刘备徐州城内无敌](README.md#刘备徐州城内无敌)
+
 ### obs-072-464
 
 [072 · 00:16:31](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=991) · [双轨字幕 L464–470](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/072/context.tsv?plain=1#L464-L470) · 台词
@@ -322,6 +330,22 @@
 
 关联理论　[文关羽孙乾、武关羽周仓](README.md#文关羽孙乾武关羽周仓)
 
+### obs-081-59
+
+[081 · 00:01:49](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=109) · [双轨字幕 L59–63](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/081/context.tsv?plain=1#L59-L63) · 台词
+
+周仓说恶盗霸占古城，方圆三百里无人敢惹。
+
+关联理论　[张飞古城三百里无敌领域](README.md#张飞古城三百里无敌领域)
+
+### obs-081-76
+
+[081 · 00:02:24](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=144) · [双轨字幕 L76–78](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/081/context.tsv?plain=1#L76-L78) · 台词
+
+折棒回顾距汝南不足八十里，画面字幕另说汝南距此不足二百里。
+
+关联理论　[张飞古城三百里无敌领域](README.md#张飞古城三百里无敌领域)
+
 ### obs-081-82
 
 [081 · 00:02:37](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=157) · [双轨字幕 L82–89](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/081/context.tsv?plain=1#L82-L89) · 台词
@@ -337,6 +361,14 @@
 屋内吟诗，许攸人还没进门就接话称赞押韵。折棒说类似场面已见过至少四次。
 
 关联理论　[许攸的顺风耳](README.md#许攸的顺风耳)
+
+### obs-083-268
+
+[083 · 00:11:10](https://www.bilibili.com/video/BV1eqfNYFE9D/?t=670) · [双轨字幕 L268–270](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/083/context.tsv?plain=1#L268-L270) · 台词
+
+有人报此处距许昌一百三十里，未称这是古城到许昌的距离。
+
+关联理论　[张飞古城三百里无敌领域](README.md#张飞古城三百里无敌领域)
 
 ### obs-087-79
 
@@ -530,6 +562,14 @@
 
 关联理论　[曹操的垫子战术](README.md#曹操的垫子战术)
 
+### obs-141-193
+
+[141 · 00:08:17](https://www.bilibili.com/video/BV1Xs8GzUECQ/?t=497) · [双轨字幕 L193–199](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/141/context.tsv?plain=1#L193-L199) · 画面
+
+折棒称周瑜只走进城门两步，撤退时却往回厮杀了很久。
+
+关联理论　[南郡城退路越走越长](README.md#南郡城退路越走越长)
+
 ### obs-151-96
 
 [151 · 00:03:54](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=234) · [双轨字幕 L96–101](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/151/context.tsv?plain=1#L96-L101) · 画面
@@ -617,6 +657,14 @@
 甘露寺门口，折棒指出孙乾身后还站着唐小虎。
 
 关联理论　[唐小虎转正与兼职](README.md#唐小虎转正与兼职)
+
+### obs-168-71
+
+[168 · 00:02:18](https://www.bilibili.com/video/BV1USWLzqECH/?t=138) · [双轨字幕 L71–74](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/168/context.tsv?plain=1#L71-L74) · 台词
+
+危难中赵云还在向刘备说明第三只锦囊何时打开。
+
+关联理论　[赵云解说结界](README.md#赵云解说结界)
 
 ### obs-169-174
 
@@ -1010,6 +1058,38 @@
 
 关联理论　[全天下都在中原](README.md#全天下都在中原)
 
+### obs-244-61
+
+[244 · 00:01:37](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=97) · [双轨字幕 L61–69](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/244/context.tsv?plain=1#L61-L69) · 台词
+
+守五天后可继续后撤，五十里外将备好第四道营寨。
+
+关联理论　[陆逊无限连营](README.md#陆逊无限连营) · [夷陵两千里空间结界](README.md#夷陵两千里空间结界)
+
+### obs-245-16
+
+[245 · 00:00:10](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=10) · [双轨字幕 L16–18](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/245/context.tsv?plain=1#L16-L18) · 台词
+
+台词说三十里外已筑好第三道营寨，共二十座。
+
+关联理论　[陆逊无限连营](README.md#陆逊无限连营)
+
+### obs-245-142
+
+[245 · 00:05:38](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=338) · [双轨字幕 L142–150](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/245/context.tsv?plain=1#L142-L150) · 画面
+
+折棒对照黄忠之前攻打的程普营寨，指出营寨外观与位置都未变。
+
+关联理论　[夷陵两千里空间结界](README.md#夷陵两千里空间结界)
+
+### obs-245-375
+
+[245 · 00:15:07](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=907) · [双轨字幕 L375–376](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/245/context.tsv?plain=1#L375-L376) · 画面
+
+折棒辨认出眼前关隘与洛阳关相似。
+
+关联理论　[夷陵关隘投影拼接](README.md#夷陵关隘投影拼接)
+
 ### obs-247-290
 
 [247 · 00:11:06](https://www.bilibili.com/video/BV1BDfUBUELC/?t=666) · [双轨字幕 L290–298](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/247/context.tsv?plain=1#L290-L298) · 台词
@@ -1065,6 +1145,14 @@
 折棒复述诸葛亮谈到功高震主，接着又说东吴前几任大都督都不长寿。
 
 关联理论　[江东大都督的代价](README.md#江东大都督的代价)
+
+### obs-252-247
+
+[252 · 00:10:23](https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=623) · [双轨字幕 L247–249](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/252/context.tsv?plain=1#L247-L249) · 画面
+
+折棒对照孙权几次到访的画面，指出同一位置的墓不同。
+
+关联理论　[江东墓地随版本刷新](README.md#江东墓地随版本刷新)
 
 ### obs-254-446
 
@@ -1162,6 +1250,14 @@
 
 关联理论　[武都是中立城池](README.md#武都是中立城池)
 
+### obs-271-447
+
+[271 · 00:16:44](https://www.bilibili.com/video/BV18eQ8BAEyF/?t=1004) · [双轨字幕 L447–456](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/271/context.tsv?plain=1#L447-L456) · 画面
+
+据折棒描述，张郃冲营时喊杀声未断，画面已转为白昼。
+
+关联理论　[张郃闯营昼夜结界](README.md#张郃闯营昼夜结界)
+
 ### obs-272-35
 
 [272 · 00:00:36](https://www.bilibili.com/video/BV1RDQHBEEaH/?t=36) · [双轨字幕 L35–43](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/272/context.tsv?plain=1#L35-L43) · 台词
@@ -1209,6 +1305,14 @@
 说起祁山大营相距八十多里，折棒回放姜维说自己从寨楼上看见上方谷太平无事。
 
 关联理论　[千里眼与顺风耳](README.md#千里眼与顺风耳)
+
+### obs-284-291
+
+[284 · 00:10:18](https://www.bilibili.com/video/BV14gRRBiETx/?t=618) · [双轨字幕 L291–292](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/284/context.tsv?plain=1#L291-L292) · 台词
+
+魏军接到往谷口撤的命令，称谷口仍在己方手中。
+
+关联理论　[上方谷天意结界](README.md#上方谷天意结界)
 
 ### obs-285-13
 
@@ -1417,6 +1521,14 @@
 曹操把情报归于侍奉董卓的半年，折棒指出那时十八路诸侯还没有起兵讨董。
 
 关联理论　[轮回记忆碎片](README.md#轮回记忆碎片)
+
+### obs-re08-289
+
+[re08 · 00:10:35](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=635) · [双轨字幕 L289–294](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/re08/context.tsv?plain=1#L289-L294) · 画面
+
+折棒复看关前画面，确认西凉军正中央出现颤动。
+
+关联理论　[传送门空间扭曲后遗症](README.md#传送门空间扭曲后遗症)
 
 ### obs-re08-489
 

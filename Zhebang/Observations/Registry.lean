@@ -14,6 +14,7 @@ import Zhebang.DragonKing
 import Zhebang.Echoes
 import Zhebang.Ensemble
 import Zhebang.Fate
+import Zhebang.Fields
 import Zhebang.Geography
 import Zhebang.Narrative
 import Zhebang.Network
@@ -621,6 +622,77 @@ def theory_Echoes_noReturn : Theory :=
     ⟨⟨"241", 215, 215, "00:08:58,000", "https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=538"⟩, "但是却不能踏出东吴地界"⟩,
     ⟨⟨"242", 118, 118, "00:04:22,000", "https://www.bilibili.com/video/BV1FsZEBwEJf/?t=262"⟩, "程普依靠江东机制给自己续命续了6年"⟩]⟩
 
+def theory_Fields_yuanRoute : Theory :=
+  ⟨"张飞古城三百里无敌领域", ``Zhebang.Fields.ancientCity, ``Zhebang.Fields.yuanRoute,
+   [⟨⟨"081", 65, 65, "00:01:58,200", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=118"⟩, "方圆300里都是张飞的无敌领域"⟩,
+    ⟨⟨"081", 66, 66, "00:02:01,200", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=121"⟩, "在这个领域内，没有人敢惹他"⟩,
+    ⟨⟨"081", 74, 74, "00:02:18,200", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=138"⟩, "方圆300里，那就是以古城为圆心"⟩,
+    ⟨⟨"081", 75, 75, "00:02:21,800", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=141"⟩, "半径300里画一个圆"⟩,
+    ⟨⟨"081", 79, 79, "00:02:29,800", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=149"⟩, "所以袁绍肯定是在张飞的无敌领域里面的"⟩,
+    ⟨⟨"083", 280, 280, "00:11:34,600", "https://www.bilibili.com/video/BV1eqfNYFE9D/?t=694"⟩, "这许昌他也在张飞无敌区的范围内啊"⟩]⟩
+
+def theory_Fields_noLastCamp : Theory :=
+  ⟨"陆逊无限连营", ``Zhebang.Fields.camps, ``Zhebang.Fields.noLastCamp,
+   [⟨⟨"244", 57, 57, "00:01:26,800", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=86"⟩, "还能用连营之术无限生成营寨"⟩,
+    ⟨⟨"244", 68, 68, "00:01:44,000", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=104"⟩, "我在50里外给你们生成了新营寨"⟩,
+    ⟨⟨"245", 12, 12, "00:00:06,000", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=6"⟩, "不但瞬息间筑起数百座坚固营寨"⟩]⟩
+
+def theory_Fields_exitRequiresEnd : Theory :=
+  ⟨"上方谷天意结界", ``Zhebang.Fields.valley, ``Zhebang.Fields.exitRequiresEnd,
+   [⟨⟨"284", 317, 317, "00:11:46,000", "https://www.bilibili.com/video/BV14gRRBiETx/?t=706"⟩, "我看这更像是天意设置了一层结界"⟩,
+    ⟨⟨"284", 318, 318, "00:11:49,200", "https://www.bilibili.com/video/BV14gRRBiETx/?t=709"⟩, "只要这层结界还维持着"⟩,
+    ⟨⟨"284", 319, 319, "00:11:51,000", "https://www.bilibili.com/video/BV14gRRBiETx/?t=711"⟩, "里面的人就出不来"⟩]⟩
+
+def theory_Fields_slower : Theory :=
+  ⟨"赵云解说结界", ``Zhebang.Fields.dialogue, ``Zhebang.Fields.slower,
+   [⟨⟨"168", 75, 75, "00:02:34,600", "https://www.bilibili.com/video/BV1USWLzqECH/?t=154"⟩, "刘备这边可能是自带一个对话时间的结界"⟩,
+    ⟨⟨"168", 77, 77, "00:02:40,400", "https://www.bilibili.com/video/BV1USWLzqECH/?t=160"⟩, "结界外的敌军行军速度降低至110%"⟩,
+    ⟨⟨"169", 10, 10, "00:00:09,400", "https://www.bilibili.com/video/BV1ExJRzXEx5/?t=9"⟩, "危急时刻，赵云展开解说结界"⟩,
+    ⟨⟨"169", 13, 13, "00:00:12,000", "https://www.bilibili.com/video/BV1ExJRzXEx5/?t=12"⟩, "一边解说拖延时间"⟩]⟩
+
+def theory_Fields_notShorter : Theory :=
+  ⟨"南郡城退路越走越长", ``Zhebang.Fields.retreat, ``Zhebang.Fields.notShorter,
+   [⟨⟨"141", 190, 190, "00:08:14,400", "https://www.bilibili.com/video/BV1Xs8GzUECQ/?t=494"⟩, "这南郡城里面是设下了什么固有结界吗"⟩,
+    ⟨⟨"141", 200, 200, "00:08:28,400", "https://www.bilibili.com/video/BV1Xs8GzUECQ/?t=508"⟩, "越走路越长啊"⟩]⟩
+
+def theory_Fields_changed : Theory :=
+  ⟨"张郃闯营昼夜结界", ``Zhebang.Fields.campShift, ``Zhebang.Fields.changed,
+   [⟨⟨"271", 452, 452, "00:17:31,600", "https://www.bilibili.com/video/BV18eQ8BAEyF/?t=1051"⟩, "还是说蜀军大营刚刚布下了什么结界"⟩,
+    ⟨⟨"271", 454, 454, "00:17:37,200", "https://www.bilibili.com/video/BV18eQ8BAEyF/?t=1057"⟩, "天直接就亮了呢？"⟩,
+    ⟨⟨"272", 24, 24, "00:00:19,600", "https://www.bilibili.com/video/BV1RDQHBEEaH/?t=19"⟩, "终于成功将自带剑灵的张合骗入结界之中"⟩]⟩
+
+def theory_Fields_notUnique : Theory :=
+  ⟨"江东墓地随版本刷新", ``Zhebang.Fields.cemetery, ``Zhebang.Fields.notUnique,
+   [⟨⟨"252", 246, 246, "00:10:19,800", "https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=619"⟩, "这地界真就是江东指定坟场是吧"⟩,
+    ⟨⟨"252", 248, 248, "00:10:25,200", "https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=625"⟩, "关键是，这同一位置的墓"⟩,
+    ⟨⟨"252", 249, 249, "00:10:27,400", "https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=627"⟩, "居然还能次次都不相同"⟩,
+    ⟨⟨"252", 250, 250, "00:10:29,200", "https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=629"⟩, "这墓还能随版本更新"⟩]⟩
+
+def theory_Regions_longDetour : Theory :=
+  ⟨"夷陵两千里空间结界", ``Zhebang.Regions.Barrier, ``Zhebang.Regions.longDetour,
+   [⟨⟨"245", 15, 15, "00:00:09,200", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=9"⟩, "更是将夷陵山脉扭曲成了绵延2000里的空间结界"⟩,
+    ⟨⟨"245", 155, 155, "00:06:10,000", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=370"⟩, "其实一直都是在原地踏步啊"⟩,
+    ⟨⟨"245", 156, 156, "00:06:12,600", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=372"⟩, "不先打穿这个空间结界"⟩,
+    ⟨⟨"245", 157, 157, "00:06:14,800", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=374"⟩, "那你根本不可能到得了建业"⟩]⟩
+
+def theory_Regions_mixed : Theory :=
+  ⟨"夷陵关隘投影拼接", ``Zhebang.Regions.Projection, ``Zhebang.Regions.mixed,
+   [⟨⟨"245", 378, 378, "00:15:21,600", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=921"⟩, "可能就是从世界各地借来关隘的投影"⟩,
+    ⟨⟨"245", 379, 379, "00:15:25,000", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=925"⟩, "最后再拼凑到一块儿"⟩,
+    ⟨⟨"245", 380, 380, "00:15:27,000", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=927"⟩, "所以我们又能看到落凤坡"⟩,
+    ⟨⟨"245", 381, 381, "00:15:29,200", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=929"⟩, "又能看到洛阳关"⟩]⟩
+
+def theory_Regions_mustLeave : Theory :=
+  ⟨"刘备徐州城内无敌", ``Zhebang.Regions.Shield, ``Zhebang.Regions.mustLeave,
+   [⟨⟨"071", 199, 199, "00:06:39,200", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=399"⟩, "刘备只要在徐州城里，就是天下无敌的"⟩,
+    ⟨⟨"071", 200, 200, "00:06:42,200", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=402"⟩, "必须被引出城才能被消灭"⟩]⟩
+
+def theory_Network_localOnly : Theory :=
+  ⟨"传送门空间扭曲后遗症", ``Zhebang.Network.SideEffects, ``Zhebang.Network.localOnly,
+   [⟨⟨"re08", 296, 296, "00:10:52,000", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=652"⟩, "走传送门有点外小的空间扭曲后遗症"⟩,
+    ⟨⟨"re08", 494, 494, "00:19:13,800", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1153"⟩, "指不定是新三传送门开太频繁了"⟩,
+    ⟨⟨"re08", 495, 495, "00:19:16,600", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1156"⟩, "触发了板块漂移机制"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -717,7 +789,18 @@ def allTheories : List Theory := [
   theory_Geography_hanReading,
   theory_Geography_examples,
   theory_Geography_neutralPossible,
-  theory_Echoes_noReturn]
+  theory_Echoes_noReturn,
+  theory_Fields_yuanRoute,
+  theory_Fields_noLastCamp,
+  theory_Fields_exitRequiresEnd,
+  theory_Fields_slower,
+  theory_Fields_notShorter,
+  theory_Fields_changed,
+  theory_Fields_notUnique,
+  theory_Regions_longDetour,
+  theory_Regions_mixed,
+  theory_Regions_mustLeave,
+  theory_Network_localOnly]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -1992,6 +2075,104 @@ def obs_242_110 : Observation :=
    [],
    [theory_Echoes_noReturn]⟩
 
+def obs_081_59 : Observation :=
+  ⟨"obs-081-59", ⟨"081", 59, 63, "00:01:49,600", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=109"⟩, .dialogue,
+   "周仓说恶盗霸占古城，方圆三百里无人敢惹。",
+   ⟨.dialogue, .geography ⟨"古城", "无人敢惹的范围", "周围三百里", none, none⟩⟩,
+   [],
+   [theory_Fields_yuanRoute]⟩
+
+def obs_081_76 : Observation :=
+  ⟨"obs-081-76", ⟨"081", 76, 78, "00:02:24,000", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=144"⟩, .dialogue,
+   "折棒回顾距汝南不足八十里，画面字幕另说汝南距此不足二百里。",
+   ⟨.dialogue, .geography ⟨"汝南", "对白称距离不足二百里", "说话处", none, some ⟨.under, 200⟩⟩⟩,
+   [],
+   [theory_Fields_yuanRoute]⟩
+
+def obs_083_268 : Observation :=
+  ⟨"obs-083-268", ⟨"083", 268, 270, "00:11:10,400", "https://www.bilibili.com/video/BV1eqfNYFE9D/?t=670"⟩, .dialogue,
+   "有人报此处距许昌一百三十里，未称这是古城到许昌的距离。",
+   ⟨.dialogue, .geography ⟨"报信处", "距", "许昌", none, some ⟨.exact, 130⟩⟩⟩,
+   [],
+   [theory_Fields_yuanRoute]⟩
+
+def obs_244_61 : Observation :=
+  ⟨"obs-244-61", ⟨"244", 61, 69, "00:01:37,400", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=97"⟩, .dialogue,
+   "守五天后可继续后撤，五十里外将备好第四道营寨。",
+   ⟨.dialogue, .geography ⟨"第四道营寨", "后撤五十里可到", "原防线", none, some ⟨.exact, 50⟩⟩⟩,
+   [],
+   [theory_Fields_noLastCamp, theory_Regions_longDetour]⟩
+
+def obs_245_16 : Observation :=
+  ⟨"obs-245-16", ⟨"245", 16, 18, "00:00:10,600", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=10"⟩, .dialogue,
+   "台词说三十里外已筑好第三道营寨，共二十座。",
+   ⟨.dialogue, .geography ⟨"第三道营寨", "位于三十里外", "说话处", none, some ⟨.exact, 30⟩⟩⟩,
+   [],
+   [theory_Fields_noLastCamp]⟩
+
+def obs_245_142 : Observation :=
+  ⟨"obs-245-142", ⟨"245", 142, 150, "00:05:38,600", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=338"⟩, .visualReport,
+   "折棒对照黄忠之前攻打的程普营寨，指出营寨外观与位置都未变。",
+   ⟨.visualReport, .geography ⟨"当前营寨", "被折棒辨为位置相同", "程普营寨", none, none⟩⟩,
+   [],
+   [theory_Regions_longDetour]⟩
+
+def obs_245_375 : Observation :=
+  ⟨"obs-245-375", ⟨"245", 375, 376, "00:15:07,400", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=907"⟩, .visualReport,
+   "折棒辨认出眼前关隘与洛阳关相似。",
+   ⟨.visualReport, .geography ⟨"夷陵战场关隘", "镜头被辨作", "洛阳关", none, none⟩⟩,
+   [],
+   [theory_Regions_mixed]⟩
+
+def obs_071_196 : Observation :=
+  ⟨"obs-071-196", ⟨"071", 196, 197, "00:06:32,400", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=392"⟩, .dialogue,
+   "曹军说必须把刘备引出城才能消灭他。",
+   ⟨.dialogue, .character ⟨"曹军", "要求引诱", "刘备出城"⟩⟩,
+   [],
+   [theory_Regions_mustLeave]⟩
+
+def obs_re08_289 : Observation :=
+  ⟨"obs-re08-289", ⟨"re08", 289, 294, "00:10:35,000", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=635"⟩, .visualReport,
+   "折棒复看关前画面，确认西凉军正中央出现颤动。",
+   ⟨.visualReport, .geography ⟨"关前", "画面颤动处", "西凉军中央", none, none⟩⟩,
+   [],
+   [theory_Network_localOnly]⟩
+
+def obs_284_291 : Observation :=
+  ⟨"obs-284-291", ⟨"284", 291, 292, "00:10:18,000", "https://www.bilibili.com/video/BV14gRRBiETx/?t=618"⟩, .dialogue,
+   "魏军接到往谷口撤的命令，称谷口仍在己方手中。",
+   ⟨.dialogue, .geography ⟨"上方谷", "撤退目标", "谷口", none, none⟩⟩,
+   [],
+   [theory_Fields_exitRequiresEnd]⟩
+
+def obs_168_71 : Observation :=
+  ⟨"obs-168-71", ⟨"168", 71, 74, "00:02:18,400", "https://www.bilibili.com/video/BV1USWLzqECH/?t=138"⟩, .dialogue,
+   "危难中赵云还在向刘备说明第三只锦囊何时打开。",
+   ⟨.dialogue, .character ⟨"赵云", "解释", "锦囊开启时机"⟩⟩,
+   [],
+   [theory_Fields_slower]⟩
+
+def obs_141_193 : Observation :=
+  ⟨"obs-141-193", ⟨"141", 193, 199, "00:08:17,600", "https://www.bilibili.com/video/BV1Xs8GzUECQ/?t=497"⟩, .visualReport,
+   "折棒称周瑜只走进城门两步，撤退时却往回厮杀了很久。",
+   ⟨.visualReport, .character ⟨"周瑜", "入城后撤退", "进门两步，回程厮杀许久"⟩⟩,
+   [],
+   [theory_Fields_notShorter]⟩
+
+def obs_271_447 : Observation :=
+  ⟨"obs-271-447", ⟨"271", 447, 456, "00:16:44,000", "https://www.bilibili.com/video/BV18eQ8BAEyF/?t=1004"⟩, .visualReport,
+   "据折棒描述，张郃冲营时喊杀声未断，画面已转为白昼。",
+   ⟨.visualReport, .character ⟨"张郃", "冲营", "喊杀声延续至画面转亮"⟩⟩,
+   [],
+   [theory_Fields_changed]⟩
+
+def obs_252_247 : Observation :=
+  ⟨"obs-252-247", ⟨"252", 247, 249, "00:10:23,000", "https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=623"⟩, .visualReport,
+   "折棒对照孙权几次到访的画面，指出同一位置的墓不同。",
+   ⟨.visualReport, .other ⟨"孙权祭扫镜头", "同一取景位置", "墓不同"⟩⟩,
+   [],
+   [theory_Fields_notUnique]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -2171,6 +2352,20 @@ def all : List Observation := [
   obs_270_458,
   obs_271_97,
   obs_241_208,
-  obs_242_110]
+  obs_242_110,
+  obs_081_59,
+  obs_081_76,
+  obs_083_268,
+  obs_244_61,
+  obs_245_16,
+  obs_245_142,
+  obs_245_375,
+  obs_071_196,
+  obs_re08_289,
+  obs_284_291,
+  obs_168_71,
+  obs_141_193,
+  obs_271_447,
+  obs_252_247]
 
 end Zhebang.Observations

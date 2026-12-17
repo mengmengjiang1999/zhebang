@@ -140,6 +140,13 @@ Fate.separate	Fate.lean	86
 Fate.attribution	Fate.lean	92
 Fate.contractOptional	Fate.lean	95
 Fate.chanceModel	Fate.lean	99
+Fields.yuanRoute	Fields.lean	7
+Fields.noLastCamp	Fields.lean	14
+Fields.exitRequiresEnd	Fields.lean	20
+Fields.slower	Fields.lean	26
+Fields.notShorter	Fields.lean	32
+Fields.changed	Fields.lean	40
+Fields.notUnique	Fields.lean	49
 Geography.separate	Geography.lean	12
 Geography.xuzhouMixed	Geography.lean	22
 Geography.notStationary	Geography.lean	31

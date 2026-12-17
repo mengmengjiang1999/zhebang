@@ -1,6 +1,6 @@
 # 剧情观测库
 
-179 条观测 · 关联 95/95 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+193 条观测 · 关联 106/106 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -703,3 +703,73 @@
 
 - [obs-241-208](scenes.md#obs-241-208)　有人向老将军请命同上战场并为他驾车，折棒指明是程普出战。
 - [obs-242-110](scenes.md#obs-242-110)　据折棒描述，程普被一箭射飞。
+
+### 张飞古城三百里无敌领域
+
+[折棒原话](../theories/README.md#张飞古城三百里无敌领域) · [`Fields.ancientCity`](../Zhebang/Fields.lean#L5)
+
+- [obs-081-59](scenes.md#obs-081-59)　周仓说恶盗霸占古城，方圆三百里无人敢惹。
+- [obs-081-76](scenes.md#obs-081-76)　折棒回顾距汝南不足八十里，画面字幕另说汝南距此不足二百里。
+- [obs-083-268](scenes.md#obs-083-268)　有人报此处距许昌一百三十里，未称这是古城到许昌的距离。
+
+### 陆逊无限连营
+
+[折棒原话](../theories/README.md#陆逊无限连营) · [`Fields.camps`](../Zhebang/Fields.lean#L12)
+
+- [obs-244-61](scenes.md#obs-244-61)　守五天后可继续后撤，五十里外将备好第四道营寨。
+- [obs-245-16](scenes.md#obs-245-16)　台词说三十里外已筑好第三道营寨，共二十座。
+
+### 上方谷天意结界
+
+[折棒原话](../theories/README.md#上方谷天意结界) · [`Fields.valley`](../Zhebang/Fields.lean#L18)
+
+- [obs-284-291](scenes.md#obs-284-291)　魏军接到往谷口撤的命令，称谷口仍在己方手中。
+
+### 赵云解说结界
+
+[折棒原话](../theories/README.md#赵云解说结界) · [`Fields.dialogue`](../Zhebang/Fields.lean#L24)
+
+- [obs-168-71](scenes.md#obs-168-71)　危难中赵云还在向刘备说明第三只锦囊何时打开。
+
+### 南郡城退路越走越长
+
+[折棒原话](../theories/README.md#南郡城退路越走越长) · [`Fields.retreat`](../Zhebang/Fields.lean#L30)
+
+- [obs-141-193](scenes.md#obs-141-193)　折棒称周瑜只走进城门两步，撤退时却往回厮杀了很久。
+
+### 张郃闯营昼夜结界
+
+[折棒原话](../theories/README.md#张郃闯营昼夜结界) · [`Fields.campShift`](../Zhebang/Fields.lean#L38)
+
+- [obs-271-447](scenes.md#obs-271-447)　据折棒描述，张郃冲营时喊杀声未断，画面已转为白昼。
+
+### 江东墓地随版本刷新
+
+[折棒原话](../theories/README.md#江东墓地随版本刷新) · [`Fields.cemetery`](../Zhebang/Fields.lean#L46)
+
+- [obs-252-247](scenes.md#obs-252-247)　折棒对照孙权几次到访的画面，指出同一位置的墓不同。
+
+### 夷陵两千里空间结界
+
+[折棒原话](../theories/README.md#夷陵两千里空间结界) · [`Regions.Barrier`](../Zhebang/Regions.lean#L40)
+
+- [obs-244-61](scenes.md#obs-244-61)　守五天后可继续后撤，五十里外将备好第四道营寨。
+- [obs-245-142](scenes.md#obs-245-142)　折棒对照黄忠之前攻打的程普营寨，指出营寨外观与位置都未变。
+
+### 夷陵关隘投影拼接
+
+[折棒原话](../theories/README.md#夷陵关隘投影拼接) · [`Regions.Projection`](../Zhebang/Regions.lean#L52)
+
+- [obs-245-375](scenes.md#obs-245-375)　折棒辨认出眼前关隘与洛阳关相似。
+
+### 刘备徐州城内无敌
+
+[折棒原话](../theories/README.md#刘备徐州城内无敌) · [`Regions.Shield`](../Zhebang/Regions.lean#L34)
+
+- [obs-071-196](scenes.md#obs-071-196)　曹军说必须把刘备引出城才能消灭他。
+
+### 传送门空间扭曲后遗症
+
+[折棒原话](../theories/README.md#传送门空间扭曲后遗症) · [`Network.SideEffects`](../Zhebang/Network.lean#L65)
+
+- [obs-re08-289](scenes.md#obs-re08-289)　折棒复看关前画面，确认西凉军正中央出现颤动。

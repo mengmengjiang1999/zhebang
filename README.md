@@ -4,7 +4,7 @@
 
 受 [lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) 启发，本项目把 B 站 UP 主「吃蛋挞的折棒」对《新三国》的解说整理成一套虚构世界的公理，用 Lean 4 推演后果。字幕里的猜想可以作为世界设定采纳。能从已有规则推出的结论，才在相应模型中称为定理。
 
-**当前进度**　已扫描 298 期的 88,312 条折棒蓝字，保留 3,513 条候选。原理论模型引用 180 期的 629 处字幕，均来自折棒蓝字。Lean 已验证 279 条定理。文字仍在校对。
+**当前进度**　已扫描 298 期的 88,312 条折棒蓝字，保留 3,536 条候选。原理论模型引用 183 期的 654 处字幕，均来自折棒蓝字。Lean 已验证 286 条定理。文字仍在校对。
 
 [分批理论目录](#后续分批建模) · [分期覆盖](theories/coverage.tsv) · [候选与上下文](theories/candidates.tsv) · [正式引用与视频定位](theories/sources.tsv) · [定理索引](theories/proofs.tsv)
 
@@ -23,7 +23,7 @@ cd zhebang
 
 [按七类浏览](observations/categories.md) · [Lean 类型与查询示例](observations/model.md) · [结构化细项](observations/details.tsv)
 
-L0 保存双轨字幕，L1 将 179 场观测分为 313 项记录，L2 通过 207 条关联接入全部 95 条折棒原理论。每个实例都能查到场景出处、关联理论的原话和 Lean 定义。这里只登记和查验关联，不从剧情自动推出世界规律。
+L0 保存双轨字幕，L1 将 193 场观测分为 327 项记录，L2 通过 222 条关联接入全部 106 条折棒原理论。每个实例都能查到场景出处、关联理论的原话和 Lean 定义。这里只登记和查验关联，不从剧情自动推出世界规律。
 
 [按理论查观测](observations/README.md) · [按期查史料与关联理论](observations/scenes.md) · [逐行反查字幕](observations/sources.tsv) · [观测数据表](observations/events.tsv)
 
@@ -33,7 +33,7 @@ L0 保存双轨字幕，L1 将 179 场观测分为 313 项记录，L2 通过 207
 
 ## 折棒原理论库
 
-[查看 95 条原理论与 Lean 模型的逐条对照](theories/models.md) · [下载对照表](theories/models.tsv)
+[查看 106 条原理论与 Lean 模型的逐条对照](theories/models.md) · [下载对照表](theories/models.tsv)
 
 每条都能查到蓝字、形式化范围、定义和代表定理。比如十六字兵法只决定胜负交替，曹操的“垫子战术”还要求先小败、再大胜。模型给出了同样符合十六字兵法、但下一场只小胜的例子。猜想和反问按条件检验，不能据此认定剧情必然符合这些规则。
 

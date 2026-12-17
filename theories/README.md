@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 95 条说法 · 303 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 106 条说法 · 341 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -203,6 +203,99 @@
 - [241 · 08:54](https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=534)　东吴的这些亡灵骑士
 - [241 · 08:58](https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=538)　但是却不能踏出东吴地界
 - [242 · 04:22](https://www.bilibili.com/video/BV1FsZEBwEJf/?t=262)　程普依靠江东机制给自己续命续了6年
+
+### 张飞古城三百里无敌领域
+
+[关联剧情观测](../observations/README.md#张飞古城三百里无敌领域)
+
+- [081 · 01:58](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=118)　方圆300里都是张飞的无敌领域
+- [081 · 02:01](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=121)　在这个领域内，没有人敢惹他
+- [081 · 02:18](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=138)　方圆300里，那就是以古城为圆心
+- [081 · 02:21](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=141)　半径300里画一个圆
+- [081 · 02:29](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=149)　所以袁绍肯定是在张飞的无敌领域里面的
+- [083 · 11:34](https://www.bilibili.com/video/BV1eqfNYFE9D/?t=694)　这许昌他也在张飞无敌区的范围内啊
+
+### 陆逊无限连营
+
+[关联剧情观测](../observations/README.md#陆逊无限连营)
+
+- [244 · 01:26](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=86)　还能用连营之术无限生成营寨
+- [244 · 01:44](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=104)　我在50里外给你们生成了新营寨
+- [245 · 00:06](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=6)　不但瞬息间筑起数百座坚固营寨
+
+### 上方谷天意结界
+
+[关联剧情观测](../observations/README.md#上方谷天意结界)
+
+- [284 · 11:46](https://www.bilibili.com/video/BV14gRRBiETx/?t=706)　我看这更像是天意设置了一层结界
+- [284 · 11:49](https://www.bilibili.com/video/BV14gRRBiETx/?t=709)　只要这层结界还维持着
+- [284 · 11:51](https://www.bilibili.com/video/BV14gRRBiETx/?t=711)　里面的人就出不来
+
+### 赵云解说结界
+
+[关联剧情观测](../observations/README.md#赵云解说结界)
+
+- [168 · 02:34](https://www.bilibili.com/video/BV1USWLzqECH/?t=154)　刘备这边可能是自带一个对话时间的结界
+- [168 · 02:40](https://www.bilibili.com/video/BV1USWLzqECH/?t=160)　结界外的敌军行军速度降低至110%
+- [169 · 00:09](https://www.bilibili.com/video/BV1ExJRzXEx5/?t=9)　危急时刻，赵云展开解说结界
+- [169 · 00:12](https://www.bilibili.com/video/BV1ExJRzXEx5/?t=12)　一边解说拖延时间
+
+### 南郡城退路越走越长
+
+[关联剧情观测](../observations/README.md#南郡城退路越走越长)
+
+- [141 · 08:14](https://www.bilibili.com/video/BV1Xs8GzUECQ/?t=494)　这南郡城里面是设下了什么固有结界吗
+- [141 · 08:28](https://www.bilibili.com/video/BV1Xs8GzUECQ/?t=508)　越走路越长啊
+
+### 张郃闯营昼夜结界
+
+[关联剧情观测](../observations/README.md#张郃闯营昼夜结界)
+
+- [271 · 17:31](https://www.bilibili.com/video/BV18eQ8BAEyF/?t=1051)　还是说蜀军大营刚刚布下了什么结界
+- [271 · 17:37](https://www.bilibili.com/video/BV18eQ8BAEyF/?t=1057)　天直接就亮了呢？
+- [272 · 00:19](https://www.bilibili.com/video/BV1RDQHBEEaH/?t=19)　终于成功将自带剑灵的张合骗入结界之中
+
+### 江东墓地随版本刷新
+
+[关联剧情观测](../observations/README.md#江东墓地随版本刷新)
+
+- [252 · 10:19](https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=619)　这地界真就是江东指定坟场是吧
+- [252 · 10:25](https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=625)　关键是，这同一位置的墓
+- [252 · 10:27](https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=627)　居然还能次次都不相同
+- [252 · 10:29](https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=629)　这墓还能随版本更新
+
+### 夷陵两千里空间结界
+
+[关联剧情观测](../observations/README.md#夷陵两千里空间结界)
+
+- [245 · 00:09](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=9)　更是将夷陵山脉扭曲成了绵延2000里的空间结界
+- [245 · 06:10](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=370)　其实一直都是在原地踏步啊
+- [245 · 06:12](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=372)　不先打穿这个空间结界
+- [245 · 06:14](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=374)　那你根本不可能到得了建业
+
+### 夷陵关隘投影拼接
+
+[关联剧情观测](../observations/README.md#夷陵关隘投影拼接)
+
+- [245 · 15:21](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=921)　可能就是从世界各地借来关隘的投影
+- [245 · 15:25](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=925)　最后再拼凑到一块儿
+- [245 · 15:27](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=927)　所以我们又能看到落凤坡
+- [245 · 15:29](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=929)　又能看到洛阳关
+
+### 刘备徐州城内无敌
+
+[关联剧情观测](../observations/README.md#刘备徐州城内无敌)
+
+- [071 · 06:39](https://www.bilibili.com/video/BV1UmRYYHEth/?t=399)　刘备只要在徐州城里，就是天下无敌的
+- [071 · 06:42](https://www.bilibili.com/video/BV1UmRYYHEth/?t=402)　必须被引出城才能被消灭
+
+### 传送门空间扭曲后遗症
+
+[关联剧情观测](../observations/README.md#传送门空间扭曲后遗症)
+
+- [re08 · 10:52](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=652)　走传送门有点外小的空间扭曲后遗症
+- [re08 · 19:13](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1153)　指不定是新三传送门开太频繁了
+- [re08 · 19:16](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1156)　触发了板块漂移机制
 
 ## 曹氏兵法与胜负
 

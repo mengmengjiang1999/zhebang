@@ -280,3 +280,10 @@ open Zhebang
 #print axioms Geography.hanReading
 #print axioms Geography.examples
 #print axioms Geography.neutralPossible
+#print axioms Fields.yuanRoute
+#print axioms Fields.noLastCamp
+#print axioms Fields.exitRequiresEnd
+#print axioms Fields.slower
+#print axioms Fields.notShorter
+#print axioms Fields.changed
+#print axioms Fields.notUnique

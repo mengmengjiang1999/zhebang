@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-95 条原理论 · 303 条蓝字摘录
+106 条原理论 · 341 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -135,3 +135,14 @@
 | [全天下都在中原](README.md#全天下都在中原) | [`Geography.allPlains`](../Zhebang/Geography.lean#L52) | [`Geography.examples`](../Zhebang/Geography.lean#L54) | 按重看第七期的夸张说法，徐州、襄阳和江东都可以称作中原。 |
 | [武都是中立城池](README.md#武都是中立城池) | [`Geography.wuduCompatible`](../Zhebang/Geography.lean#L61) | [`Geography.neutralPossible`](../Zhebang/Geography.lean#L64) | 按折棒的解读，蜀军仍在攻城，魏军也接到攻城命令。中立与魏有两种解释均与这些条件相容。 |
 | [江东亡灵骑士越界修正](README.md#江东亡灵骑士越界修正) | [`Echoes.Rider`](../Zhebang/Echoes.lean#L17) | [`Echoes.noReturn`](../Zhebang/Echoes.lean#L23) | 限错位时间线留下的江东亡灵。越界后遭天意修正，抹杀状态持续。沿用已有模型。 |
+| [张飞古城三百里无敌领域](README.md#张飞古城三百里无敌领域) | [`Fields.ancientCity`](../Zhebang/Fields.lean#L5) | [`Fields.yuanRoute`](../Zhebang/Fields.lean#L7) | 半径三百里内无人敢惹。按折棒给出的两段距离上界及路径假设核验袁绍，许昌只收录为解说判断。 |
+| [陆逊无限连营](README.md#陆逊无限连营) | [`Fields.camps`](../Zhebang/Fields.lean#L12) | [`Fields.noLastCamp`](../Zhebang/Fields.lean#L14) | 每布置一批仍能再增加营寨。不固定每批数量、间隔或工期。 |
+| [上方谷天意结界](README.md#上方谷天意结界) | [`Fields.valley`](../Zhebang/Fields.lean#L18) | [`Fields.exitRequiresEnd`](../Zhebang/Fields.lean#L20) | 折棒猜想结界维持时无法出谷，解除后能否逃出另论。 |
+| [赵云解说结界](README.md#赵云解说结界) | [`Fields.dialogue`](../Zhebang/Fields.lean#L24) | [`Fields.slower`](../Zhebang/Fields.lean#L26) | 仅取对话拖延、外敌减速的猜想。识别稿“降低至110%”与减速语义不合，不指定倍率。 |
+| [南郡城退路越走越长](README.md#南郡城退路越走越长) | [`Fields.retreat`](../Zhebang/Fields.lean#L30) | [`Fields.notShorter`](../Zhebang/Fields.lean#L32) | 周瑜入城两步却久退不出。只记录退路拉长这一反问式猜想。 |
+| [张郃闯营昼夜结界](README.md#张郃闯营昼夜结界) | [`Fields.campShift`](../Zhebang/Fields.lean#L38) | [`Fields.changed`](../Zhebang/Fields.lean#L40) | 折棒提出时区差、结界等备选解释。只核验夜转昼的标签变化。 |
+| [江东墓地随版本刷新](README.md#江东墓地随版本刷新) | [`Fields.cemetery`](../Zhebang/Fields.lean#L46) | [`Fields.notUnique`](../Zhebang/Fields.lean#L49) | 镜头位置相同，墓的身份可以不同。位置不能唯一确定墓主。 |
+| [夷陵两千里空间结界](README.md#夷陵两千里空间结界) | [`Regions.Barrier`](../Zhebang/Regions.lean#L40) | [`Regions.longDetour`](../Zhebang/Regions.lean#L48) | 路程与有效推进分开。结界未破可行两千里而无进展，抵达建业必须先破结界。 |
+| [夷陵关隘投影拼接](README.md#夷陵关隘投影拼接) | [`Regions.Projection`](../Zhebang/Regions.lean#L52) | [`Regions.mixed`](../Zhebang/Regions.lean#L53) | 同一山脉可同时投影落凤坡与洛阳关。 |
+| [刘备徐州城内无敌](README.md#刘备徐州城内无敌) | [`Regions.Shield`](../Zhebang/Regions.lean#L34) | [`Regions.mustLeave`](../Zhebang/Regions.lean#L35) | 在徐州城内不会被消灭，出城只是必要条件。 |
+| [传送门空间扭曲后遗症](README.md#传送门空间扭曲后遗症) | [`Network.SideEffects`](../Zhebang/Network.lean#L65) | [`Network.localOnly`](../Zhebang/Network.lean#L66) | 区分局部颤动与板块漂移。局部扭曲可以单独出现。 |
