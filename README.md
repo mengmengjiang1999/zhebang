@@ -21,7 +21,7 @@ cd zhebang
 
 ## 剧情观测库
 
-[按理论查观测](observations/README.md) · [按期查史料与关联理论](observations/scenes.md) · [观测数据表](observations/events.tsv)
+[按理论查观测](observations/README.md) · [按期查史料与关联理论](observations/scenes.md) · [逐行反查字幕](observations/sources.tsv) · [观测数据表](observations/events.tsv)
 
 例如[小沛](observations/README.md#小沛环徐州运动)的北大门、南城门和南关集结分别记录。每条观测可回看双轨字幕与视频，也能查到折棒提出解释时的蓝字和已有 Lean 定义。台词、镜头描述和解说转述分开标注。
 
@@ -134,6 +134,7 @@ lake env lean Audit.lean
 python3 scripts/check.py
 python3 scripts/check_evidence.py
 python3 scripts/originals.py --check
+python3 scripts/observations.py --check
 python3 scripts/screen.py --check
 python3 scripts/models.py --check
 lake env lean CheckModels.lean

@@ -106,6 +106,14 @@
 
 关联理论　[小沛环徐州运动](README.md#小沛环徐州运动)
 
+### obs-044-8
+
+[044 · 00:00:03](https://www.bilibili.com/video/BV1dBche3Eur/?t=3) · [双轨字幕 L8–13](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/044/context.tsv?plain=1#L8-L13) · 转述
+
+折棒回顾刘备回徐州后与吕布商定暂住小沛，随即列出东、西、南、北。这里是回顾，不能当成四次独立方位记录。
+
+关联理论　[小沛环徐州运动](README.md#小沛环徐州运动)
+
 ### obs-046-75
 
 [046 · 00:02:40](https://www.bilibili.com/video/BV1TJwTecEpi/?t=160) · [双轨字幕 L75–86](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/046/context.tsv?plain=1#L75-L86) · 台词
@@ -522,6 +530,22 @@
 
 关联理论　[异次元空间船](README.md#异次元空间船)
 
+### obs-159-7
+
+[159 · 00:00:04](https://www.bilibili.com/video/BV1sdaHzTEfw/?t=4) · [双轨字幕 L7–10](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/159/context.tsv?plain=1#L7-L10) · 转述
+
+折棒回顾刘备乘船赴江东，赵云带五百甲士在庐江镇置办聘礼，呼应上一期的船舱容量问题。
+
+关联理论　[异次元空间船](README.md#异次元空间船)
+
+### obs-159-11
+
+[159 · 00:00:15](https://www.bilibili.com/video/BV1sdaHzTEfw/?t=15) · [双轨字幕 L11–16](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/159/context.tsv?plain=1#L11-L16) · 转述
+
+孙权与鲁肃谈起刘备抵达建康，折棒说吴国太听见后大怒。
+
+关联理论　[二人密谋触发窃听](README.md#二人密谋触发窃听)
+
 ### obs-162-78
 
 [162 · 00:02:32](https://www.bilibili.com/video/BV1vqYEz1ECi/?t=152) · [双轨字幕 L78–84](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/162/context.tsv?plain=1#L78-L84) · 台词
@@ -730,11 +754,27 @@
 
 关联理论　[荆益连携与无尽资源](README.md#荆益连携与无尽资源) · [诸葛亮的人体炼成术](README.md#诸葛亮的人体炼成术)
 
+### obs-211-78
+
+[211 · 00:02:15](https://www.bilibili.com/video/BV1yPmqBwEDG/?t=135) · [双轨字幕 L78–89](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/211/context.tsv?plain=1#L78-L89) · 台词
+
+司马懿建议联合孙权攻荆襄、事后平分。折棒指出汉中之战尚未开打，曹营已经在考虑联吴。
+
+关联理论　[诸葛亮的人体炼成术](README.md#诸葛亮的人体炼成术)
+
 ### obs-213-157
 
 [213 · 00:05:27](https://www.bilibili.com/video/BV1y2qDBCEVC/?t=327) · [双轨字幕 L157–168](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/213/context.tsv?plain=1#L157-L168) · 画面
 
 曹操头风发作时赵云直冲而来，折棒指出曹军倾巢出战后中军反倒薄弱。
+
+关联理论　[汉中禁魔领域](README.md#汉中禁魔领域)
+
+### obs-214-8
+
+[214 · 00:00:04](https://www.bilibili.com/video/BV1JHqCBmEqu/?t=4) · [双轨字幕 L8–18](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/214/context.tsv?plain=1#L8-L18) · 台词
+
+有人说魏王把所有将军都派上了战场，随后又说曹军锐气已尽。折棒回顾曹操在汉中的败仗。
 
 关联理论　[汉中禁魔领域](README.md#汉中禁魔领域)
 
@@ -927,6 +967,14 @@
 [255 · 00:07:05](https://www.bilibili.com/video/BV16jcyz5EnL/?t=425) · [双轨字幕 L183–189](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/255/context.tsv?plain=1#L183-L189) · 台词
 
 臣子因伐蜀无功请罪，皇帝却说祸在孙权，让他不必自责。
+
+关联理论　[孙权锁定技祸首](README.md#孙权锁定技祸首)
+
+### obs-256-9
+
+[256 · 00:00:09](https://www.bilibili.com/video/BV1tfwbzpEoK/?t=9) · [双轨字幕 L9–15](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/256/context.tsv?plain=1#L9-L15) · 台词
+
+朝臣又把伐蜀无功归咎于孙权。折棒接着讲到曹丕决定发兵伐吴。
 
 关联理论　[孙权锁定技祸首](README.md#孙权锁定技祸首)
 

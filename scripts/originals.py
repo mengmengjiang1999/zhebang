@@ -35,15 +35,12 @@ def render():
            f'{len(groups)} 个主题 · {total} 条说法 · {len(seen)} 条蓝字摘录　｜　[检索表](originals.tsv)', '',
            '粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。', '',
            ' · '.join(f'[{g}](#{g})' for g in groups)]
-    observed = {line[4:] for line in (ROOT / 'observations/README.md').read_text().splitlines()
-                if line.startswith('### ')}
     for group, entries in groups.items():
         out.extend(['', '## '+group])
         for title, lines in entries.items():
             out.extend(['', '### '+title, ''])
-            if title in observed:
-                slug = ''.join(c for c in title.lower() if c.isalnum())
-                out.extend([f'[关联剧情观测](../observations/README.md#{slug})', ''])
+            slug = ''.join(c for c in title.lower() if c.isalnum())
+            out.extend([f'[关联剧情观测](../observations/README.md#{slug})', ''])
             out.extend('- '+line for line in lines)
     return '\n'.join(out)+'\n'
 
