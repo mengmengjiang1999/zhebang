@@ -546,6 +546,341 @@ def obs_037_27 : Observation :=
    [⟨.dialogue, .time ⟨"出发", "登上芒砀山", some ⟨⟨.exact, 1⟩, .dayNight⟩⟩⟩],
    [theory_Pace_beyondJing]⟩
 
+def obs_005_10 : Observation :=
+  ⟨"obs-005-10", ⟨"005", 10, 21, "00:00:10,200", "https://www.bilibili.com/video/BV1vDSgYpEA5/?t=10"⟩, .dialogue,
+   "陈宫说袁绍已在平阳起兵，折棒问渤海太守为何去平阳起兵。两地同时起兵并非台词明说。",
+   ⟨.dialogue, .information ⟨some "陈宫", some "曹操", "讨论投奔袁绍", "袁绍在平阳起兵"⟩⟩,
+   [⟨.commentary, .society ⟨"袁绍", "太守辖地", "渤海"⟩⟩,
+    ⟨.commentary, .geography ⟨"平阳", "袁绍起兵地与任所对照", "渤海", none⟩⟩],
+   [theory_Ensemble_possibleForAll, theory_Ensemble_yuanEditions]⟩
+
+def obs_005_23 : Observation :=
+  ⟨"obs-005-23", ⟨"005", 23, 28, "00:00:29,600", "https://www.bilibili.com/video/BV1vDSgYpEA5/?t=29"⟩, .commentary,
+   "折棒指出曹操还未抵达就已有十八路诸侯，随即把渤海、平阳两个地名与人数问题放在一起。",
+   ⟨.commentary, .other ⟨"会盟名额", "曹操未到", "折棒称已有十八路"⟩⟩,
+   [],
+   [theory_Ensemble_possibleForAll, theory_Ensemble_yuanEditions, theory_Assembly_exactlyTwo]⟩
+
+def obs_018_185 : Observation :=
+  ⟨"obs-018-185", ⟨"018", 185, 188, "00:06:11,000", "https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=371"⟩, .visualReport,
+   "孙坚带兵会刘表，开口便问是否来取首级，折棒却看到两人都在笑。",
+   ⟨.visualReport, .character ⟨"孙坚", "问刘表", "是否要取自己首级"⟩⟩,
+   [⟨.visualReport, .character ⟨"刘表", "与孙坚对笑", "两军相遇"⟩⟩],
+   [theory_Ensemble_outOfRange]⟩
+
+def obs_018_192 : Observation :=
+  ⟨"obs-018-192", ⟨"018", 192, 199, "00:06:40,000", "https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=400"⟩, .visualReport,
+   "孙坚在马上直呼刘表，下马后双方忽然互相行礼寒暄。",
+   ⟨.visualReport, .character ⟨"孙坚", "下马行礼", "此前在马上直呼刘表"⟩⟩,
+   [⟨.visualReport, .character ⟨"刘表", "跟着下马", "与孙坚行礼"⟩⟩],
+   [theory_Ensemble_outOfRange]⟩
+
+def obs_054_350 : Observation :=
+  ⟨"obs-054-350", ⟨"054", 350, 354, "00:11:10,400", "https://www.bilibili.com/video/BV1o1PdeWEhd/?t=670"⟩, .commentary,
+   "折棒回顾吕布把一家老小留在徐州，镜头里貂蝉却在下邳，也提出她可能随军出征。",
+   ⟨.commentary, .geography ⟨"下邳", "貂蝉出现处与此前家眷所在相异", "徐州", none⟩⟩,
+   [⟨.commentary, .character ⟨"貂蝉", "出现", "下邳"⟩⟩],
+   [theory_Ensemble_diao]⟩
+
+def obs_057_187 : Observation :=
+  ⟨"obs-057-187", ⟨"057", 187, 197, "00:06:38,400", "https://www.bilibili.com/video/BV1tpNDeZEpY/?t=398"⟩, .dialogue,
+   "吕布临死前貂蝉要随他赴死，折棒讨论她还能否离开，再提徐州和下邳的行踪。",
+   ⟨.dialogue, .character ⟨"貂蝉", "请求随吕布赴死", "吕布临死前"⟩⟩,
+   [],
+   [theory_Ensemble_diao]⟩
+
+def obs_037_7 : Observation :=
+  ⟨"obs-037-7", ⟨"037", 7, 11, "00:00:03,400", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=3"⟩, .dialogue,
+   "献帝东归后，曹操与荀彧谈到把天子接到自己地盘、挟天子以令诸侯。",
+   ⟨.dialogue, .information ⟨some "曹操与荀彧", none, "献帝东归后", "谈挟天子以令诸侯"⟩⟩,
+   [⟨.commentary, .character ⟨"荀彧", "与曹操商议", "迎接天子"⟩⟩],
+   [theory_Ensemble_xun]⟩
+
+def obs_037_101 : Observation :=
+  ⟨"obs-037-101", ⟨"037", 101, 113, "00:03:01,600", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=181"⟩, .dialogue,
+   "曹操刚说天子非我莫属，听到追问又改口说救驾非我不可。折棒把改口与荀彧的反应联系起来。",
+   ⟨.dialogue, .character ⟨"曹操", "改口", "由天子非我莫属改称救驾非我不可"⟩⟩,
+   [⟨.commentary, .character ⟨"荀彧", "察觉失言", "折棒对曹操改口的解读"⟩⟩],
+   [theory_Ensemble_xun]⟩
+
+def obs_060_440 : Observation :=
+  ⟨"obs-060-440", ⟨"060", 440, 449, "00:17:33,000", "https://www.bilibili.com/video/BV172AKe2Eio/?t=1053"⟩, .visualReport,
+   "代天子射箭后众人高呼万岁，镜头给到荀彧，折棒注意到他突然变了脸色。",
+   ⟨.visualReport, .character ⟨"荀彧", "变脸", "代射后众人高呼万岁时"⟩⟩,
+   [],
+   [theory_Ensemble_xun]⟩
+
+def obs_209_8 : Observation :=
+  ⟨"obs-209-8", ⟨"209", 8, 18, "00:00:03,800", "https://www.bilibili.com/video/BV1jMmhBNEZJ/?t=3"⟩, .dialogue,
+   "荀彧在朝堂斥责汉臣失节，又在白马门拦下奉魏王之命赴会的曹植。",
+   ⟨.dialogue, .character ⟨"荀彧", "斥责", "朝堂上汉臣失节"⟩⟩,
+   [⟨.dialogue, .character ⟨"荀彧", "阻拦", "曹植从白马门赴会"⟩⟩],
+   [theory_Ensemble_xun]⟩
+
+def obs_076_18 : Observation :=
+  ⟨"obs-076-18", ⟨"076", 18, 34, "00:00:17,200", "https://www.bilibili.com/video/BV1v9QfYaEad/?t=17"⟩, .dialogue,
+   "许攸安排刘备最后进言。刘备说自己若有袁绍三分之一的兵早已进军，袁绍随即说田丰误我，决定出兵。",
+   ⟨.dialogue, .information ⟨some "刘备", some "袁绍", "最后进言", "若有三分之一兵力早已进军"⟩⟩,
+   [⟨.dialogue, .character ⟨"袁绍", "决定进军", "听完刘备建议后称田丰误我"⟩⟩],
+   [theory_Claims_lastWord]⟩
+
+def obs_075_71 : Observation :=
+  ⟨"obs-075-71", ⟨"075", 71, 76, "00:02:11,000", "https://www.bilibili.com/video/BV1osXTYWE2h/?t=131"⟩, .commentary,
+   "折棒回顾刘备独自跑到山崖上，被许攸带去投袁绍。这时糜芳又在身边，中间如何会合没有交代。",
+   ⟨.commentary, .character ⟨"糜芳", "出现在刘备身边", "许攸带刘备去投袁绍后"⟩⟩,
+   [⟨.commentary, .time ⟨"刘备独上山崖", "糜芳出现在刘备身边", none⟩⟩],
+   [theory_Ensemble_miFang]⟩
+
+def obs_076_2 : Observation :=
+  ⟨"obs-076-2", ⟨"076", 2, 7, "00:00:00,000", "https://www.bilibili.com/video/BV1v9QfYaEad/?t=0"⟩, .dialogue,
+   "糜芳跟在刘备身边，问袁绍是否已经有逐客之意。",
+   ⟨.dialogue, .information ⟨some "糜芳", some "刘备", "寄居袁绍处", "询问袁绍是否想逐客"⟩⟩,
+   [⟨.dialogue, .society ⟨"糜芳", "随行主公", "刘备"⟩⟩],
+   [theory_Ensemble_miFang]⟩
+
+def obs_043_157 : Observation :=
+  ⟨"obs-043-157", ⟨"043", 157, 160, "00:05:35,400", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=335"⟩, .visualReport,
+   "关羽的配乐响起，折棒却认出镜头中代演关羽的人是他称作孙乾的熟面孔。",
+   ⟨.visualReport, .character ⟨"孙乾", "折棒辨认替演", "关羽配乐中的关羽"⟩⟩,
+   [],
+   [theory_Ensemble_workRecord, theory_Ensemble_reunion]⟩
+
+def obs_049_473 : Observation :=
+  ⟨"obs-049-473", ⟨"049", 473, 478, "00:18:34,600", "https://www.bilibili.com/video/BV1ybfpYbEqo/?t=1114"⟩, .visualReport,
+   "折棒说这一镜的关羽替身不像常见的孙乾，试探着问是不是周仓。",
+   ⟨.visualReport, .character ⟨"关羽", "折棒质疑替演", "不像孙乾，是否周仓未定"⟩⟩,
+   [],
+   [theory_Ensemble_reunion, theory_Ensemble_guest]⟩
+
+def obs_057_223 : Observation :=
+  ⟨"obs-057-223", ⟨"057", 223, 228, "00:08:41,600", "https://www.bilibili.com/video/BV1tpNDeZEpY/?t=521"⟩, .visualReport,
+   "下令弓箭手准备时，折棒在曹操一侧认出了孙乾，并注意到这身官服。",
+   ⟨.visualReport, .character ⟨"孙乾", "折棒辨认出镜", "曹营弓箭手准备时的官服角色"⟩⟩,
+   [],
+   [theory_Ensemble_workRecord]⟩
+
+def obs_066_213 : Observation :=
+  ⟨"obs-066-213", ⟨"066", 213, 218, "00:07:34,800", "https://www.bilibili.com/video/BV1mx9AYcEKf/?t=454"⟩, .commentary,
+   "折棒回顾刘备离许昌前，向曹操报告袁术要把玉玺给袁绍的士兵，称其为孙乾兵。",
+   ⟨.commentary, .information ⟨some "孙乾兵", some "曹操", "刘备离开许昌之前", "袁术拟转赠玉玺给袁绍"⟩⟩,
+   [⟨.commentary, .character ⟨"孙乾", "折棒辨认出镜", "向曹操报信的士兵"⟩⟩],
+   [theory_Ensemble_workRecord]⟩
+
+def obs_090_228 : Observation :=
+  ⟨"obs-090-228", ⟨"090", 228, 238, "00:08:00,600", "https://www.bilibili.com/video/BV1jNogYzEFd/?t=480"⟩, .dialogue,
+   "孙乾替刘备游说，借对方同为皇亲追问他是否认同匡扶汉室。这里是使者本职。",
+   ⟨.dialogue, .character ⟨"孙乾", "游说", "借皇亲身份追问是否认同匡扶汉室"⟩⟩,
+   [⟨.dialogue, .society ⟨"孙乾", "出使所代表主公", "刘备"⟩⟩],
+   [theory_Ensemble_workRecord]⟩
+
+def obs_114_145 : Observation :=
+  ⟨"obs-114-145", ⟨"114", 145, 149, "00:04:58,000", "https://www.bilibili.com/video/BV1Xx7ez5Eui/?t=298"⟩, .visualReport,
+   "舌战群儒时，折棒在江东一方的薛综身上认出了孙乾。",
+   ⟨.visualReport, .character ⟨"孙乾", "折棒辨认替演", "江东薛综"⟩⟩,
+   [],
+   [theory_Ensemble_workRecord]⟩
+
+def obs_151_96 : Observation :=
+  ⟨"obs-151-96", ⟨"151", 96, 101, "00:03:54,400", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=234"⟩, .visualReport,
+   "黄忠喊魏延回来，折棒指出近景是黄忠，远景换成了孙乾。",
+   ⟨.visualReport, .character ⟨"孙乾", "折棒辨认替演", "远景黄忠"⟩⟩,
+   [⟨.visualReport, .other ⟨"黄忠劝魏延", "镜头切换", "近景黄忠远景孙乾"⟩⟩],
+   [theory_Ensemble_workRecord]⟩
+
+def obs_162_185 : Observation :=
+  ⟨"obs-162-185", ⟨"162", 185, 195, "00:08:52,000", "https://www.bilibili.com/video/BV1vqYEz1ECi/?t=532"⟩, .visualReport,
+   "甘露寺中赵云拔刀，折棒依次指出刘备身旁的简雍、孙乾单人镜头和赵云身后吴军中的同一张脸。",
+   ⟨.visualReport, .character ⟨"孙乾", "折棒辨认替演", "赵云身后的东吴伏兵"⟩⟩,
+   [⟨.visualReport, .character ⟨"简雍", "折棒辨认替演", "刘备身边的孙乾"⟩⟩,
+    ⟨.visualReport, .time ⟨"赵云拔刀", "吴军伏兵镜头", none⟩⟩],
+   [theory_Ensemble_workRecord]⟩
+
+def obs_263_55 : Observation :=
+  ⟨"obs-263-55", ⟨"263", 55, 65, "00:01:04,600", "https://www.bilibili.com/video/BV19sX1BEEu6/?t=64"⟩, .visualReport,
+   "魏延领命离去，折棒把离场镜头里的身影认作孙乾，并回顾关羽和黄忠两次替演。",
+   ⟨.visualReport, .character ⟨"孙乾", "折棒辨认替演", "领命离场的魏延"⟩⟩,
+   [],
+   [theory_Ensemble_workRecord]⟩
+
+def obs_094_368 : Observation :=
+  ⟨"obs-094-368", ⟨"094", 368, 373, "00:12:14,400", "https://www.bilibili.com/video/BV1mjL3zNEkL/?t=734"⟩, .visualReport,
+   "刘备冲出客馆后，折棒区分了向蔡瑁汇报的传令兵和随后出镜的唐小虎。",
+   ⟨.visualReport, .character ⟨"唐小虎", "折棒辨认出镜", "刘备离开客馆后传令兵之后的角色"⟩⟩,
+   [],
+   [theory_Casting_tangCareer]⟩
+
+def obs_095_148 : Observation :=
+  ⟨"obs-095-148", ⟨"095", 148, 151, "00:05:24,000", "https://www.bilibili.com/video/BV1hjLfz6Ex6/?t=324"⟩, .commentary,
+   "折棒说前两天还在客馆当馆主的熟面孔，这回又成了荆州官员。",
+   ⟨.commentary, .character ⟨"唐小虎", "折棒辨认出镜", "客馆馆主和荆州官员"⟩⟩,
+   [⟨.commentary, .time ⟨"客馆馆主镜头", "荆州官员镜头", none⟩⟩],
+   [theory_Casting_tangCareer]⟩
+
+def obs_153_162 : Observation :=
+  ⟨"obs-153-162", ⟨"153", 162, 170, "00:05:45,800", "https://www.bilibili.com/video/BV1NVeVzDEd7/?t=345"⟩, .dialogue,
+   "来人被叫作蒋钦，还被问为何没在巴陵统军。折棒认出唐小虎，特意强调这次角色有名有姓。",
+   ⟨.visualReport, .character ⟨"唐小虎", "折棒辨认出镜", "蒋钦"⟩⟩,
+   [⟨.dialogue, .society ⟨"蒋钦", "被问及统军驻地", "巴陵"⟩⟩],
+   [theory_Casting_tangCareer]⟩
+
+def obs_162_212 : Observation :=
+  ⟨"obs-162-212", ⟨"162", 212, 218, "00:10:02,400", "https://www.bilibili.com/video/BV1vqYEz1ECi/?t=602"⟩, .visualReport,
+   "甘露寺门口，折棒指出孙乾身后还站着唐小虎。",
+   ⟨.visualReport, .character ⟨"唐小虎", "折棒辨认出镜", "甘露寺门口孙乾身后"⟩⟩,
+   [],
+   [theory_Casting_tangCareer]⟩
+
+def obs_169_174 : Observation :=
+  ⟨"obs-169-174", ⟨"169", 174, 180, "00:07:06,400", "https://www.bilibili.com/video/BV1ExJRzXEx5/?t=426"⟩, .visualReport,
+   "众人追到船边喊停，诸葛亮叫船家解缆，折棒又在这段镜头中认出唐小虎。",
+   ⟨.visualReport, .character ⟨"唐小虎", "折棒辨认出镜", "诸葛亮催船家解缆时"⟩⟩,
+   [],
+   [theory_Casting_tangCareer]⟩
+
+def obs_206_131 : Observation :=
+  ⟨"obs-206-131", ⟨"206", 131, 138, "00:04:54,000", "https://www.bilibili.com/video/BV1uk2vBeESw/?t=294"⟩, .visualReport,
+   "有人提醒大都督小心，折棒认出龙套哥与唐小虎，并提起后者在江东已有蒋钦一角。",
+   ⟨.visualReport, .character ⟨"唐小虎", "折棒辨认出镜", "大都督被提醒小心时"⟩⟩,
+   [],
+   [theory_Casting_tangCareer]⟩
+
+def obs_214_289 : Observation :=
+  ⟨"obs-214-289", ⟨"214", 289, 297, "00:09:56,600", "https://www.bilibili.com/video/BV1JHqCBmEqu/?t=596"⟩, .dialogue,
+   "关平、廖化奉命为先锋，折棒称这是唐小虎第二次演有名有姓的将领，没有在此句点明是哪一位。",
+   ⟨.commentary, .character ⟨"唐小虎", "折棒辨认出镜", "关平与廖化领命镜头，角色未确认"⟩⟩,
+   [⟨.dialogue, .society ⟨"关平", "受命担任", "先锋"⟩⟩,
+    ⟨.dialogue, .society ⟨"廖化", "受命担任", "先锋"⟩⟩],
+   [theory_Casting_tangCareer]⟩
+
+def obs_254_446 : Observation :=
+  ⟨"obs-254-446", ⟨"254", 446, 450, "00:17:34,000", "https://www.bilibili.com/video/BV1G4c9ztEeY/?t=1054"⟩, .commentary,
+   "回顾邓芝出使后的张温、秦宓辩论，折棒把秦宓的扮相也归到唐小虎名下。",
+   ⟨.commentary, .character ⟨"唐小虎", "折棒辨认替演", "与张温辩论的秦宓"⟩⟩,
+   [],
+   [theory_Casting_tangCareer]⟩
+
+def obs_080_168 : Observation :=
+  ⟨"obs-080-168", ⟨"080", 168, 184, "00:05:53,800", "https://www.bilibili.com/video/BV11FZVYYE1n/?t=353"⟩, .dialogue,
+   "周仓见到关羽说终于亲眼见到将军，还说当年跟张角征战时就听过他的威名。",
+   ⟨.dialogue, .character ⟨"周仓", "自称终于见到", "关羽"⟩⟩,
+   [⟨.dialogue, .information ⟨none, some "周仓", "随张角征战时", "已听过关羽威名"⟩⟩],
+   [theory_Ensemble_reunion]⟩
+
+def obs_219_140 : Observation :=
+  ⟨"obs-219-140", ⟨"219", 140, 147, "00:05:06,400", "https://www.bilibili.com/video/BV1E3veB2EKs/?t=306"⟩, .visualReport,
+   "追兵喊着别放走关羽，场上又有人喊周仓快撤。折棒在这段打戏里专门评价周仓的武力。",
+   ⟨.visualReport, .character ⟨"周仓", "被喊撤退", "追兵喊别放走关羽时"⟩⟩,
+   [],
+   [theory_Ensemble_reunion]⟩
+
+def obs_221_177 : Observation :=
+  ⟨"obs-221-177", ⟨"221", 177, 187, "00:08:19,200", "https://www.bilibili.com/video/BV1yhiiBeEgM/?t=499"⟩, .visualReport,
+   "关羽离开前出现多臂重影般的动作，折棒用千手观音形容这一幕。",
+   ⟨.visualReport, .other ⟨"关羽离场", "多臂重影", "折棒形容为千手观音"⟩⟩,
+   [⟨.visualReport, .character ⟨"关羽", "离场", "出现多臂般动作"⟩⟩],
+   [theory_Ensemble_reunion]⟩
+
+def obs_re07_331 : Observation :=
+  ⟨"obs-re07-331", ⟨"re07", 331, 337, "00:11:32,200", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=692"⟩, .visualReport,
+   "刘备骑马进城时，折棒停在其中一帧，认为画面里的关羽既不像孙乾也不像周仓。",
+   ⟨.visualReport, .character ⟨"关羽", "折棒辨认替身", "骑马进城时既不像孙乾也不像周仓"⟩⟩,
+   [],
+   [theory_Ensemble_guest]⟩
+
+def obs_219_298 : Observation :=
+  ⟨"obs-219-298", ⟨"219", 298, 302, "00:11:30,400", "https://www.bilibili.com/video/BV1E3veB2EKs/?t=690"⟩, .visualReport,
+   "前一个镜头关羽看起来与三十年前相仿，转过镜头眉毛胡子就全白了。镜头没有交代谁替他折寿。",
+   ⟨.visualReport, .character ⟨"关羽", "外貌变化", "眉毛胡子突然全白"⟩⟩,
+   [⟨.visualReport, .time ⟨"上一镜仍与三十年前相仿", "下一镜须眉皆白", none⟩⟩],
+   [theory_Ensemble_substitutes]⟩
+
+def obs_151_134 : Observation :=
+  ⟨"obs-151-134", ⟨"151", 134, 144, "00:05:32,400", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=332"⟩, .dialogue,
+   "魏延请黄忠带头开城迎刘备，黄忠先笑，随即斥责对方背主求荣。",
+   ⟨.dialogue, .character ⟨"黄忠", "笑后斥责", "魏延建议开城迎刘备"⟩⟩,
+   [],
+   [theory_Ensemble_laugh]⟩
+
+def obs_115_120 : Observation :=
+  ⟨"obs-115-120", ⟨"115", 120, 130, "00:05:42,600", "https://www.bilibili.com/video/BV1MqT4ztE6p/?t=342"⟩, .dialogue,
+   "诸葛亮先喊冤，鲁肃问他是否真不知大小乔各是谁的夫人，他直接承认自己知道。",
+   ⟨.dialogue, .information ⟨some "诸葛亮", some "鲁肃", "鲁肃追问后", "承认知道大小乔的婚配"⟩⟩,
+   [⟨.dialogue, .society ⟨"大乔", "丈夫", "孙策"⟩⟩,
+    ⟨.dialogue, .society ⟨"小乔", "丈夫", "周瑜"⟩⟩],
+   [theory_Ensemble_candor]⟩
+
+def obs_131_158 : Observation :=
+  ⟨"obs-131-158", ⟨"131", 158, 161, "00:06:04,600", "https://www.bilibili.com/video/BV13G3CzWEvx/?t=364"⟩, .dialogue,
+   "折棒连放曹操对许攸说能闻出真假和另一次说隔着三百里也能闻出来的两段台词。",
+   ⟨.dialogue, .character ⟨"曹操", "自称能辨真假", "回放对许攸说的话"⟩⟩,
+   [⟨.dialogue, .character ⟨"曹操", "自称能闻出味", "另一次提及相隔三百里"⟩⟩],
+   [theory_Scenes_sameTone]⟩
+
+def obs_082_319 : Observation :=
+  ⟨"obs-082-319", ⟨"082", 319, 327, "00:11:29,400", "https://www.bilibili.com/video/BV1nKZpYnEXy/?t=689"⟩, .dialogue,
+   "屋内吟诗，许攸人还没进门就接话称赞押韵。折棒说类似场面已见过至少四次。",
+   ⟨.dialogue, .information ⟨some "屋内吟诗者", some "许攸", "尚未进门时", "听到诗句并称赞押韵"⟩⟩,
+   [⟨.commentary, .character ⟨"许攸", "隔门接话", "称赞诗韵"⟩⟩],
+   [theory_Ensemble_xuYou]⟩
+
+def obs_169_469 : Observation :=
+  ⟨"obs-169-469", ⟨"169", 469, 477, "00:20:22,000", "https://www.bilibili.com/video/BV1ExJRzXEx5/?t=1222"⟩, .commentary,
+   "折棒按周瑜的说法回顾，刘备在江东时荆州空虚，但周瑜回建康后没有趁机进攻。",
+   ⟨.commentary, .character ⟨"周瑜", "未趁机进攻", "刘备在江东时荆州空虚"⟩⟩,
+   [⟨.commentary, .time ⟨"周瑜回建康", "未能利用荆州空虚的机会", none⟩⟩],
+   [theory_Fate_sharedAndChanging]⟩
+
+def obs_171_11 : Observation :=
+  ⟨"obs-171-11", ⟨"171", 11, 22, "00:00:06,800", "https://www.bilibili.com/video/BV1NJnhzYEwq/?t=6"⟩, .dialogue,
+   "孙权、周瑜和鲁肃见面，说到刘备出任荆州牧和南郡、江夏太守的人事安排。",
+   ⟨.dialogue, .society ⟨"刘备", "出任", "荆州牧"⟩⟩,
+   [⟨.dialogue, .society ⟨"程普", "受任", "江夏太守"⟩⟩,
+    ⟨.dialogue, .information ⟨none, none, "孙权周瑜鲁肃会面", "谈荆州牧与太守人事安排"⟩⟩],
+   [theory_Fate_sharedAndChanging]⟩
+
+def obs_255_183 : Observation :=
+  ⟨"obs-255-183", ⟨"255", 183, 189, "00:07:05,200", "https://www.bilibili.com/video/BV16jcyz5EnL/?t=425"⟩, .dialogue,
+   "臣子因伐蜀无功请罪，皇帝却说祸在孙权，让他不必自责。",
+   ⟨.dialogue, .character ⟨"皇帝", "安慰请罪之臣", "称伐蜀无功祸在孙权"⟩⟩,
+   [],
+   [theory_Ensemble_rotation]⟩
+
+def obs_174_33 : Observation :=
+  ⟨"obs-174-33", ⟨"174", 33, 39, "00:00:57,600", "https://www.bilibili.com/video/BV1hNHxzhEDv/?t=57"⟩, .dialogue,
+   "鲁肃说自己与周瑜政见不一，孙权也没料到周瑜会举荐他接任大都督。",
+   ⟨.dialogue, .society ⟨"鲁肃", "举荐者", "周瑜"⟩⟩,
+   [⟨.commentary, .society ⟨"鲁肃", "被举荐接任", "江东大都督"⟩⟩,
+    ⟨.dialogue, .information ⟨some "孙权", some "鲁肃", "谈周瑜举荐时", "自称没有想到"⟩⟩],
+   [theory_Ensemble_price]⟩
+
+def obs_re04_324 : Observation :=
+  ⟨"obs-re04-324", ⟨"re04", 324, 330, "00:13:05,000", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=785"⟩, .commentary,
+   "折棒把陈宫养蛐蛐的镜头与后来陈宫一眼看穿徐州城防虚实的情节对照。",
+   ⟨.commentary, .character ⟨"陈宫", "饲养", "蛐蛐"⟩⟩,
+   [⟨.commentary, .information ⟨none, some "陈宫", "后来察看徐州时", "折棒说他看穿了城防虚实"⟩⟩],
+   [theory_Ensemble_relay]⟩
+
+def obs_008_277 : Observation :=
+  ⟨"obs-008-277", ⟨"008", 277, 281, "00:10:32,200", "https://www.bilibili.com/video/BV1XKDWY9EQQ/?t=632"⟩, .visualReport,
+   "关羽的刀朝马捅过去，下一个镜头倒下的却是华雄。折棒质疑两个镜头如何接上。",
+   ⟨.visualReport, .other ⟨"华雄", "镜头衔接", "关羽刀向马而华雄倒下"⟩⟩,
+   [],
+   [theory_Ensemble_centaurModel]⟩
+
+def obs_re08_499 : Observation :=
+  ⟨"obs-re08-499", ⟨"re08", 499, 504, "00:19:25,400", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1165"⟩, .commentary,
+   "二周目回到关羽出城斩华雄的段落，折棒沿用第一遍对华雄的称呼。",
+   ⟨.commentary, .other ⟨"斩华雄", "二周目回看", "沿用首轮解说称呼"⟩⟩,
+   [],
+   [theory_Ensemble_centaurModel]⟩
+
+def obs_131_342 : Observation :=
+  ⟨"obs-131-342", ⟨"131", 342, 344, "00:14:22,800", "https://www.bilibili.com/video/BV13G3CzWEvx/?t=862"⟩, .dialogue,
+   "军情中特别提到马腾所部日行三百里，未称所有部队都能达到这个速度。",
+   ⟨.dialogue, .march ⟨"马腾所部", .reported, none, none, none, none, some ⟨.exact, 300⟩⟩⟩,
+   [⟨.dialogue, .information ⟨none, none, "报马腾行军速度时", "前锋已过乌石寨"⟩⟩],
+   [theory_Pace_rates]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -594,6 +929,53 @@ def all : List Observation := [
   obs_210_503,
   obs_248_355,
   obs_260_345,
-  obs_037_27]
+  obs_037_27,
+  obs_005_10,
+  obs_005_23,
+  obs_018_185,
+  obs_018_192,
+  obs_054_350,
+  obs_057_187,
+  obs_037_7,
+  obs_037_101,
+  obs_060_440,
+  obs_209_8,
+  obs_076_18,
+  obs_075_71,
+  obs_076_2,
+  obs_043_157,
+  obs_049_473,
+  obs_057_223,
+  obs_066_213,
+  obs_090_228,
+  obs_114_145,
+  obs_151_96,
+  obs_162_185,
+  obs_263_55,
+  obs_094_368,
+  obs_095_148,
+  obs_153_162,
+  obs_162_212,
+  obs_169_174,
+  obs_206_131,
+  obs_214_289,
+  obs_254_446,
+  obs_080_168,
+  obs_219_140,
+  obs_221_177,
+  obs_re07_331,
+  obs_219_298,
+  obs_151_134,
+  obs_115_120,
+  obs_131_158,
+  obs_082_319,
+  obs_169_469,
+  obs_171_11,
+  obs_255_183,
+  obs_174_33,
+  obs_re04_324,
+  obs_008_277,
+  obs_re08_499,
+  obs_131_342]
 
 end Zhebang.Observations
