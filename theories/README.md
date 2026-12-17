@@ -557,11 +557,15 @@
 
 ### 天意与世界收束
 
+[关联剧情观测](../observations/README.md#天意与世界收束)
+
 - [063 · 17:48](https://www.bilibili.com/video/BV1PSPFe5EzT/?t=1068)　因为天意代表着世界收束之力
 - [095 · 11:17](https://www.bilibili.com/video/BV1hjLfz6Ex6/?t=677)　只要到了关键节点
 - [095 · 11:19](https://www.bilibili.com/video/BV1hjLfz6Ex6/?t=679)　一定会被天意扭转成应有的样子
 
 ### 世界规则污染与先果后因
+
+[关联剧情观测](../observations/README.md#世界规则污染与先果后因)
 
 - [276 · 06:35](https://www.bilibili.com/video/BV1jroTBoEQy/?t=395)　但是，新三国的世界规则早就被污染了
 - [276 · 06:43](https://www.bilibili.com/video/BV1jroTBoEQy/?t=403)　先有了这个结果
@@ -570,11 +574,15 @@
 
 ### 三足支撑世界
 
+[关联剧情观测](../observations/README.md#三足支撑世界)
+
 - [239 · 07:32](https://www.bilibili.com/video/BV18ncPzEER6/?t=452)　这新三国的世界也需要三国来支撑啊
 - [239 · 07:35](https://www.bilibili.com/video/BV18ncPzEER6/?t=455)　如果还没到关键剧情节点，就少了一足
 - [239 · 07:38](https://www.bilibili.com/video/BV18ncPzEER6/?t=458)　那世界自然崩坏了
 
 ### 庞统的落凤坡节点
+
+[关联剧情观测](../observations/README.md#庞统的落凤坡节点)
 
 - [200 · 16:42](https://www.bilibili.com/video/BV144UxB6E13/?t=1002)　.让世界线强行回归到庞统在落凤坡中伏而死
 - [200 · 17:35](https://www.bilibili.com/video/BV144UxB6E13/?t=1055)　因为天意规定了庞统必须死在落凤坡呀
@@ -589,6 +597,8 @@
 
 ### 玉箫沟通阴阳
 
+[关联剧情观测](../observations/README.md#玉箫沟通阴阳)
+
 - [162 · 02:53](https://www.bilibili.com/video/BV1vqYEz1ECi/?t=173)　是凝聚着天意的传奇装备
 - [162 · 02:58](https://www.bilibili.com/video/BV1vqYEz1ECi/?t=178)　可以沟通阴阳
 - [162 · 03:00](https://www.bilibili.com/video/BV1vqYEz1ECi/?t=180)　吹起这管玉箫
@@ -597,11 +607,15 @@
 
 ### 天意降临与大魏合唱团
 
+[关联剧情观测](../observations/README.md#天意降临与大魏合唱团)
+
 - [285 · 00:28](https://www.bilibili.com/video/BV1CY5t6sENm/?t=28)　组成大魏合唱团
 - [285 · 00:34](https://www.bilibili.com/video/BV1CY5t6sENm/?t=34)　终于成功扭转天意
 - [285 · 00:36](https://www.bilibili.com/video/BV1CY5t6sENm/?t=36)　召唤来了暴雨倾盆
 
 ### 临终感知天意
+
+[关联剧情观测](../observations/README.md#临终感知天意)
 
 - [203 · 20:40](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=1240)　在一个人临死前
 - [203 · 20:44](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=1244)　他对于天意的感知力就会急剧上升
@@ -613,6 +627,8 @@
 - [206 · 21:30](https://www.bilibili.com/video/BV1uk2vBeESw/?t=1290)　硬扛天意侵蚀观测天意是要付出巨大代价的
 
 ### 司马懿失去护佑与衰老
+
+[关联剧情观测](../observations/README.md#司马懿失去护佑与衰老)
 
 - [290 · 08:48](https://www.bilibili.com/video/BV1kCLb68E9X/?t=528)　天意终于不再护佑司马懿了
 - [290 · 08:51](https://www.bilibili.com/video/BV1kCLb68E9X/?t=531)　司马懿也开始经历天意侵蚀，急速衰老
@@ -627,10 +643,14 @@
 
 ### 王允是天意傀儡
 
+[关联剧情观测](../observations/README.md#王允是天意傀儡)
+
 - [re02 · 02:31](https://www.bilibili.com/video/BV17PG46BEer/?t=151)　毕竟王允是天意傀儡
 - [re02 · 02:33](https://www.bilibili.com/video/BV17PG46BEer/?t=153)　会点心灵感应和瞬间传送应该不奇怪吧
 
 ### 桃园结义与灵魂锁链
+
+[关联剧情观测](../observations/README.md#桃园结义与灵魂锁链)
 
 - [re04 · 11:07](https://www.bilibili.com/video/BV1GVVY6SEBh/?t=667)　在整个桃园结义的过程中
 - [re04 · 11:09](https://www.bilibili.com/video/BV1GVVY6SEBh/?t=669)　只有这两句话关羽、张飞开口了
@@ -640,6 +660,8 @@
 
 ### 灵魂锁链与复仇
 
+[关联剧情观测](../observations/README.md#灵魂锁链与复仇)
+
 - [236 · 04:09](https://www.bilibili.com/video/BV1eeFMzwELk/?t=249)　灵魂锁链有复仇机制和侵蚀斩杀机制
 - [233 · 17:46](https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1066)　如果你能成功复仇
 - [233 · 17:48](https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1068)　就有概率能逃过灵魂锁链的结算
@@ -647,6 +669,8 @@
 ## 轮回与周目
 
 ### 衔尾蛇与周目重启
+
+[关联剧情观测](../observations/README.md#衔尾蛇与周目重启)
 
 - [re01 · 02:49](https://www.bilibili.com/video/BV1DHG66YE1i/?t=169)　所以说，新三国是首尾相接的衔尾蛇
 - [re01 · 02:58](https://www.bilibili.com/video/BV1DHG66YE1i/?t=178)　这一周目结束了
@@ -657,12 +681,16 @@
 
 ### 轮回记忆碎片
 
+[关联剧情观测](../observations/README.md#轮回记忆碎片)
+
 - [re01 · 03:01](https://www.bilibili.com/video/BV1DHG66YE1i/?t=181)　但是，新的周目能保留记忆的人并不多
 - [re01 · 03:04](https://www.bilibili.com/video/BV1DHG66YE1i/?t=184)　即便有，可能也只是一些记忆碎片
 - [re01 · 03:07](https://www.bilibili.com/video/BV1DHG66YE1i/?t=187)　少数人能保留较多记忆
 - [re01 · 03:09](https://www.bilibili.com/video/BV1DHG66YE1i/?t=189)　并且有和天意沟通的能力
 
 ### 刘备摆烂与曹操疯狂
+
+[关联剧情观测](../observations/README.md#刘备摆烂与曹操疯狂)
 
 - [re02 · 12:02](https://www.bilibili.com/video/BV17PG46BEer/?t=722)　保留较多记忆
 - [re02 · 12:03](https://www.bilibili.com/video/BV17PG46BEer/?t=723)　又明知天意不可违的
@@ -671,10 +699,14 @@
 
 ### 死亡与轮回间歇
 
+[关联剧情观测](../observations/README.md#死亡与轮回间歇)
+
 - [re02 · 12:27](https://www.bilibili.com/video/BV17PG46BEer/?t=747)　所以只有在人物下线死亡的时候
 - [re02 · 12:30](https://www.bilibili.com/video/BV17PG46BEer/?t=750)　才能得到一定的休息时间
 
 ### 不同周目的会盟修正
+
+[关联剧情观测](../observations/README.md#不同周目的会盟修正)
 
 - [re02 · 18:08](https://www.bilibili.com/video/BV17PG46BEer/?t=1088)　总会有各种偏移
 - [re02 · 18:09](https://www.bilibili.com/video/BV17PG46BEer/?t=1089)　这一周目可能不是由曹操召集
