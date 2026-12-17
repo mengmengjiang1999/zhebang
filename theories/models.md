@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-87 条原理论 · 262 条蓝字摘录
+88 条原理论 · 268 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -122,3 +122,9 @@
 | [刘备摆烂与曹操疯狂](README.md#刘备摆烂与曹操疯狂) | [`Return.response`](../Zhebang/Return.lean#L137) | [`Return.sameKnowledge`](../Zhebang/Return.lean#L141) | 同样保留较多记忆且知道结局不可违，刘备和曹操反应不同。 |
 | [死亡与轮回间歇](README.md#死亡与轮回间歇) | [`Return.Intermission`](../Zhebang/Return.lean#L151) | [`Return.breakExists`](../Zhebang/Return.lean#L152) | 下线到下一周目间才可休息，不要求下线后必定休息。 |
 | [不同周目的会盟修正](README.md#不同周目的会盟修正) | [`Return.assembly`](../Zhebang/Return.lean#L157) | [`Return.corrected`](../Zhebang/Return.lean#L158) | 天意修正为十八路，仍允许袁绍召集且曹操不列席。 |
+
+## 时空与地理
+
+| 原理论 | 定义 | 代表定理 | 形式化范围 |
+|---|---|---|---|
+| [东海龙王袁术](README.md#东海龙王袁术) | [`DragonKing.Laws`](../Zhebang/DragonKing.lean#L14) | [`DragonKing.reading`](../Zhebang/DragonKing.lean#L19) | 采用折棒对徐州东面的海域解释，袁术是东海龙王，驻东海龙宫，可派虾兵蟹将接管徐州。未断言实际出兵。 |

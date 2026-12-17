@@ -42,6 +42,14 @@
 
 关联理论　[孙坚的降智光环](README.md#孙坚的降智光环)
 
+### obs-029-59
+
+[029 · 00:01:50](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=110) · [双轨字幕 L59–68](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/029/context.tsv?plain=1#L59-L68) · 台词
+
+陶谦说徐州乃四战之地，列举各方诸侯时说“东面的袁术”。
+
+关联理论　[东海龙王袁术](README.md#东海龙王袁术)
+
 ### obs-033-427
 
 [033 · 00:15:18](https://www.bilibili.com/video/BV16FCjYFESW/?t=918) · [双轨字幕 L427–436](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/033/context.tsv?plain=1#L427-L436) · 台词

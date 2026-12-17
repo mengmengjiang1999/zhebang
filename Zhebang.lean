@@ -29,3 +29,4 @@ import Zhebang.Doctrine
 import Zhebang.Ensemble
 import Zhebang.Return
 import Zhebang.Observations.Query
+import Zhebang.DragonKing

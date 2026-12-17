@@ -1,6 +1,6 @@
 # 剧情观测库
 
-162 条观测 · 关联 87/87 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+163 条观测 · 关联 88/88 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -643,3 +643,11 @@
 
 - [obs-re02-469](scenes.md#obs-re02-469)　董卓当着曹操的面骂袁绍，说他今天纠集了十八路诸侯起兵反自己。
 - [obs-re02-492](scenes.md#obs-re02-492)　曹操安抚董卓，说袁绍徒有虚名，十八镇诸侯也不是西凉军的对手。
+
+## 时空与地理
+
+### 东海龙王袁术
+
+[折棒原话](../theories/README.md#东海龙王袁术) · [`DragonKing.Laws`](../Zhebang/DragonKing.lean#L14)
+
+- [obs-029-59](scenes.md#obs-029-59)　陶谦说徐州乃四战之地，列举各方诸侯时说“东面的袁术”。

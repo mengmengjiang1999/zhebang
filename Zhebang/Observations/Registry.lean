@@ -10,6 +10,7 @@ import Zhebang.Conversion
 import Zhebang.Cycles
 import Zhebang.Discoveries
 import Zhebang.Doctrine
+import Zhebang.DragonKing
 import Zhebang.Ensemble
 import Zhebang.Fate
 import Zhebang.Narrative
@@ -553,6 +554,15 @@ def theory_Return_corrected : Theory :=
     ⟨⟨"re02", 488, 488, "00:18:17,200", "https://www.bilibili.com/video/BV17PG46BEer/?t=1097"⟩, "但关链节点是一定要有18路诸侯"⟩,
     ⟨⟨"re02", 491, 491, "00:18:24,800", "https://www.bilibili.com/video/BV17PG46BEer/?t=1104"⟩, "天意爷自然会出手修正的"⟩]⟩
 
+def theory_DragonKing_reading : Theory :=
+  ⟨"东海龙王袁术", ``Zhebang.DragonKing.Laws, ``Zhebang.DragonKing.reading,
+   [⟨⟨"029", 71, 71, "00:02:12,800", "https://www.bilibili.com/video/BV1QsqfYHE8G/?t=132"⟩, "那徐州的东边它不是海吗"⟩,
+    ⟨⟨"029", 72, 72, "00:02:15,200", "https://www.bilibili.com/video/BV1QsqfYHE8G/?t=135"⟩, "昨的，袁术是东海龙王啊！"⟩,
+    ⟨⟨"031", 167, 167, "00:05:25,800", "https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=325"⟩, "因为袁术在徐州东边嘛"⟩,
+    ⟨⟨"031", 168, 168, "00:05:27,800", "https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=327"⟩, "所以他这会儿应该是驻扎在东海龙宫里！"⟩,
+    ⟨⟨"033", 503, 503, "00:18:13,400", "https://www.bilibili.com/video/BV16FCjYFESW/?t=1093"⟩, "当然，东海龙王袁术"⟩,
+    ⟨⟨"033", 504, 504, "00:18:14,800", "https://www.bilibili.com/video/BV16FCjYFESW/?t=1094"⟩, "派虾兵蟹将接管徐州地是有可能的）"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -641,7 +651,8 @@ def allTheories : List Theory := [
   theory_Return_memoryExample,
   theory_Return_sameKnowledge,
   theory_Return_breakExists,
-  theory_Return_corrected]
+  theory_Return_corrected,
+  theory_DragonKing_reading]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -1797,6 +1808,13 @@ def obs_256_9 : Observation :=
    [⟨.commentary, .march ⟨"曹丕部", .expected, none, none, none, none, none, some "伐吴"⟩⟩],
    [theory_Ensemble_rotation]⟩
 
+def obs_029_59 : Observation :=
+  ⟨"obs-029-59", ⟨"029", 59, 68, "00:01:50,600", "https://www.bilibili.com/video/BV1QsqfYHE8G/?t=110"⟩, .dialogue,
+   "陶谦说徐州乃四战之地，列举各方诸侯时说“东面的袁术”。",
+   ⟨.dialogue, .geography ⟨"袁术势力", "陶谦称位于", "徐州", some .east, none⟩⟩,
+   [],
+   [theory_DragonKing_reading]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -1959,6 +1977,7 @@ def all : List Observation := [
   obs_159_11,
   obs_211_78,
   obs_214_8,
-  obs_256_9]
+  obs_256_9,
+  obs_029_59]
 
 end Zhebang.Observations

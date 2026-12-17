@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 87 条说法 · 262 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 88 条说法 · 268 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -122,6 +122,17 @@
 
 - [200 · 10:22](https://www.bilibili.com/video/BV144UxB6E13/?t=622)　得是躲到异次元空间去了
 - [200 · 10:24](https://www.bilibili.com/video/BV144UxB6E13/?t=624)　不可选中为目标
+
+### 东海龙王袁术
+
+[关联剧情观测](../observations/README.md#东海龙王袁术)
+
+- [029 · 02:12](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=132)　那徐州的东边它不是海吗
+- [029 · 02:15](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=135)　昨的，袁术是东海龙王啊！
+- [031 · 05:25](https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=325)　因为袁术在徐州东边嘛
+- [031 · 05:27](https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=327)　所以他这会儿应该是驻扎在东海龙宫里！
+- [033 · 18:13](https://www.bilibili.com/video/BV16FCjYFESW/?t=1093)　当然，东海龙王袁术
+- [033 · 18:14](https://www.bilibili.com/video/BV16FCjYFESW/?t=1094)　派虾兵蟹将接管徐州地是有可能的）
 
 ## 曹氏兵法与胜负
 
