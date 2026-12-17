@@ -881,6 +881,212 @@ def obs_131_342 : Observation :=
    [⟨.dialogue, .information ⟨none, none, "报马腾行军速度时", "前锋已过乌石寨"⟩⟩],
    [theory_Pace_rates]⟩
 
+def obs_155_434 : Observation :=
+  ⟨"obs-155-434", ⟨"155", 434, 446, "00:18:49,600", "https://www.bilibili.com/video/BV1EPeHzfE3E/?t=1129"⟩, .dialogue,
+   "吕先生向刘备提亲，席间插入一句茶烫。折棒指出诸葛亮此时正听着两人说话。",
+   ⟨.dialogue, .information ⟨some "吕先生", some "刘备", "甘夫人去世后", "提议与吴侯之妹结亲"⟩⟩,
+   [⟨.commentary, .information ⟨some "吕先生", some "诸葛亮", "刘备听提亲时", "折棒说诸葛亮在旁听见"⟩⟩],
+   [theory_Discoveries_thirdGuest]⟩
+
+def obs_247_394 : Observation :=
+  ⟨"obs-247-394", ⟨"247", 394, 405, "00:15:49,000", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=949"⟩, .dialogue,
+   "曹丕说自己也以为刘备会赢。折棒质疑这番安慰为何传成斥责，又追问两人独处时谁能传话。",
+   ⟨.dialogue, .information ⟨some "曹丕", some "请罪之臣", "夷陵胜负已明", "朕也以为刘备会赢"⟩⟩,
+   [⟨.commentary, .information ⟨none, none, "两人谈话之后", "折棒追问斥责之说从何传出"⟩⟩],
+   [theory_Discoveries_thirdGuest, theory_Readings_thirdGuestRisk]⟩
+
+def obs_247_449 : Observation :=
+  ⟨"obs-247-449", ⟨"247", 449, 454, "00:17:48,400", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=1068"⟩, .commentary,
+   "折棒回看司马懿向司马昭表露痛苦的谈话，注意到当时父子二人单独议事。",
+   ⟨.commentary, .information ⟨some "司马懿", some "司马昭", "父子独处", "讲自己的痛苦"⟩⟩,
+   [⟨.commentary, .society ⟨"司马昭", "父亲", "司马懿"⟩⟩],
+   [theory_Discoveries_thirdGuest]⟩
+
+def obs_247_480 : Observation :=
+  ⟨"obs-247-480", ⟨"247", 480, 491, "00:19:04,800", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=1144"⟩, .dialogue,
+   "父子交谈期间静姝端着羹出现，司马懿夸她手艺见长。是否听见先前谈话并未明说。",
+   ⟨.dialogue, .character ⟨"静姝", "送羹", "司马懿与司马昭交谈期间"⟩⟩,
+   [⟨.commentary, .time ⟨"父子谈话", "静姝端羹出现", none⟩⟩],
+   [theory_Discoveries_thirdGuest, theory_Readings_thirdGuestRisk]⟩
+
+def obs_247_498 : Observation :=
+  ⟨"obs-247-498", ⟨"247", 498, 505, "00:19:58,000", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=1198"⟩, .dialogue,
+   "司马懿明确告诉静姝，今后自己和昭儿说话时她不必回避。",
+   ⟨.dialogue, .information ⟨some "司马懿", some "静姝", "谈及日后与司马昭对话", "告知无需回避"⟩⟩,
+   [⟨.dialogue, .society ⟨"静姝", "获准在场", "司马懿和司马昭的谈话"⟩⟩],
+   [theory_Readings_thirdGuestRisk]⟩
+
+def obs_re02_124 : Observation :=
+  ⟨"obs-re02-124", ⟨"re02", 124, 133, "00:03:38,800", "https://www.bilibili.com/video/BV17PG46BEer/?t=218"⟩, .commentary,
+   "宴上众人可以痛骂董卓，说到要取董卓首级却顾忌人多口杂，折棒追问多人在场时为何还怕泄密。",
+   ⟨.commentary, .information ⟨some "宴上众人", none, "骂董卓之后", "顾虑取董卓首级之言外泄"⟩⟩,
+   [],
+   [theory_Ensemble_mixedPair]⟩
+
+def obs_re02_138 : Observation :=
+  ⟨"obs-re02-138", ⟨"re02", 138, 143, "00:04:07,000", "https://www.bilibili.com/video/BV17PG46BEer/?t=247"⟩, .commentary,
+   "折棒举司马懿与曹睿交谈为例，称老太监也在场，事后朝中却仍有传言。",
+   ⟨.commentary, .information ⟨none, none, "曹睿与司马懿谈话后", "朝中出现传言"⟩⟩,
+   [⟨.commentary, .character ⟨"老太监", "在场", "曹睿与司马懿交谈"⟩⟩],
+   [theory_Ensemble_mixedPair, theory_Return_detachedYetLimited]⟩
+
+def obs_199_138 : Observation :=
+  ⟨"obs-199-138", ⟨"199", 138, 145, "00:05:03,800", "https://www.bilibili.com/video/BV1U8yABvErE/?t=303"⟩, .dialogue,
+   "庞统说张松与张肃两府斜对门，交代如何送信时改用耳语，魏延接着问张松岂不要大祸临头。",
+   ⟨.dialogue, .information ⟨some "庞统", some "魏延", "交代如何送信", "说两张府斜对门后改用耳语"⟩⟩,
+   [⟨.dialogue, .geography ⟨"张松府", "斜对", "张肃府", none⟩⟩,
+    ⟨.dialogue, .society ⟨"张肃", "弟弟", "张松"⟩⟩],
+   [theory_Ensemble_whisperBoundary]⟩
+
+def obs_206_430 : Observation :=
+  ⟨"obs-206-430", ⟨"206", 430, 441, "00:19:18,600", "https://www.bilibili.com/video/BV1uk2vBeESw/?t=1158"⟩, .dialogue,
+   "鲁肃当众解释为何要救关羽，若关羽死在江东，孙刘还会再战，最后都将被曹操吞并。旁人听不见是折棒的调侃。",
+   ⟨.dialogue, .information ⟨some "鲁肃", some "关羽", "单刀赴会", "关羽若死在江东则孙刘再战并为曹操所并"⟩⟩,
+   [⟨.dialogue, .character ⟨"鲁肃", "表示仍要救", "关羽"⟩⟩],
+   [theory_Fate_remoteOnly, theory_Providence_finiteUses]⟩
+
+def obs_re04_24 : Observation :=
+  ⟨"obs-re04-24", ⟨"re04", 24, 32, "00:00:39,800", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=39"⟩, .dialogue,
+   "董卓令太常用天子玉玺发诏，火速传到各郡州县，要求各地军民抓捕曹操。",
+   ⟨.dialogue, .information ⟨some "董卓", some "太常", "追捕曹操时", "命以玉玺发诏传至各地郡州县"⟩⟩,
+   [⟨.dialogue, .society ⟨"太常", "受命办理", "发布诏令"⟩⟩],
+   [theory_Ensemble_publicDecree, theory_Return_moreThanPuppet]⟩
+
+def obs_re08_29 : Observation :=
+  ⟨"obs-re08-29", ⟨"re08", 29, 37, "00:00:29,200", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=29"⟩, .dialogue,
+   "曹操称赞刘备能坦然说出织履贩席等经历，旁人随即接连附和孟德说得是。",
+   ⟨.dialogue, .information ⟨some "曹操", some "在场众人", "评价刘备出身", "称刘备坦然自述旧业"⟩⟩,
+   [⟨.dialogue, .other ⟨"众人", "附和", "接连称孟德说得是"⟩⟩],
+   [theory_Discoveries_noFixedReply]⟩
+
+def obs_081_82 : Observation :=
+  ⟨"obs-081-82", ⟨"081", 82, 89, "00:02:37,800", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=157"⟩, .dialogue,
+   "谈到关张为何停在古城，话音刚落到要问大哥刘备，马上就有人报刘备来访。",
+   ⟨.dialogue, .information ⟨some "报信者", none, "刚提要问刘备时", "刘备来访"⟩⟩,
+   [⟨.dialogue, .time ⟨"提到要问刘备", "报刘备来访", none⟩⟩],
+   [theory_Narrative_skippedDays]⟩
+
+def obs_121_221 : Observation :=
+  ⟨"obs-121-221", ⟨"121", 221, 229, "00:07:53,200", "https://www.bilibili.com/video/BV1eaNzzaETg/?t=473"⟩, .dialogue,
+   "雾中鼓响，有人据此猜出孔明草船借箭，折棒追问曹营到底离得有多近。",
+   ⟨.dialogue, .information ⟨none, none, "雾中鼓响后", "据此猜出草船借箭"⟩⟩,
+   [],
+   [theory_Ensemble_jiangWei]⟩
+
+def obs_284_178 : Observation :=
+  ⟨"obs-284-178", ⟨"284", 178, 188, "00:05:31,000", "https://www.bilibili.com/video/BV14gRRBiETx/?t=331"⟩, .dialogue,
+   "说起祁山大营相距八十多里，折棒回放姜维说自己从寨楼上看见上方谷太平无事。",
+   ⟨.dialogue, .information ⟨some "姜维", none, "寨楼观察后", "上方谷太平无事"⟩⟩,
+   [⟨.dialogue, .geography ⟨"祁山大营", "距离", "上方谷", some ⟨.over, 80⟩⟩⟩,
+    ⟨.dialogue, .march ⟨"祁山大营方向部队", .expected, some "祁山大营", some "上方谷", some ⟨.over, 80⟩, some ⟨⟨.over, 2⟩, .shichen⟩, none⟩⟩],
+   [theory_Ensemble_jiangWei]⟩
+
+def obs_072_464 : Observation :=
+  ⟨"obs-072-464", ⟨"072", 464, 470, "00:16:31,200", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=991"⟩, .dialogue,
+   "关羽问张辽是来争斗还是相助，张辽说来共谋一醉，关羽马上接话说正渴着。",
+   ⟨.dialogue, .character ⟨"关羽", "回应张辽邀饮", "称自己正渴"⟩⟩,
+   [⟨.dialogue, .information ⟨some "张辽", some "关羽", "被问争斗还是相助时", "要共谋一醉"⟩⟩],
+   [theory_Ensemble_forgotten]⟩
+
+def obs_122_93 : Observation :=
+  ⟨"obs-122-93", ⟨"122", 93, 100, "00:02:43,400", "https://www.bilibili.com/video/BV1kUNZzYEg7/?t=163"⟩, .dialogue,
+   "有人探望挨打后的黄盖，回来报告他双腿俱断。折棒提起此前也挨过军杖的曹豹。",
+   ⟨.dialogue, .information ⟨some "探望者", none, "探望黄盖后", "称黄盖双腿俱断"⟩⟩,
+   [⟨.dialogue, .character ⟨"黄盖", "挨军杖", "据报被打得皮开肉绽"⟩⟩],
+   [theory_Traits_unchangedAbsence]⟩
+
+def obs_122_108 : Observation :=
+  ⟨"obs-122-108", ⟨"122", 108, 113, "00:03:04,000", "https://www.bilibili.com/video/BV1kUNZzYEg7/?t=184"⟩, .commentary,
+   "折棒回顾曹豹挨完军棍就健步如飞，对黄盖能否恢复则只作猜测。",
+   ⟨.commentary, .character ⟨"曹豹", "挨军棍后健步如飞", "折棒将此与黄盖伤势对比"⟩⟩,
+   [],
+   [theory_Traits_unchangedAbsence]⟩
+
+def obs_228_403 : Observation :=
+  ⟨"obs-228-403", ⟨"228", 403, 406, "00:18:19,400", "https://www.bilibili.com/video/BV17zr9BDEux/?t=1099"⟩, .dialogue,
+   "谈起曹操当年的安排，答话者说父王想让天子成为曹家的女婿。",
+   ⟨.dialogue, .society ⟨"天子", "曹操拟招为女婿", "曹家"⟩⟩,
+   [⟨.dialogue, .information ⟨none, none, "追问父王当年意图时", "让天子成为曹家女婿"⟩⟩],
+   [theory_Fate_contractOptional]⟩
+
+def obs_228_411 : Observation :=
+  ⟨"obs-228-411", ⟨"228", 411, 413, "00:18:42,200", "https://www.bilibili.com/video/BV17zr9BDEux/?t=1122"⟩, .dialogue,
+   "折棒回放孙权的话，董卓想让自己做女婿，这样爹爹就成了董卓的奴才。",
+   ⟨.dialogue, .society ⟨"孙权", "自述拟为女婿", "董卓"⟩⟩,
+   [⟨.dialogue, .character ⟨"孙权", "解释联姻", "称父亲会因此成为董卓的奴才"⟩⟩],
+   [theory_Fate_contractOptional]⟩
+
+def obs_034_196 : Observation :=
+  ⟨"obs-034-196", ⟨"034", 196, 207, "00:07:05,400", "https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=425"⟩, .dialogue,
+   "剧中报吕布有八千铁骑，折棒又对比李傕郭汜与曹操麾下骑兵规模。马如何进食没有在这里展示。",
+   ⟨.dialogue, .other ⟨"吕布部众", "骑兵规模", "八千铁骑"⟩⟩,
+   [⟨.dialogue, .society ⟨"吕布", "统领", "八千铁骑"⟩⟩],
+   [theory_Ensemble_horseRule]⟩
+
+def obs_re08_255 : Observation :=
+  ⟨"obs-re08-255", ⟨"re08", 255, 261, "00:09:09,400", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=549"⟩, .visualReport,
+   "折棒数会场人头，把刘备和曹操都算进去才有十八人。他另将两人排除在十八路诸侯之外。",
+   ⟨.visualReport, .other ⟨"会盟人数", "计数口径", "含刘备曹操共十八人"⟩⟩,
+   [⟨.visualReport, .society ⟨"刘备和曹操", "折棒未计入", "十八路诸侯"⟩⟩],
+   [theory_Assembly_exactlyTwo]⟩
+
+def obs_059_406 : Observation :=
+  ⟨"obs-059-406", ⟨"059", 406, 416, "00:14:34,000", "https://www.bilibili.com/video/BV1BoNfeqEz1/?t=874"⟩, .dialogue,
+   "徐州百姓回忆刘备担任徐州牧的九个月最太平，折棒对照陶谦死后的剧情，追问九个月从哪里算起。",
+   ⟨.dialogue, .time ⟨"刘备任徐州牧", "任期结束", some ⟨⟨.exact, 9⟩, .month⟩⟩⟩,
+   [⟨.dialogue, .society ⟨"刘备", "担任", "徐州牧"⟩⟩],
+   [theory_Atlas_changing]⟩
+
+def obs_123_235 : Observation :=
+  ⟨"obs-123-235", ⟨"123", 235, 239, "00:12:34,200", "https://www.bilibili.com/video/BV1CxNmzBEkA/?t=754"⟩, .commentary,
+   "折棒回述周瑜吐血倒地，醒后感叹人算不如天算。两岸时间被同步是他对这段反应的解释。",
+   ⟨.commentary, .character ⟨"周瑜", "吐血后醒来", "感叹人算不如天算"⟩⟩,
+   [⟨.commentary, .time ⟨"吐血倒地", "醒后感慨", none⟩⟩],
+   [theory_Atlas_driftApart]⟩
+
+def obs_033_427 : Observation :=
+  ⟨"obs-033-427", ⟨"033", 427, 436, "00:15:18,200", "https://www.bilibili.com/video/BV16FCjYFESW/?t=918"⟩, .dialogue,
+   "报信说曹操半日大败吕布，折棒把返回兖州的行程与半日收复兖州分开谈。",
+   ⟨.dialogue, .time ⟨"曹操与吕布交战", "吕布战败", some ⟨⟨.exact, 1⟩, .halfDay⟩⟩⟩,
+   [⟨.dialogue, .information ⟨none, none, "刚接报时", "曹操半日大败吕布"⟩⟩,
+    ⟨.commentary, .march ⟨"曹军", .reported, some "徐州", some "兖州", none, none, none⟩⟩],
+   [theory_Atlas_directed]⟩
+
+def obs_048_284 : Observation :=
+  ⟨"obs-048-284", ⟨"048", 284, 291, "00:10:32,200", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=632"⟩, .dialogue,
+   "诏书要求各方出兵助讨袁术，名单里有马腾，折棒追问马腾怎样从西凉赶来。",
+   ⟨.dialogue, .march ⟨"马腾部", .ordered, none, none, none, none, none⟩⟩,
+   [⟨.dialogue, .information ⟨none, some "马腾等", "下诏讨袁术", "速速派兵"⟩⟩],
+   [theory_Atlas_sharedLead]⟩
+
+def obs_131_246 : Observation :=
+  ⟨"obs-131-246", ⟨"131", 246, 257, "00:10:06,000", "https://www.bilibili.com/video/BV13G3CzWEvx/?t=606"⟩, .commentary,
+   "折棒区分进攻许昌与星夜突袭许昌，追问马腾韩遂如何一夜走完西凉到许昌的路并绕过沿途关卡。",
+   ⟨.commentary, .march ⟨"马腾韩遂部", .questioned, some "西凉", some "许昌", none, some ⟨⟨.exact, 1⟩, .night⟩, none⟩⟩,
+   [⟨.commentary, .march ⟨"马腾", .reported, some "西凉", some "陈留", none, none, none⟩⟩],
+   [theory_Atlas_sharedLead, theory_Pace_nightRange]⟩
+
+def obs_088_528 : Observation :=
+  ⟨"obs-088-528", ⟨"088", 528, 534, "00:19:12,400", "https://www.bilibili.com/video/BV1c8deY2ECK/?t=1152"⟩, .dialogue,
+   "许攸问若乌巢有伏兵怎么办，曹操答自己不是袁绍，真假闻得出来。",
+   ⟨.dialogue, .information ⟨some "许攸", some "曹操", "商议乌巢时", "反问若袁绍已设伏兵怎么办"⟩⟩,
+   [⟨.dialogue, .character ⟨"曹操", "自称能闻出真假", "许攸追问是否担心伏兵"⟩⟩],
+   [theory_Scenes_sameTone]⟩
+
+def obs_131_145 : Observation :=
+  ⟨"obs-131-145", ⟨"131", 145, 152, "00:05:36,600", "https://www.bilibili.com/video/BV13G3CzWEvx/?t=336"⟩, .dialogue,
+   "曹仁说刘备孙权两营暂无动静，曹操却说隔着三百里都能闻出味来。",
+   ⟨.dialogue, .information ⟨some "曹仁", some "曹操", "曹操询问探报时", "刘备孙权整顿兵马暂无大动静"⟩⟩,
+   [⟨.dialogue, .character ⟨"曹操", "自称能闻出味来", "相隔三百里"⟩⟩],
+   [theory_Scenes_sameTone]⟩
+
+def obs_251_185 : Observation :=
+  ⟨"obs-251-185", ⟨"251", 185, 189, "00:06:08,800", "https://www.bilibili.com/video/BV17XPiztEgH/?t=368"⟩, .commentary,
+   "折棒复述诸葛亮谈到功高震主，接着又说东吴前几任大都督都不长寿。",
+   ⟨.commentary, .society ⟨"东吴前几任大都督", "任职", "东吴"⟩⟩,
+   [⟨.commentary, .character ⟨"诸葛亮", "议论功高震主", "称前几任东吴大都督均不长寿"⟩⟩],
+   [theory_Ensemble_price]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -976,6 +1182,35 @@ def all : List Observation := [
   obs_re04_324,
   obs_008_277,
   obs_re08_499,
-  obs_131_342]
+  obs_131_342,
+  obs_155_434,
+  obs_247_394,
+  obs_247_449,
+  obs_247_480,
+  obs_247_498,
+  obs_re02_124,
+  obs_re02_138,
+  obs_199_138,
+  obs_206_430,
+  obs_re04_24,
+  obs_re08_29,
+  obs_081_82,
+  obs_121_221,
+  obs_284_178,
+  obs_072_464,
+  obs_122_93,
+  obs_122_108,
+  obs_228_403,
+  obs_228_411,
+  obs_034_196,
+  obs_re08_255,
+  obs_059_406,
+  obs_123_235,
+  obs_033_427,
+  obs_048_284,
+  obs_131_246,
+  obs_088_528,
+  obs_131_145,
+  obs_251_185]
 
 end Zhebang.Observations
