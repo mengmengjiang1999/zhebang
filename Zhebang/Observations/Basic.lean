@@ -114,19 +114,24 @@ structure Theory where
   representative : Lean.Name
   deriving Repr
 
+structure Record where
+  basis : Basis
+  detail : Detail
+  deriving Repr
+
 structure Observation where
   id : String
   source : Source
   basis : Basis
   summary : String
-  primaryDetail : Detail
-  additional : List Detail
+  primaryDetail : Record
+  additional : List Record
   theories : List Theory
   deriving Repr
 
 def Observation.details (o : Observation) := o.primaryDetail :: o.additional
 
 def Observation.hasCategory (o : Observation) (c : Category) : Bool :=
-  o.details.any fun d => d.category == c
+  o.details.any fun d => d.detail.category == c
 
 end Zhebang.Observations
