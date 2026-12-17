@@ -42,6 +42,14 @@
 
 关联理论　[孙坚的降智光环](README.md#孙坚的降智光环)
 
+### obs-034-196
+
+[034 · 00:07:05](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=425) · [双轨字幕 L196–207](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/034/context.tsv?plain=1#L196-L207) · 台词
+
+剧中报吕布有八千铁骑，折棒又对比李傕郭汜与曹操麾下骑兵规模。马如何进食没有在这里展示。
+
+关联理论　[马的光合作用](README.md#马的光合作用)
+
 ### obs-037-7
 
 [037 · 00:00:03](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=3) · [双轨字幕 L7–11](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/037/context.tsv?plain=1#L7-L11) · 台词
@@ -202,6 +210,14 @@
 
 关联理论　[哀兵的伤亡人数判定](README.md#哀兵的伤亡人数判定)
 
+### obs-072-464
+
+[072 · 00:16:31](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=991) · [双轨字幕 L464–470](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/072/context.tsv?plain=1#L464-L470) · 台词
+
+关羽问张辽是来争斗还是相助，张辽说来共谋一醉，关羽马上接话说正渴着。
+
+关联理论　[一提酒就忘事](README.md#一提酒就忘事)
+
 ### obs-075-71
 
 [075 · 00:02:11](https://www.bilibili.com/video/BV1osXTYWE2h/?t=131) · [双轨字幕 L71–76](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/075/context.tsv?plain=1#L71-L76) · 转述
@@ -233,6 +249,14 @@
 周仓见到关羽说终于亲眼见到将军，还说当年跟张角征战时就听过他的威名。
 
 关联理论　[文关羽孙乾、武关羽周仓](README.md#文关羽孙乾武关羽周仓)
+
+### obs-081-82
+
+[081 · 00:02:37](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=157) · [双轨字幕 L82–89](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/081/context.tsv?plain=1#L82-L89) · 台词
+
+谈到关张为何停在古城，话音刚落到要问大哥刘备，马上就有人报刘备来访。
+
+关联理论　[对话无缝衔接](README.md#对话无缝衔接)
 
 ### obs-082-319
 
@@ -305,6 +329,30 @@
 诸葛亮先喊冤，鲁肃问他是否真不知大小乔各是谁的夫人，他直接承认自己知道。
 
 关联理论　[鲁肃的老实人光环](README.md#鲁肃的老实人光环)
+
+### obs-121-221
+
+[121 · 00:07:53](https://www.bilibili.com/video/BV1eaNzzaETg/?t=473) · [双轨字幕 L221–229](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/121/context.tsv?plain=1#L221-L229) · 台词
+
+雾中鼓响，有人据此猜出孔明草船借箭，折棒追问曹营到底离得有多近。
+
+关联理论　[千里眼与顺风耳](README.md#千里眼与顺风耳)
+
+### obs-122-93
+
+[122 · 00:02:43](https://www.bilibili.com/video/BV1kUNZzYEg7/?t=163) · [双轨字幕 L93–100](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/122/context.tsv?plain=1#L93-L100) · 台词
+
+有人探望挨打后的黄盖，回来报告他双腿俱断。折棒提起此前也挨过军杖的曹豹。
+
+关联理论　[军杖与自愈](README.md#军杖与自愈)
+
+### obs-122-108
+
+[122 · 00:03:04](https://www.bilibili.com/video/BV1kUNZzYEg7/?t=184) · [双轨字幕 L108–113](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/122/context.tsv?plain=1#L108-L113) · 转述
+
+折棒回顾曹豹挨完军棍就健步如飞，对黄盖能否恢复则只作猜测。
+
+关联理论　[军杖与自愈](README.md#军杖与自愈)
 
 ### obs-123-222
 
@@ -385,6 +433,14 @@
 鲁肃见明月当头，要马上渡江，说明天便可进荆州城，谢绝留宿。
 
 关联理论　[星夜赶路加成](README.md#星夜赶路加成)
+
+### obs-155-434
+
+[155 · 00:18:49](https://www.bilibili.com/video/BV1EPeHzfE3E/?t=1129) · [双轨字幕 L434–446](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/155/context.tsv?plain=1#L434-L446) · 台词
+
+吕先生向刘备提亲，席间插入一句茶烫。折棒指出诸葛亮此时正听着两人说话。
+
+关联理论　[二人密谋触发窃听](README.md#二人密谋触发窃听)
 
 ### obs-158-207
 
@@ -482,6 +538,14 @@
 
 关联理论　[新三国道与传送门](README.md#新三国道与传送门)
 
+### obs-199-138
+
+[199 · 00:05:03](https://www.bilibili.com/video/BV1U8yABvErE/?t=303) · [双轨字幕 L138–145](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/199/context.tsv?plain=1#L138-L145) · 台词
+
+庞统说张松与张肃两府斜对门，交代如何送信时改用耳语，魏延接着问张松岂不要大祸临头。
+
+关联理论　[庞统耳语负负得正](README.md#庞统耳语负负得正)
+
 ### obs-200-240
 
 [200 · 00:10:10](https://www.bilibili.com/video/BV144UxB6E13/?t=610) · [双轨字幕 L240–245](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/200/context.tsv?plain=1#L240-L245) · 转述
@@ -497,6 +561,14 @@
 有人提醒大都督小心，折棒认出龙套哥与唐小虎，并提起后者在江东已有蒋钦一角。
 
 关联理论　[唐小虎转正与兼职](README.md#唐小虎转正与兼职)
+
+### obs-206-430
+
+[206 · 00:19:18](https://www.bilibili.com/video/BV1uk2vBeESw/?t=1158) · [双轨字幕 L430–441](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/206/context.tsv?plain=1#L430-L441) · 台词
+
+鲁肃当众解释为何要救关羽，若关羽死在江东，孙刘还会再战，最后都将被曹操吞并。旁人听不见是折棒的调侃。
+
+关联理论　[大庭广众密谋](README.md#大庭广众密谋) · [观测天意的代价](README.md#观测天意的代价)
 
 ### obs-208-99
 
@@ -570,6 +642,22 @@
 
 关联理论　[文关羽孙乾、武关羽周仓](README.md#文关羽孙乾武关羽周仓)
 
+### obs-228-403
+
+[228 · 00:18:19](https://www.bilibili.com/video/BV17zr9BDEux/?t=1099) · [双轨字幕 L403–406](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/228/context.tsv?plain=1#L403-L406) · 台词
+
+谈起曹操当年的安排，答话者说父王想让天子成为曹家的女婿。
+
+关联理论　[女婿与奴隶契约](README.md#女婿与奴隶契约)
+
+### obs-228-411
+
+[228 · 00:18:42](https://www.bilibili.com/video/BV17zr9BDEux/?t=1122) · [双轨字幕 L411–413](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/228/context.tsv?plain=1#L411-L413) · 台词
+
+折棒回放孙权的话，董卓想让自己做女婿，这样爹爹就成了董卓的奴才。
+
+关联理论　[女婿与奴隶契约](README.md#女婿与奴隶契约)
+
 ### obs-231-226
 
 [231 · 00:08:32](https://www.bilibili.com/video/BV1LNzuBEE1z/?t=512) · [双轨字幕 L226–231](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/231/context.tsv?plain=1#L226-L231) · 台词
@@ -593,6 +681,38 @@
 司马懿回顾陆逊数月屡败、继而坚守，等待刘备师老兵疲再出击。
 
 关联理论　[陆逊延迟结算哀兵](README.md#陆逊延迟结算哀兵)
+
+### obs-247-394
+
+[247 · 00:15:49](https://www.bilibili.com/video/BV1BDfUBUELC/?t=949) · [双轨字幕 L394–405](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/247/context.tsv?plain=1#L394-L405) · 台词
+
+曹丕说自己也以为刘备会赢。折棒质疑这番安慰为何传成斥责，又追问两人独处时谁能传话。
+
+关联理论　[二人密谋触发窃听](README.md#二人密谋触发窃听) · [三人会谈规避窃听](README.md#三人会谈规避窃听)
+
+### obs-247-449
+
+[247 · 00:17:48](https://www.bilibili.com/video/BV1BDfUBUELC/?t=1068) · [双轨字幕 L449–454](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/247/context.tsv?plain=1#L449-L454) · 转述
+
+折棒回看司马懿向司马昭表露痛苦的谈话，注意到当时父子二人单独议事。
+
+关联理论　[二人密谋触发窃听](README.md#二人密谋触发窃听)
+
+### obs-247-480
+
+[247 · 00:19:04](https://www.bilibili.com/video/BV1BDfUBUELC/?t=1144) · [双轨字幕 L480–491](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/247/context.tsv?plain=1#L480-L491) · 台词
+
+父子交谈期间静姝端着羹出现，司马懿夸她手艺见长。是否听见先前谈话并未明说。
+
+关联理论　[二人密谋触发窃听](README.md#二人密谋触发窃听) · [三人会谈规避窃听](README.md#三人会谈规避窃听)
+
+### obs-247-498
+
+[247 · 00:19:58](https://www.bilibili.com/video/BV1BDfUBUELC/?t=1198) · [双轨字幕 L498–505](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/247/context.tsv?plain=1#L498-L505) · 台词
+
+司马懿明确告诉静姝，今后自己和昭儿说话时她不必回避。
+
+关联理论　[三人会谈规避窃听](README.md#三人会谈规避窃听)
 
 ### obs-248-355
 
@@ -706,6 +826,14 @@
 
 关联理论　[中军大寨与败阵判定](README.md#中军大寨与败阵判定)
 
+### obs-284-178
+
+[284 · 00:05:31](https://www.bilibili.com/video/BV14gRRBiETx/?t=331) · [双轨字幕 L178–188](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/284/context.tsv?plain=1#L178-L188) · 台词
+
+说起祁山大营相距八十多里，折棒回放姜维说自己从寨楼上看见上方谷太平无事。
+
+关联理论　[千里眼与顺风耳](README.md#千里眼与顺风耳)
+
 ### obs-287-74
 
 [287 · 00:01:35](https://www.bilibili.com/video/BV17f5i6zEWA/?t=95) · [双轨字幕 L74–79](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/287/context.tsv?plain=1#L74-L79) · 转述
@@ -730,6 +858,30 @@
 
 关联理论　[长乐宫连锁酒店](README.md#长乐宫连锁酒店)
 
+### obs-re02-124
+
+[re02 · 00:03:38](https://www.bilibili.com/video/BV17PG46BEer/?t=218) · [双轨字幕 L124–133](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/re02/context.tsv?plain=1#L124-L133) · 转述
+
+宴上众人可以痛骂董卓，说到要取董卓首级却顾忌人多口杂，折棒追问多人在场时为何还怕泄密。
+
+关联理论　[天意化身参与密谋](README.md#天意化身参与密谋)
+
+### obs-re02-138
+
+[re02 · 00:04:07](https://www.bilibili.com/video/BV17PG46BEer/?t=247) · [双轨字幕 L138–143](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/re02/context.tsv?plain=1#L138-L143) · 转述
+
+折棒举司马懿与曹睿交谈为例，称老太监也在场，事后朝中却仍有传言。
+
+关联理论　[天意化身参与密谋](README.md#天意化身参与密谋) · [老太监与天意化身](README.md#老太监与天意化身)
+
+### obs-re04-24
+
+[re04 · 00:00:39](https://www.bilibili.com/video/BV1GVVY6SEBh/?t=39) · [双轨字幕 L24–32](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/re04/context.tsv?plain=1#L24-L32) · 台词
+
+董卓令太常用天子玉玺发诏，火速传到各郡州县，要求各地军民抓捕曹操。
+
+关联理论　[玉玺诏令与世界公告](README.md#玉玺诏令与世界公告) · [玉玺是天意之力的实质化](README.md#玉玺是天意之力的实质化)
+
 ### obs-re04-324
 
 [re04 · 00:13:05](https://www.bilibili.com/video/BV1GVVY6SEBh/?t=785) · [双轨字幕 L324–330](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/re04/context.tsv?plain=1#L324-L330) · 转述
@@ -745,6 +897,22 @@
 刘备骑马进城时，折棒停在其中一帧，认为画面里的关羽既不像孙乾也不像周仓。
 
 关联理论　[关羽的其他化身](README.md#关羽的其他化身)
+
+### obs-re08-29
+
+[re08 · 00:00:29](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=29) · [双轨字幕 L29–37](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/re08/context.tsv?plain=1#L29-L37) · 台词
+
+曹操称赞刘备能坦然说出织履贩席等经历，旁人随即接连附和孟德说得是。
+
+关联理论　[群众附和机制](README.md#群众附和机制)
+
+### obs-re08-255
+
+[re08 · 00:09:09](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=549) · [双轨字幕 L255–261](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/re08/context.tsv?plain=1#L255-L261) · 画面
+
+折棒数会场人头，把刘备和曹操都算进去才有十八人。他另将两人排除在十八路诸侯之外。
+
+关联理论　[虚空诸侯](README.md#虚空诸侯)
 
 ### obs-re08-489
 

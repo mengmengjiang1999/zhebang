@@ -1,6 +1,6 @@
 # 剧情观测库
 
-95 条观测 · 关联 55/87 条原理论 · [按期回查](scenes.md) · [数据表](events.tsv)
+116 条观测 · 关联 71/87 条原理论 · [按期回查](scenes.md) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -391,8 +391,116 @@
 
 ## 信息与世界机制
 
+### 二人密谋触发窃听
+
+[折棒原话](../theories/README.md#二人密谋触发窃听) · [`Discoveries.Whisper`](../Zhebang/Discoveries.lean#L53)
+
+- [obs-155-434](scenes.md#obs-155-434)　吕先生向刘备提亲，席间插入一句茶烫。折棒指出诸葛亮此时正听着两人说话。
+- [obs-247-394](scenes.md#obs-247-394)　曹丕说自己也以为刘备会赢。折棒质疑这番安慰为何传成斥责，又追问两人独处时谁能传话。
+- [obs-247-449](scenes.md#obs-247-449)　折棒回看司马懿向司马昭表露痛苦的谈话，注意到当时父子二人单独议事。
+- [obs-247-480](scenes.md#obs-247-480)　父子交谈期间静姝端着羹出现，司马懿夸她手艺见长。是否听见先前谈话并未明说。
+
+### 三人会谈规避窃听
+
+[折棒原话](../theories/README.md#三人会谈规避窃听) · [`Readings.Leak`](../Zhebang/Readings.lean#L46)
+
+- [obs-247-394](scenes.md#obs-247-394)　曹丕说自己也以为刘备会赢。折棒质疑这番安慰为何传成斥责，又追问两人独处时谁能传话。
+- [obs-247-480](scenes.md#obs-247-480)　父子交谈期间静姝端着羹出现，司马懿夸她手艺见长。是否听见先前谈话并未明说。
+- [obs-247-498](scenes.md#obs-247-498)　司马懿明确告诉静姝，今后自己和昭儿说话时她不必回避。
+
+### 天意化身参与密谋
+
+[折棒原话](../theories/README.md#天意化身参与密谋) · [`Ensemble.mortalCount`](../Zhebang/Ensemble.lean#L182)
+
+- [obs-re02-124](scenes.md#obs-re02-124)　宴上众人可以痛骂董卓，说到要取董卓首级却顾忌人多口杂，折棒追问多人在场时为何还怕泄密。
+- [obs-re02-138](scenes.md#obs-re02-138)　折棒举司马懿与曹睿交谈为例，称老太监也在场，事后朝中却仍有传言。
+
+### 庞统耳语负负得正
+
+[折棒原话](../theories/README.md#庞统耳语负负得正) · [`Ensemble.overheard`](../Zhebang/Ensemble.lean#L191)
+
+- [obs-199-138](scenes.md#obs-199-138)　庞统说张松与张肃两府斜对门，交代如何送信时改用耳语，魏延接着问张松岂不要大祸临头。
+
+### 大庭广众密谋
+
+[折棒原话](../theories/README.md#大庭广众密谋) · [`Fate.Channels`](../Zhebang/Fate.lean#L80)
+
+- [obs-206-430](scenes.md#obs-206-430)　鲁肃当众解释为何要救关羽，若关羽死在江东，孙刘还会再战，最后都将被曹操吞并。旁人听不见是折棒的调侃。
+
+### 玉玺诏令与世界公告
+
+[折棒原话](../theories/README.md#玉玺诏令与世界公告) · [`Ensemble.Edict`](../Zhebang/Ensemble.lean#L203)
+
+- [obs-re04-24](scenes.md#obs-re04-24)　董卓令太常用天子玉玺发诏，火速传到各郡州县，要求各地军民抓捕曹操。
+
+### 群众附和机制
+
+[折棒原话](../theories/README.md#群众附和机制) · [`Discoveries.Chorus`](../Zhebang/Discoveries.lean#L136)
+
+- [obs-re08-29](scenes.md#obs-re08-29)　曹操称赞刘备能坦然说出织履贩席等经历，旁人随即接连附和孟德说得是。
+
+### 对话无缝衔接
+
+[折棒原话](../theories/README.md#对话无缝衔接) · [`Narrative.Seamless`](../Zhebang/Narrative.lean#L33)
+
+- [obs-081-82](scenes.md#obs-081-82)　谈到关张为何停在古城，话音刚落到要问大哥刘备，马上就有人报刘备来访。
+
+### 千里眼与顺风耳
+
+[折棒原话](../theories/README.md#千里眼与顺风耳) · [`Ensemble.perceptive`](../Zhebang/Ensemble.lean#L124)
+
+- [obs-121-221](scenes.md#obs-121-221)　雾中鼓响，有人据此猜出孔明草船借箭，折棒追问曹营到底离得有多近。
+- [obs-284-178](scenes.md#obs-284-178)　说起祁山大营相距八十多里，折棒回放姜维说自己从寨楼上看见上方谷太平无事。
+
+### 一提酒就忘事
+
+[折棒原话](../theories/README.md#一提酒就忘事) · [`Narrative.Attention`](../Zhebang/Narrative.lean#L25)
+
+- [obs-072-464](scenes.md#obs-072-464)　关羽问张辽是来争斗还是相助，张辽说来共谋一醉，关羽马上接话说正渴着。
+
+### 军杖与自愈
+
+[折棒原话](../theories/README.md#军杖与自愈) · [`Traits.Recovery`](../Zhebang/Traits.lean#L47)
+
+- [obs-122-93](scenes.md#obs-122-93)　有人探望挨打后的黄盖，回来报告他双腿俱断。折棒提起此前也挨过军杖的曹豹。
+- [obs-122-108](scenes.md#obs-122-108)　折棒回顾曹豹挨完军棍就健步如飞，对黄盖能否恢复则只作猜测。
+
+### 女婿与奴隶契约
+
+[折棒原话](../theories/README.md#女婿与奴隶契约) · [`Fate.Possibilities`](../Zhebang/Fate.lean#L65)
+
+- [obs-228-403](scenes.md#obs-228-403)　谈起曹操当年的安排，答话者说父王想让天子成为曹家的女婿。
+- [obs-228-411](scenes.md#obs-228-411)　折棒回放孙权的话，董卓想让自己做女婿，这样爹爹就成了董卓的奴才。
+
+### 马的光合作用
+
+[折棒原话](../theories/README.md#马的光合作用) · [`Ensemble.Pasture`](../Zhebang/Ensemble.lean#L162)
+
+- [obs-034-196](scenes.md#obs-034-196)　剧中报吕布有八千铁骑，折棒又对比李傕郭汜与曹操麾下骑兵规模。马如何进食没有在这里展示。
+
 ### 虚空诸侯
 
 [折棒原话](../theories/README.md#虚空诸侯) · [`Assembly.Meeting`](../Zhebang/Assembly.lean#L14)
 
 - [obs-005-23](scenes.md#obs-005-23)　折棒指出曹操还未抵达就已有十八路诸侯，随即把渤海、平阳两个地名与人数问题放在一起。
+- [obs-re08-255](scenes.md#obs-re08-255)　折棒数会场人头，把刘备和曹操都算进去才有十八人。他另将两人排除在十八路诸侯之外。
+
+## 天意与灵魂锁链
+
+### 玉玺是天意之力的实质化
+
+[折棒原话](../theories/README.md#玉玺是天意之力的实质化) · [`Return.Mandate`](../Zhebang/Return.lean#L46)
+
+- [obs-re04-24](scenes.md#obs-re04-24)　董卓令太常用天子玉玺发诏，火速传到各郡州县，要求各地军民抓捕曹操。
+
+### 观测天意的代价
+
+[折棒原话](../theories/README.md#观测天意的代价) · [`Providence.Costs`](../Zhebang/Providence.lean#L37)
+
+- [obs-206-430](scenes.md#obs-206-430)　鲁肃当众解释为何要救关羽，若关羽死在江东，孙刘还会再战，最后都将被曹操吞并。旁人听不见是折棒的调侃。
+
+### 老太监与天意化身
+
+[折棒原话](../theories/README.md#老太监与天意化身) · [`Return.Eunuch`](../Zhebang/Return.lean#L73)
+
+- [obs-re02-138](scenes.md#obs-re02-138)　折棒举司马懿与曹睿交谈为例，称老太监也在场，事后朝中却仍有传言。

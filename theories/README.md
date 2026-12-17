@@ -454,20 +454,28 @@
 
 ### 二人密谋触发窃听
 
+[关联剧情观测](../observations/README.md#二人密谋触发窃听)
+
 - [155 · 19:22](https://www.bilibili.com/video/BV1EPeHzfE3E/?t=1162)　凡两人密谈则必被窃听
 
 ### 三人会谈规避窃听
+
+[关联剧情观测](../observations/README.md#三人会谈规避窃听)
 
 - [247 · 16:05](https://www.bilibili.com/video/BV1BDfUBUELC/?t=965)　这次二人密谋不刷新窃听角色了
 - [247 · 20:21](https://www.bilibili.com/video/BV1BDfUBUELC/?t=1221)　就是要让二人密谋升级成三人会谈
 
 ### 天意化身参与密谋
 
+[关联剧情观测](../observations/README.md#天意化身参与密谋)
+
 - [re02 · 04:02](https://www.bilibili.com/video/BV17PG46BEer/?t=242)　如果有天意化身、天意傀儡参与
 - [re02 · 04:04](https://www.bilibili.com/video/BV17PG46BEer/?t=244)　那么，密谋机制有可能是不生效的
 - [re02 · 04:12](https://www.bilibili.com/video/BV17PG46BEer/?t=252)　按理说人数不是两人
 
 ### 庞统耳语负负得正
+
+[关联剧情观测](../observations/README.md#庞统耳语负负得正)
 
 - [199 · 05:59](https://www.bilibili.com/video/BV1U8yABvErE/?t=359)　但是呢，二人密谋会触发窃听
 - [199 · 06:02](https://www.bilibili.com/video/BV1U8yABvErE/?t=362)　直接说计划有概率触发世界公告
@@ -476,15 +484,21 @@
 
 ### 大庭广众密谋
 
+[关联剧情观测](../observations/README.md#大庭广众密谋)
+
 - [206 · 19:42](https://www.bilibili.com/video/BV1uk2vBeESw/?t=1182)　大庭广众之下密谋
 - [206 · 19:44](https://www.bilibili.com/video/BV1uk2vBeESw/?t=1184)　反正大家都听不见
 
 ### 玉玺诏令与世界公告
 
+[关联剧情观测](../observations/README.md#玉玺诏令与世界公告)
+
 - [re04 · 01:18](https://www.bilibili.com/video/BV1GVVY6SEBh/?t=78)　拿着玉玺发布诏令
 - [re04 · 01:20](https://www.bilibili.com/video/BV1GVVY6SEBh/?t=80)　其实就是直接发世界公告
 
 ### 群众附和机制
+
+[关联剧情观测](../observations/README.md#群众附和机制)
 
 - [re08 · 00:48](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=48)　新三国的经典群众附和机制
 - [re08 · 00:56](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=56)　不管谁发表什么意见
@@ -492,29 +506,41 @@
 
 ### 对话无缝衔接
 
+[关联剧情观测](../observations/README.md#对话无缝衔接)
+
 - [081 · 02:58](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=178)　新三国经典特性对话永远无缝衔接
 
 ### 千里眼与顺风耳
+
+[关联剧情观测](../observations/README.md#千里眼与顺风耳)
 
 - [121 · 07:56](https://www.bilibili.com/video/BV1eaNzzaETg/?t=476)　新三国这帮人不是千里眼就是顺风耳
 - [284 · 05:42](https://www.bilibili.com/video/BV14gRRBiETx/?t=342)　，可见姜维不是千里眼，也是百里眼
 
 ### 一提酒就忘事
 
+[关联剧情观测](../observations/README.md#一提酒就忘事)
+
 - [072 · 16:53](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=1013)　新三国只要一提起酒
 - [072 · 16:55](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=1015)　那么立马什么事都能放在脑后
 
 ### 军杖与自愈
+
+[关联剧情观测](../observations/README.md#军杖与自愈)
 
 - [122 · 02:58](https://www.bilibili.com/video/BV1kUNZzYEg7/?t=178)　凡是挨军杖的人
 - [122 · 02:59](https://www.bilibili.com/video/BV1kUNZzYEg7/?t=179)　都有超强的自愈能力
 
 ### 女婿与奴隶契约
 
+[关联剧情观测](../observations/README.md#女婿与奴隶契约)
+
 - [228 · 18:48](https://www.bilibili.com/video/BV17zr9BDEux/?t=1128)　成为女婿之后
 - [228 · 18:50](https://www.bilibili.com/video/BV17zr9BDEux/?t=1130)　是有概率缔结奴隶契约的
 
 ### 马的光合作用
+
+[关联剧情观测](../observations/README.md#马的光合作用)
 
 - [034 · 07:18](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=438)　新三国的马可能都是进行光合作用的
 
@@ -555,6 +581,8 @@
 
 ### 玉玺是天意之力的实质化
 
+[关联剧情观测](../observations/README.md#玉玺是天意之力的实质化)
+
 - [228 · 12:19](https://www.bilibili.com/video/BV17zr9BDEux/?t=739)　新三玉玺，它本质上应该是天意之力的实质化
 - [re04 · 01:08](https://www.bilibili.com/video/BV1GVVY6SEBh/?t=68)　自身就有心灵控制、瞬间传送
 - [re04 · 01:11](https://www.bilibili.com/video/BV1GVVY6SEBh/?t=71)　炼兵复活等多项权能
@@ -580,6 +608,8 @@
 
 ### 观测天意的代价
 
+[关联剧情观测](../observations/README.md#观测天意的代价)
+
 - [206 · 21:30](https://www.bilibili.com/video/BV1uk2vBeESw/?t=1290)　硬扛天意侵蚀观测天意是要付出巨大代价的
 
 ### 司马懿失去护佑与衰老
@@ -588,6 +618,8 @@
 - [290 · 08:51](https://www.bilibili.com/video/BV1kCLb68E9X/?t=531)　司马懿也开始经历天意侵蚀，急速衰老
 
 ### 老太监与天意化身
+
+[关联剧情观测](../observations/README.md#老太监与天意化身)
 
 - [290 · 09:32](https://www.bilibili.com/video/BV1kCLb68E9X/?t=572)　这老太监可能是天意爷在人间的一个化身
 - [290 · 09:35](https://www.bilibili.com/video/BV1kCLb68E9X/?t=575)　虽然化身不能像本体一样全知全能
