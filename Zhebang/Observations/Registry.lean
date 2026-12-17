@@ -16,6 +16,7 @@ import Zhebang.Ensemble
 import Zhebang.Fate
 import Zhebang.Fields
 import Zhebang.Geography
+import Zhebang.Locations
 import Zhebang.Narrative
 import Zhebang.Network
 import Zhebang.Pace
@@ -718,6 +719,37 @@ def theory_Portals_locked : Theory :=
    [⟨⟨"259", 149, 149, "00:05:19,400", "https://www.bilibili.com/video/BV11PAszqEDW/?t=319"⟩, "可能是推到固定地点"⟩,
     ⟨⟨"259", 150, 150, "00:05:21,000", "https://www.bilibili.com/video/BV11PAszqEDW/?t=321"⟩, "就能解锁一个通往长安的传送门"⟩]⟩
 
+def theory_Locations_moves : Theory :=
+  ⟨"袁绍忽近忽远", ``Zhebang.Locations.invitations, ``Zhebang.Locations.moves,
+   [⟨⟨"069", 299, 299, "00:12:23,800", "https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=743"⟩, "怎么，这是袁绍忽近忽远的具象化吗"⟩,
+    ⟨⟨"080", 130, 130, "00:04:13,800", "https://www.bilibili.com/video/BV11FZVYYE1n/?t=253"⟩, "可能是利用了袁绍忽近忽远的特性吧"⟩,
+    ⟨⟨"083", 285, 285, "00:11:48,800", "https://www.bilibili.com/video/BV1eqfNYFE9D/?t=708"⟩, "这袁绍确实是忽近忽远呐"⟩,
+    ⟨⟨"re07", 50, 50, "00:01:16,600", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=76"⟩, "那很明显，袁绍是触发了忽近忽远的特性"⟩,
+    ⟨⟨"re07", 51, 51, "00:01:19,600", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=79"⟩, "一会儿在渤海"⟩,
+    ⟨⟨"re07", 52, 52, "00:01:20,600", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=80"⟩, "会儿在平阳"⟩,
+    ⟨⟨"re07", 53, 53, "00:01:21,800", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=81"⟩, "一会儿在幽州"⟩,
+    ⟨⟨"re07", 54, 54, "00:01:22,800", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=82"⟩, "一会儿在西凉"⟩]⟩
+
+def theory_Locations_faster : Theory :=
+  ⟨"长沙高速时区", ``Zhebang.Locations.changsha, ``Zhebang.Locations.faster,
+   [⟨⟨"151", 171, 171, "00:07:03,200", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=423"⟩, "长沙的这个时间流速这么快的吗"⟩,
+    ⟨⟨"151", 173, 173, "00:07:08,400", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=428"⟩, "也是流速最靠前的那一档啊"⟩,
+    ⟨⟨"151", 174, 174, "00:07:10,400", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=430"⟩, "关羽来长沙不就一共过去了两天时间吗"⟩]⟩
+
+def theory_Locations_notGuaranteed : Theory :=
+  ⟨"长安洛阳道随机刷新中立伏兵", ``Zhebang.Locations.ambush, ``Zhebang.Locations.notGuaranteed,
+   [⟨⟨"034", 225, 225, "00:08:02,600", "https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=482"⟩, "必须要经过那条通往洛阳的道路"⟩,
+    ⟨⟨"034", 227, 227, "00:08:06,200", "https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=486"⟩, "在这条道路止刷新有大量的中立伏兵"⟩,
+    ⟨⟨"079", 99, 99, "00:03:00,000", "https://www.bilibili.com/video/BV1cMotYhETx/?t=180"⟩, "众所周知，在长安到洛阳之间"⟩,
+    ⟨⟨"079", 100, 100, "00:03:02,400", "https://www.bilibili.com/video/BV1cMotYhETx/?t=182"⟩, "有随机刷新的野生中立伏兵"⟩,
+    ⟨⟨"079", 102, 102, "00:03:08,400", "https://www.bilibili.com/video/BV1cMotYhETx/?t=188"⟩, "在这个地形刷新这波野生中立伏兵不是很合理吗"⟩]⟩
+
+def theory_Network_groupSpawn : Theory :=
+  ⟨"国道传送点批量刷新窃听角色", ``Zhebang.Network.Multiplicity, ``Zhebang.Network.groupSpawn,
+   [⟨⟨"191", 214, 214, "00:07:14,200", "https://www.bilibili.com/video/BV13s1nBdEgJ/?t=434"⟩, "因为新三国国道本身就是传送点"⟩,
+    ⟨⟨"191", 215, 215, "00:07:17,200", "https://www.bilibili.com/video/BV13s1nBdEgJ/?t=437"⟩, "所以小小的卡一个 bug"⟩,
+    ⟨⟨"191", 216, 216, "00:07:19,200", "https://www.bilibili.com/video/BV13s1nBdEgJ/?t=439"⟩, "就可以在这儿把己方很多人都当成窃听角色刷新"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -829,7 +861,11 @@ def allTheories : List Theory := [
   theory_Portals_returnTrip,
   theory_Portals_outside,
   theory_Portals_destinations,
-  theory_Portals_locked]
+  theory_Portals_locked,
+  theory_Locations_moves,
+  theory_Locations_faster,
+  theory_Locations_notGuaranteed,
+  theory_Network_groupSpawn]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -888,7 +924,7 @@ def obs_191_202 : Observation :=
    "张松在路上提到刘备，庞统等人突然出现在谈话现场。",
    ⟨.visualReport, .character ⟨"庞统", "出现在张松前方", "张松提到刘备时"⟩⟩,
    [⟨.visualReport, .information ⟨some "张松", some "庞统", "路上交谈", "提到刘备后庞统现身"⟩⟩],
-   [theory_Atlas_directed]⟩
+   [theory_Atlas_directed, theory_Network_groupSpawn]⟩
 
 def obs_108_54 : Observation :=
   ⟨"obs-108-54", ⟨"108", 54, 60, "00:01:24,000", "https://www.bilibili.com/video/BV1WkJWz6ENa/?t=84"⟩, .commentary,
@@ -2258,6 +2294,42 @@ def obs_259_138 : Observation :=
    [],
    [theory_Portals_locked]⟩
 
+def obs_069_294 : Observation :=
+  ⟨"obs-069-294", ⟨"069", 294, 298, "00:12:10,600", "https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=730"⟩, .dialogue,
+   "台词估计袁绍军距此不远。折棒回顾此前兵发黎阳，追问为何又离徐州不远。",
+   ⟨.dialogue, .geography ⟨"袁绍军", "折棒质疑所谓距此不远", "徐州", none, none⟩⟩,
+   [],
+   [theory_Locations_moves]⟩
+
+def obs_067_181 : Observation :=
+  ⟨"obs-067-181", ⟨"067", 181, 182, "00:05:41,200", "https://www.bilibili.com/video/BV1QwXRYyEJq/?t=341"⟩, .dialogue,
+   "比较袁绍与曹操时说“袁绍忽近忽远，丞相远近皆察”。",
+   ⟨.dialogue, .character ⟨"袁绍", "被评价为", "忽近忽远"⟩⟩,
+   [],
+   [theory_Locations_moves]⟩
+
+def obs_re07_48 : Observation :=
+  ⟨"obs-re07-48", ⟨"re07", 48, 49, "00:01:14,000", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=74"⟩, .dialogue,
+   "折棒把“袁绍忽近忽远”与“沿途邀集了十八镇诸侯”两段台词放在一起。",
+   ⟨.dialogue, .character ⟨"袁绍", "沿途邀集", "十八镇诸侯"⟩⟩,
+   [],
+   [theory_Locations_moves]⟩
+
+def obs_151_163 : Observation :=
+  ⟨"obs-151-163", ⟨"151", 163, 176, "00:06:49,000", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=409"⟩, .dialogue,
+   "关羽提到三十日取长沙的期限和已过十九天。折棒按抵达后与黄忠交手的日子数出两天。",
+   ⟨.dialogue, .character ⟨"关羽", "报时", "取长沙已十九天"⟩⟩,
+   [⟨.dialogue, .time ⟨"受命取长沙", "称已经十九天", .before, some ⟨⟨.exact, 19⟩, .day⟩⟩⟩,
+    ⟨.commentary, .time ⟨"折棒从关羽到长沙开始数", "第二次交战", .before, some ⟨⟨.exact, 2⟩, .day⟩⟩⟩],
+   [theory_Locations_faster]⟩
+
+def obs_079_95 : Observation :=
+  ⟨"obs-079-95", ⟨"079", 95, 102, "00:02:47,400", "https://www.bilibili.com/video/BV1cMotYhETx/?t=167"⟩, .visualReport,
+   "折棒辨认洛阳关这段伏击镜头与另一处镜头相同。",
+   ⟨.visualReport, .geography ⟨"洛阳关", "折棒将伏击场景放在", "长安至洛阳路段", none, none⟩⟩,
+   [],
+   [theory_Locations_notGuaranteed]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -2459,6 +2531,11 @@ def all : List Observation := [
   obs_160_90,
   obs_131_340,
   obs_233_298,
-  obs_259_138]
+  obs_259_138,
+  obs_069_294,
+  obs_067_181,
+  obs_re07_48,
+  obs_151_163,
+  obs_079_95]
 
 end Zhebang.Observations

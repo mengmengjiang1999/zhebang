@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-110 条原理论 · 353 条蓝字摘录
+114 条原理论 · 372 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -150,3 +150,7 @@
 | [马腾传送门落点偏离许昌](README.md#马腾传送门落点偏离许昌) | [`Portals.offset`](../Zhebang/Portals.lean#L26) | [`Portals.outside`](../Zhebang/Portals.lean#L28) | 折棒猜测落点在城外，仍有路程。日行三百里不等于还剩三百里。 |
 | [荆州核心传送门迁到樊城](README.md#荆州核心传送门迁到樊城) | [`Portals.fanHub`](../Zhebang/Portals.lean#L34) | [`Portals.destinations`](../Zhebang/Portals.lean#L36) | 按迁址反问列举从樊城通向江东或汉中的备选出口，不认定发生了迁址。 |
 | [推进到固定地点解锁长安传送门](README.md#推进到固定地点解锁长安传送门) | [`Portals.unlock`](../Zhebang/Portals.lean#L42) | [`Portals.locked`](../Zhebang/Portals.lean#L44) | 到达未指名的触发点可开启长安路线。不要求所有路线都经此处。 |
+| [袁绍忽近忽远](README.md#袁绍忽近忽远) | [`Locations.invitations`](../Zhebang/Locations.lean#L8) | [`Locations.moves`](../Zhebang/Locations.lean#L12) | 把折棒设想的渤海、平阳、幽州、西凉列为四次位置采样，只查位置变化，不给移动速度。 |
+| [长沙高速时区](README.md#长沙高速时区) | [`Locations.changsha`](../Zhebang/Locations.lean#L18) | [`Locations.faster`](../Zhebang/Locations.lean#L20) | 对照报功的十九天与折棒数的两天，不断言从受命和从抵达开始计时是同一起点。 |
+| [长安洛阳道随机刷新中立伏兵](README.md#长安洛阳道随机刷新中立伏兵) | [`Locations.ambush`](../Zhebang/Locations.lean#L26) | [`Locations.notGuaranteed`](../Zhebang/Locations.lean#L28) | 仅针对折棒所说的长安至洛阳路段，将随机刷新弱读为可出现也可不出现。 |
+| [国道传送点批量刷新窃听角色](README.md#国道传送点批量刷新窃听角色) | [`Network.Multiplicity`](../Zhebang/Network.lean#L50) | [`Network.groupSpawn`](../Zhebang/Network.lean#L53) | 沿用多人刷新模型，二人谈话可以同时刷新多个角色，不断言每条道路都有这种效果。 |

@@ -30,6 +30,8 @@ switchClass	Claims	034	00:07:13,200	折棒	应该是可以随时转换的	https:
 change	Claims	034	00:07:15,200	折棒	所有人都可以很轻松地转职成骑兵	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=435
 photosynthesis	Ensemble,Narrative	034	00:07:18,000	折棒	新三国的马可能都是进行光合作用的	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=438
 breeding	Ensemble,Narrative	034	00:07:20,600	折棒	不但不需要消耗粮食，还能自我繁殖	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=440
+luoRoad	Locations	034	00:08:02,600	折棒	必须要经过那条通往洛阳的道路	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=482
+roadAmbush	Locations	034	00:08:06,200	折棒	在这条道路止刷新有大量的中立伏兵	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=486
 rebel	Conversion,Ensemble	037	00:00:06,200	折棒	曹操和荀彧这一对反贼开始兴高采烈的谋划	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=6
 loyal	Conversion,Ensemble	037	00:03:21,400	折棒	这种一时失言被大汉忠臣荀彧察觉到	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=201
 chainPalace	Scenes	038	00:15:52,800	折棒	这长乐宫是全国连锁呀	https://www.bilibili.com/video/BV16F6rYxEMW/?t=952
@@ -94,6 +96,7 @@ sadWin	Doctrine	066	00:03:13,000	折棒	哀兵必胜	https://www.bilibili.com/vi
 night	Narrative	068	00:00:48,600	折棒	由于新三国按照设定不能星夜处死人	https://www.bilibili.com/video/BV1bT9BYcEFz/?t=48
 travel	Narrative	068	00:00:52,000	折棒	只能星夜赶路	https://www.bilibili.com/video/BV1bT9BYcEFz/?t=52
 dawn	Narrative	068	00:00:53,400	折棒	董承下令将人天明处死	https://www.bilibili.com/video/BV1bT9BYcEFz/?t=53
+yuanDistance	Locations	069	00:12:23,800	折棒	怎么，这是袁绍忽近忽远的具象化吗	https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=743
 standard	Atlas,Narrative	070	00:01:13,600	折棒	可见，新三国所有军队的大营都是制式的	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=73
 portable	Atlas,Narrative	070	00:01:16,800	折棒	应该是随身携带	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=76
 campNeeded	Atlas	070	00:01:18,200	折棒	等到需要下营的时候	https://www.bilibili.com/video/BV1ph92Y2EZg/?t=78
@@ -113,6 +116,10 @@ last	Claims	076	00:00:11,600	折棒	只要有人提出新的意见	https://www.b
 adopt	Claims	076	00:00:13,400	折棒	他就会立马欣然采纳	https://www.bilibili.com/video/BV1v9QfYaEad/?t=13
 discard	Claims	076	00:00:15,200	折棒	直接舍弃掉旧的方案	https://www.bilibili.com/video/BV1v9QfYaEad/?t=15
 lastTalk	Claims	076	00:00:18,800	折棒	让刘备最后和袁绍交谈	https://www.bilibili.com/video/BV1v9QfYaEad/?t=18
+betweenCities	Locations	079	00:03:00,000	折棒	众所周知，在长安到洛阳之间	https://www.bilibili.com/video/BV1cMotYhETx/?t=180
+wildSpawn	Locations	079	00:03:02,400	折棒	有随机刷新的野生中立伏兵	https://www.bilibili.com/video/BV1cMotYhETx/?t=182
+gateTerrain	Locations	079	00:03:08,400	折棒	在这个地形刷新这波野生中立伏兵不是很合理吗	https://www.bilibili.com/video/BV1cMotYhETx/?t=188
+yuanTrait	Locations	080	00:04:13,800	折棒	可能是利用了袁绍忽近忽远的特性吧	https://www.bilibili.com/video/BV11FZVYYE1n/?t=253
 guanName	Ensemble	080	00:06:00,000	折棒	新三国里面的关羽	https://www.bilibili.com/video/BV11FZVYYE1n/?t=360
 knownPair	Ensemble,ThreeGuan	080	00:06:01,800	折棒	大部分时候是周仓和孙乾变身的	https://www.bilibili.com/video/BV11FZVYYE1n/?t=361
 zhangZone	Fields	081	00:01:58,200	折棒	方圆300里都是张飞的无敌领域	https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=118
@@ -125,6 +132,7 @@ arrival	Narrative	081	00:03:05,400	折棒	他就正好来了	https://www.bilibil
 workAcross	Casting	082	00:08:07,600	折棒	来回在孙曹刘三家打工是吧	https://www.bilibili.com/video/BV1nKZpYnEXy/?t=487
 xuyouEar	Abilities,Ensemble	082	00:11:40,000	折棒	这许攸的顺风耳神通明显已经练至大成了	https://www.bilibili.com/video/BV1nKZpYnEXy/?t=700
 xuInside	Fields	083	00:11:34,600	折棒	这许昌他也在张飞无敌区的范围内啊	https://www.bilibili.com/video/BV1eqfNYFE9D/?t=694
+yuanChanging	Locations	083	00:11:48,800	折棒	这袁绍确实是忽近忽远呐	https://www.bilibili.com/video/BV1eqfNYFE9D/?t=708
 firstLaw	Discoveries	086	00:05:14,200	折棒	新三第一定律是败兵必哀	https://www.bilibili.com/video/BV1XadxYGEpB/?t=314
 grief	Discoveries,Readings	086	00:05:20,200	折棒	哀兵必胜啊	https://www.bilibili.com/video/BV1XadxYGEpB/?t=320
 elo	Discoveries,Doctrine	087	00:02:40,200	折棒	因为新三国有 ELO机制	https://www.bilibili.com/video/BV1Nmd5YYE69/?t=160
@@ -211,6 +219,9 @@ safe	Characters	151	00:00:20,400	折棒	因此安然无恙：	https://www.bilibi
 civilHuang	Casting,Ensemble	151	00:04:01,400	折棒	懂了这集孙乾演的是文黄忠	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=241
 face	Characters,Ensemble	151	00:05:57,200	折棒	原来是笑完变脸	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=357
 ha	Characters,Ensemble	151	00:05:59,000	折棒	不得不说，哈哈确实是黄忠的被动技能啊	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=359
+changshaClock	Locations	151	00:07:03,200	折棒	长沙的这个时间流速这么快的吗	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=423
+fastZone	Locations	151	00:07:08,400	折棒	也是流速最靠前的那一档啊	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=428
+twoDays	Locations	151	00:07:10,400	折棒	关羽来长沙不就一共过去了两天时间吗	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=430
 hasName	Casting	153	00:05:54,800	折棒	也是当上有名有姓的人物了	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=354
 liuXian	Casting	153	00:05:57,000	折棒	而且龙套哥出场演的是刘贤	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=357
 jiangQin	Casting	153	00:05:59,800	折棒	唐小虎演的是蒋钦	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=359
@@ -648,6 +659,11 @@ spoken	Cycles,Return	re04	00:11:16,800	折棒	必须说出口才能生效	https:
 ritual	Cycles,Return	re04	00:11:21,200	折棒	其实就是一个灵魂锁链降临的仪式	https://www.bilibili.com/video/BV1GVVY6SEBh/?t=681
 cricket	Ensemble,Signals	re04	00:13:13,600	折棒	陈宫必然是有和蛐蛐儿心灵相通的能力	https://www.bilibili.com/video/BV1GVVY6SEBh/?t=793
 insect	Ensemble,Signals	re04	00:13:16,800	折棒	能派蛐蛐儿探查情报	https://www.bilibili.com/video/BV1GVVY6SEBh/?t=796
+yuanActive	Locations	re07	00:01:16,600	折棒	那很明显，袁绍是触发了忽近忽远的特性	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=76
+bohaiVisit	Locations	re07	00:01:19,600	折棒	一会儿在渤海	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=79
+pingVisit	Locations	re07	00:01:20,600	折棒	会儿在平阳	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=80
+youVisit	Locations	re07	00:01:21,800	折棒	一会儿在幽州	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=81
+westVisit	Locations	re07	00:01:22,800	折棒	一会儿在西凉	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=82
 allPlains	Geography	re07	00:02:01,400	折棒	全天下都在中原的范围内	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=121
 otherForm	Ensemble,ThreeGuan	re07	00:11:40,400	折棒	这个关羽是另外一位化身啊	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=700
 notCivil	Ensemble,ThreeGuan	re07	00:11:43,400	折棒	既不是文关羽孙乾	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=703

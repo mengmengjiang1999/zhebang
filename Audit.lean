@@ -291,3 +291,6 @@ open Zhebang
 #print axioms Portals.outside
 #print axioms Portals.destinations
 #print axioms Portals.locked
+#print axioms Locations.moves
+#print axioms Locations.faster
+#print axioms Locations.notGuaranteed

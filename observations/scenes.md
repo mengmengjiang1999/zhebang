@@ -258,6 +258,14 @@
 
 关联理论　[孙乾跨阵营打工](README.md#孙乾跨阵营打工)
 
+### obs-067-181
+
+[067 · 00:05:41](https://www.bilibili.com/video/BV1QwXRYyEJq/?t=341) · [双轨字幕 L181–182](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/067/context.tsv?plain=1#L181-L182) · 台词
+
+比较袁绍与曹操时说“袁绍忽近忽远，丞相远近皆察”。
+
+关联理论　[袁绍忽近忽远](README.md#袁绍忽近忽远)
+
 ### obs-068-41
 
 [068 · 00:00:47](https://www.bilibili.com/video/BV1bT9BYcEFz/?t=47) · [双轨字幕 L41–48](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/068/context.tsv?plain=1#L41-L48) · 台词
@@ -265,6 +273,14 @@
 董承下令先锁起来，天明处死。折棒随即交代下人逃走。
 
 关联理论　[星夜不能处决](README.md#星夜不能处决)
+
+### obs-069-294
+
+[069 · 00:12:10](https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=730) · [双轨字幕 L294–298](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/069/context.tsv?plain=1#L294-L298) · 台词
+
+台词估计袁绍军距此不远。折棒回顾此前兵发黎阳，追问为何又离徐州不远。
+
+关联理论　[袁绍忽近忽远](README.md#袁绍忽近忽远)
 
 ### obs-070-36
 
@@ -329,6 +345,14 @@
 许攸安排刘备最后进言。刘备说自己若有袁绍三分之一的兵早已进军，袁绍随即说田丰误我，决定出兵。
 
 关联理论　[袁绍采纳最后一个意见](README.md#袁绍采纳最后一个意见)
+
+### obs-079-95
+
+[079 · 00:02:47](https://www.bilibili.com/video/BV1cMotYhETx/?t=167) · [双轨字幕 L95–102](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/079/context.tsv?plain=1#L95-L102) · 画面
+
+折棒辨认洛阳关这段伏击镜头与另一处镜头相同。
+
+关联理论　[长安洛阳道随机刷新中立伏兵](README.md#长安洛阳道随机刷新中立伏兵)
 
 ### obs-080-168
 
@@ -626,6 +650,14 @@
 
 关联理论　[黄忠的被动技能](README.md#黄忠的被动技能)
 
+### obs-151-163
+
+[151 · 00:06:49](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=409) · [双轨字幕 L163–176](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/151/context.tsv?plain=1#L163-L176) · 台词
+
+关羽提到三十日取长沙的期限和已过十九天。折棒按抵达后与黄忠交手的日子数出两天。
+
+关联理论　[长沙高速时区](README.md#长沙高速时区)
+
 ### obs-153-162
 
 [153 · 00:05:45](https://www.bilibili.com/video/BV1NVeVzDEd7/?t=345) · [双轨字幕 L162–170](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/153/context.tsv?plain=1#L162-L170) · 台词
@@ -784,7 +816,7 @@
 
 张松在路上提到刘备，庞统等人突然出现在谈话现场。
 
-关联理论　[新三国道与传送门](README.md#新三国道与传送门)
+关联理论　[新三国道与传送门](README.md#新三国道与传送门) · [国道传送点批量刷新窃听角色](README.md#国道传送点批量刷新窃听角色)
 
 ### obs-199-138
 
@@ -1537,6 +1569,14 @@
 陈宫谈起曹操一向轻狂傲慢，折棒觉得口气像是早已熟识曹操。
 
 关联理论　[轮回记忆碎片](README.md#轮回记忆碎片)
+
+### obs-re07-48
+
+[re07 · 00:01:14](https://www.bilibili.com/video/BV1YjEp6vEEG/?t=74) · [双轨字幕 L48–49](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/re07/context.tsv?plain=1#L48-L49) · 台词
+
+折棒把“袁绍忽近忽远”与“沿途邀集了十八镇诸侯”两段台词放在一起。
+
+关联理论　[袁绍忽近忽远](README.md#袁绍忽近忽远)
 
 ### obs-re07-58
 

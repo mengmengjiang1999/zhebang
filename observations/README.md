@@ -1,6 +1,6 @@
 # 剧情观测库
 
-201 条观测 · 关联 110/110 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+206 条观测 · 关联 114/114 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -801,3 +801,29 @@
 [折棒原话](../theories/README.md#推进到固定地点解锁长安传送门) · [`Portals.unlock`](../Zhebang/Portals.lean#L42)
 
 - [obs-259-138](scenes.md#obs-259-138)　台词称蜀军距长安不足百里，折棒认为只推进到渭水之西。
+
+### 袁绍忽近忽远
+
+[折棒原话](../theories/README.md#袁绍忽近忽远) · [`Locations.invitations`](../Zhebang/Locations.lean#L8)
+
+- [obs-069-294](scenes.md#obs-069-294)　台词估计袁绍军距此不远。折棒回顾此前兵发黎阳，追问为何又离徐州不远。
+- [obs-067-181](scenes.md#obs-067-181)　比较袁绍与曹操时说“袁绍忽近忽远，丞相远近皆察”。
+- [obs-re07-48](scenes.md#obs-re07-48)　折棒把“袁绍忽近忽远”与“沿途邀集了十八镇诸侯”两段台词放在一起。
+
+### 长沙高速时区
+
+[折棒原话](../theories/README.md#长沙高速时区) · [`Locations.changsha`](../Zhebang/Locations.lean#L18)
+
+- [obs-151-163](scenes.md#obs-151-163)　关羽提到三十日取长沙的期限和已过十九天。折棒按抵达后与黄忠交手的日子数出两天。
+
+### 长安洛阳道随机刷新中立伏兵
+
+[折棒原话](../theories/README.md#长安洛阳道随机刷新中立伏兵) · [`Locations.ambush`](../Zhebang/Locations.lean#L26)
+
+- [obs-079-95](scenes.md#obs-079-95)　折棒辨认洛阳关这段伏击镜头与另一处镜头相同。
+
+### 国道传送点批量刷新窃听角色
+
+[折棒原话](../theories/README.md#国道传送点批量刷新窃听角色) · [`Network.Multiplicity`](../Zhebang/Network.lean#L50)
+
+- [obs-191-202](scenes.md#obs-191-202)　张松在路上提到刘备，庞统等人突然出现在谈话现场。

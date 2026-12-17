@@ -33,3 +33,4 @@ import Zhebang.DragonKing
 import Zhebang.Geography
 import Zhebang.Fields
 import Zhebang.Portals
+import Zhebang.Locations

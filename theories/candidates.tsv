@@ -295,7 +295,8 @@
 034	00:07:15,200	Claims	change	应该是可以随时转换的	所有人都可以很轻松地转职成骑兵	新三国的马可能都是进行光合作用的	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=435
 034	00:07:18,000	Narrative	photosynthesis	所有人都可以很轻松地转职成骑兵	新三国的马可能都是进行光合作用的	不但不需要消耗粮食，还能自我繁殖	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=438
 034	00:07:20,600		breeding	新三国的马可能都是进行光合作用的	不但不需要消耗粮食，还能自我繁殖	所以李催郭 12万兵力里面有10万是骑兵	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=440
-034	00:08:06,200	Regions		而众所周知）	在这条道路止刷新有大量的中立伏兵	所以吕布的兵办估计是在这儿折了三堆	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=486
+034	00:08:02,600		luoRoad	很明显，在从长安去兖州的路上	必须要经过那条通往洛阳的道路	而众所周知）	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=482
+034	00:08:06,200	Regions	roadAmbush	而众所周知）	在这条道路止刷新有大量的中立伏兵	所以吕布的兵办估计是在这儿折了三堆	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=486
 034	00:10:07,400	SpaceTime		你和孙权应该挺聊得来的吧	我去，新三国的时间流速是真有问题吧	徐州城内的流速	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=607
 034	00:10:42,000	SpaceTime		你看这段明显是接着上一段的呀	如果时间流速没问题	那他们中间又说啥了	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=642
 034	00:13:05,400			那吕布要是到时候把刘备一刀剁了咋整	哦对，按照新三国的设定	刘备的武功比关羽张飞高	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=785
@@ -657,6 +658,7 @@
 068	00:18:20,600	Discoveries		你跟着蕫贵妃缩在厕所里干啥呢	这也不像是密谋啊	难道这是某种特别的情趣吗	https://www.bilibili.com/video/BV1bT9BYcEFz/?t=1100
 069	00:09:38,600	Assembly		关键你别的不说	这镜头里面这城头不还挂着18路诸侯的旗帜吗	这小兵头顶上这么大一个韩字儿	https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=578
 069	00:12:01,000	SpaceTime		这是曹节剧情强行插入带来的后续影响吗	引起时空混乱了谁负责？	不是，袁绍太军沩啥距此不远呢	https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=721
+069	00:12:23,800		yuanDistance	他怎么还能离徐州不远呢？	怎么，这是袁绍忽近忽远的具象化吗	就这话，我已经听了不知道多少遍了	https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=743
 069	00:16:33,400			还无险就无胜	难怪每次都倾城而出	搁这儿没苦硬吃是吧	https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=993
 069	00:17:22,600	Network		刘备怎么绕过你的大军偷袭许昌	直接空间传送过去啊	那刘备现在也能这么干呢	https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=1042
 069	00:18:56,200			主公单独出城	还真是新三国的传统美德呀	丝毫不考虑一下	https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=1136
@@ -754,10 +756,12 @@
 078	00:07:30,400	Cycles		可能曹操的意思是	刘备的心灵控制之力已经修炼到巅峰境界了	不是，等会儿	https://www.bilibili.com/video/BV15vXaY9EgM/?t=450
 078	00:10:36,800			可见你也不是什么好东西	按照张飞的理论	挨了别人打是你活该	https://www.bilibili.com/video/BV15vXaY9EgM/?t=636
 078	00:16:26,600	Characters		孙乾突然就解锁了	这是从变身关羽状态回归了人间体	和之前诸侯会盟的时候	https://www.bilibili.com/video/BV15vXaY9EgM/?t=986
-079	00:03:02,400	Regions		众所周知，在长安到洛阳之间	有随机刷新的野生中立伏兵	而关羽现在这不就跑来洛阳关了吗	https://www.bilibili.com/video/BV1cMotYhETx/?t=182
-079	00:03:08,400	Regions		而关羽现在这不就跑来洛阳关了吗	在这个地形刷新这波野生中立伏兵不是很合理吗	孟坦韩福这俩人	https://www.bilibili.com/video/BV1cMotYhETx/?t=188
+079	00:03:00,000		betweenCities	但我仔细一想，好像也没啥毛病	众所周知，在长安到洛阳之间	有随机刷新的野生中立伏兵	https://www.bilibili.com/video/BV1cMotYhETx/?t=180
+079	00:03:02,400	Regions	wildSpawn	众所周知，在长安到洛阳之间	有随机刷新的野生中立伏兵	而关羽现在这不就跑来洛阳关了吗	https://www.bilibili.com/video/BV1cMotYhETx/?t=182
+079	00:03:08,400	Regions	gateTerrain	而关羽现在这不就跑来洛阳关了吗	在这个地形刷新这波野生中立伏兵不是很合理吗	孟坦韩福这俩人	https://www.bilibili.com/video/BV1cMotYhETx/?t=188
 079	00:03:13,600			孟坦韩福这俩人	应该就是巧妙利用了这个地形机制	这关羽真是闪避拉满了	https://www.bilibili.com/video/BV1cMotYhETx/?t=193
 080	00:00:06,800			上回说到，在攻略大神孙乾的指导下	关羽巧妙利用游戏机制	开启了邪道速通法	https://www.bilibili.com/video/BV11FZVYYE1n/?t=6
+080	00:04:13,800		yuanTrait	居然也可以到汝南	可能是利用了袁绍忽近忽远的特性吧	好家伙，张角复活了	https://www.bilibili.com/video/BV11FZVYYE1n/?t=253
 080	00:06:00,000		guanName	啊，众所周知	新三国里面的关羽	大部分时候是周仓和孙乾变身的	https://www.bilibili.com/video/BV11FZVYYE1n/?t=360
 080	00:06:01,800	Characters	knownPair	新三国里面的关羽	大部分时候是周仓和孙乾变身的	而周仓去变身关羽的时候	https://www.bilibili.com/video/BV11FZVYYE1n/?t=361
 080	00:06:05,000	Characters		大部分时候是周仓和孙乾变身的	而周仓去变身关羽的时候	大部分时候于老师的本尊是不在现场的。	https://www.bilibili.com/video/BV11FZVYYE1n/?t=365
@@ -782,6 +786,7 @@
 083	00:02:47,200	Casting		致使万物枯索	这曹操是旱魃化身是吧	编剧要是不懂在这种场合该写什么词儿	https://www.bilibili.com/video/BV1eqfNYFE9D/?t=167
 083	00:10:49,400	Pace		两个时辰行军百里是吧	这就是新三国的平均行军速度吗	130里，哎呦我的妈呀	https://www.bilibili.com/video/BV1eqfNYFE9D/?t=649
 083	00:11:34,600		xuInside	那按照这个说法	这许昌他也在张飞无敌区的范围内啊	张飞的古城离许昌近在咫尺	https://www.bilibili.com/video/BV1eqfNYFE9D/?t=694
+083	00:11:48,800		yuanChanging	荀彧说的没错	这袁绍确实是忽近忽远呐	他要不忽近忽远，这真解释不了	https://www.bilibili.com/video/BV1eqfNYFE9D/?t=708
 083	00:13:01,600	Cycles		凭什么官渡是前线呢	世界意志规定的是吧	不是，袁绍开直播了吗	https://www.bilibili.com/video/BV1eqfNYFE9D/?t=781
 084	00:00:30,400	Cycles		尽管曹操已经把兵线收缩到了许昌	但在世界意志的干涉下	双方依然按照原本的轨迹发兵官渡	https://www.bilibili.com/video/BV1RyZZY3Ecp/?t=30
 084	00:10:33,400	Regions		那曹操其他的地盘 呢？	被中立伏兵给吃了吗，	别的问题先不说	https://www.bilibili.com/video/BV1RyZZY3Ecp/?t=633
@@ -1339,8 +1344,10 @@
 151	00:04:01,400	Casting	civilHuang	远景是孙乾	懂了这集孙乾演的是文黄忠	一人就出演两位五虎上将	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=241
 151	00:05:57,200		face	我还以为他要和魏延志趣相投	原来是笑完变脸	不得不说，哈哈确实是黄忠的被动技能啊	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=357
 151	00:05:59,000	Characters	ha	原来是笑完变脸	不得不说，哈哈确实是黄忠的被动技能啊	关羽之歌先不管了	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=359
-151	00:07:03,200	SpaceTime		你不能每个城都用一遍这个镜头吧	长沙的这个时间流速这么快的吗	在新三国所有时区里面	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=423
+151	00:07:03,200	SpaceTime	changshaClock	你不能每个城都用一遍这个镜头吧	长沙的这个时间流速这么快的吗	在新三国所有时区里面	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=423
 151	00:07:06,200	SpaceTime		长沙的这个时间流速这么快的吗	在新三国所有时区里面	也是流速最靠前的那一档啊	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=426
+151	00:07:08,400		fastZone	在新三国所有时区里面	也是流速最靠前的那一档啊	关羽来长沙不就一共过去了两天时间吗	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=428
+151	00:07:10,400		twoDays	也是流速最靠前的那一档啊	关羽来长沙不就一共过去了两天时间吗	第一天跟黄忠打了一架	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=430
 151	00:08:07,600	Fate		你就起身，起身去哪里呀？	天意告诉你长沙已得吗	这就不得不说回原著	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=487
 151	00:09:20,800	SpaceTime		哪怕多耽误一天	按照长沙郡这边的时间流速	30天就过去了	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=560
 151	00:10:06,200	Characters		它有啥区别呢	原著不分胜负，新三不是被你义绝了吗	新三经典的无情铁手式射箭法	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=606
@@ -3471,6 +3478,11 @@ re07	00:00:39,400	Assembly		之前曹操刺董的时候	就知道袁绍召集了
 re07	00:00:48,200	Cycles		这是时间方面、空闾方面的槽点吧	咱们一周目聊过一个	曹操魏武挥鞭的时候	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=48
 re07	00:01:02,200	Assembly		那就意味着袁绍是在从渤海去陈留的路上	就正好把这18路诸侯都顺路邀请上了	18路诸侯的分布	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=62
 re07	00:01:05,600	Assembly		就正好把这18路诸侯都顺路邀请上了	18路诸侯的分布	天南海北的要怎么沿途邀集呢？	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=65
+re07	00:01:16,600		yuanActive	用六个字就可以合理解释	那很明显，袁绍是触发了忽近忽远的特性	一会儿在渤海	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=76
+re07	00:01:19,600		bohaiVisit	那很明显，袁绍是触发了忽近忽远的特性	一会儿在渤海	会儿在平阳	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=79
+re07	00:01:20,600		pingVisit	一会儿在渤海	会儿在平阳	一会儿在幽州	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=80
+re07	00:01:21,800		youVisit	会儿在平阳	一会儿在幽州	一会儿在西凉	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=81
+re07	00:01:22,800		westVisit	一会儿在幽州	一会儿在西凉	所以沿途邀集18镇诸侯	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=82
 re07	00:01:47,200	Assembly		那曹仁这话也不对劲儿啊	中原18路诸侯啊	18镇诸侯全是中原的	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=107
 re07	00:01:56,800	Cycles		怎么能占大半个天下呢？	当然都二周目了	大家肯定清楚设定了	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=116
 re07	00:02:01,400		allPlains	在新三国里面	全天下都在中原的范围内	徐州是中原	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=121

@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 110 条说法 · 353 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 114 条说法 · 372 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -328,6 +328,45 @@
 
 - [259 · 05:19](https://www.bilibili.com/video/BV11PAszqEDW/?t=319)　可能是推到固定地点
 - [259 · 05:21](https://www.bilibili.com/video/BV11PAszqEDW/?t=321)　就能解锁一个通往长安的传送门
+
+### 袁绍忽近忽远
+
+[关联剧情观测](../observations/README.md#袁绍忽近忽远)
+
+- [069 · 12:23](https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=743)　怎么，这是袁绍忽近忽远的具象化吗
+- [080 · 04:13](https://www.bilibili.com/video/BV11FZVYYE1n/?t=253)　可能是利用了袁绍忽近忽远的特性吧
+- [083 · 11:48](https://www.bilibili.com/video/BV1eqfNYFE9D/?t=708)　这袁绍确实是忽近忽远呐
+- [re07 · 01:16](https://www.bilibili.com/video/BV1YjEp6vEEG/?t=76)　那很明显，袁绍是触发了忽近忽远的特性
+- [re07 · 01:19](https://www.bilibili.com/video/BV1YjEp6vEEG/?t=79)　一会儿在渤海
+- [re07 · 01:20](https://www.bilibili.com/video/BV1YjEp6vEEG/?t=80)　会儿在平阳
+- [re07 · 01:21](https://www.bilibili.com/video/BV1YjEp6vEEG/?t=81)　一会儿在幽州
+- [re07 · 01:22](https://www.bilibili.com/video/BV1YjEp6vEEG/?t=82)　一会儿在西凉
+
+### 长沙高速时区
+
+[关联剧情观测](../observations/README.md#长沙高速时区)
+
+- [151 · 07:03](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=423)　长沙的这个时间流速这么快的吗
+- [151 · 07:08](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=428)　也是流速最靠前的那一档啊
+- [151 · 07:10](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=430)　关羽来长沙不就一共过去了两天时间吗
+
+### 长安洛阳道随机刷新中立伏兵
+
+[关联剧情观测](../observations/README.md#长安洛阳道随机刷新中立伏兵)
+
+- [034 · 08:02](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=482)　必须要经过那条通往洛阳的道路
+- [034 · 08:06](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=486)　在这条道路止刷新有大量的中立伏兵
+- [079 · 03:00](https://www.bilibili.com/video/BV1cMotYhETx/?t=180)　众所周知，在长安到洛阳之间
+- [079 · 03:02](https://www.bilibili.com/video/BV1cMotYhETx/?t=182)　有随机刷新的野生中立伏兵
+- [079 · 03:08](https://www.bilibili.com/video/BV1cMotYhETx/?t=188)　在这个地形刷新这波野生中立伏兵不是很合理吗
+
+### 国道传送点批量刷新窃听角色
+
+[关联剧情观测](../observations/README.md#国道传送点批量刷新窃听角色)
+
+- [191 · 07:14](https://www.bilibili.com/video/BV13s1nBdEgJ/?t=434)　因为新三国国道本身就是传送点
+- [191 · 07:17](https://www.bilibili.com/video/BV13s1nBdEgJ/?t=437)　所以小小的卡一个 bug
+- [191 · 07:19](https://www.bilibili.com/video/BV13s1nBdEgJ/?t=439)　就可以在这儿把己方很多人都当成窃听角色刷新
 
 ## 曹氏兵法与胜负
 
