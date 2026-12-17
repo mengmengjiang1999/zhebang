@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 88 条说法 · 268 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 95 条说法 · 303 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -133,6 +133,76 @@
 - [031 · 05:27](https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=327)　所以他这会儿应该是驻扎在东海龙宫里！
 - [033 · 18:13](https://www.bilibili.com/video/BV16FCjYFESW/?t=1093)　当然，东海龙王袁术
 - [033 · 18:14](https://www.bilibili.com/video/BV16FCjYFESW/?t=1094)　派虾兵蟹将接管徐州地是有可能的）
+
+### 徐州城加六郡
+
+[关联剧情观测](../observations/README.md#徐州城加六郡)
+
+- [040 · 12:39](https://www.bilibili.com/video/BV1oUrLYSE3n/?t=759)　你看这个徐州之城和六郡之地是分开算的
+- [040 · 12:43](https://www.bilibili.com/video/BV1oUrLYSE3n/?t=763)　也就是说，徐州城加徐州六郡等于徐州
+
+### 州郡县城关混用
+
+[关联剧情观测](../observations/README.md#州郡县城关混用)
+
+- [045 · 03:48](https://www.bilibili.com/video/BV1h1w5exEST/?t=228)　州、郡、县、城、关这些玩意儿是可以混着用的
+- [045 · 03:53](https://www.bilibili.com/video/BV1h1w5exEST/?t=233)　一个地名既可以是州
+- [045 · 03:55](https://www.bilibili.com/video/BV1h1w5exEST/?t=235)　也可以是城
+- [045 · 03:56](https://www.bilibili.com/video/BV1h1w5exEST/?t=236)　也可以是关
+- [270 · 14:17](https://www.bilibili.com/video/BV14nQMBaEta/?t=857)　在新三国里面看到郡和城的区分
+
+### 各州板块持续漂移
+
+[关联剧情观测](../observations/README.md#各州板块持续漂移)
+
+- [090 · 15:56](https://www.bilibili.com/video/BV1jNogYzEFd/?t=956)　这新三各州板块会漂移是吧
+- [090 · 15:59](https://www.bilibili.com/video/BV1jNogYzEFd/?t=959)　具体位置都是不固定的
+- [090 · 16:01](https://www.bilibili.com/video/BV1jNogYzEFd/?t=961)　会四面川方持续移动
+- [098 · 07:01](https://www.bilibili.com/video/BV14hVjzVEit/?t=421)　这新三国各州板块是真会漂移
+
+### 汉中十二郡囊括雍凉关中
+
+[关联剧情观测](../observations/README.md#汉中十二郡囊括雍凉关中)
+
+- [210 · 19:34](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1174)　可能是直接就跟中原接壤了
+- [212 · 09:40](https://www.bilibili.com/video/BV1aWqvB5EcJ/?t=580)　就是所谓的汉中十二郡到底有多大
+- [212 · 09:46](https://www.bilibili.com/video/BV1aWqvB5EcJ/?t=586)　他可能把雍凉关中这些地方全给褻进去了
+- [213 · 02:29](https://www.bilibili.com/video/BV1y2qDBCEVC/?t=149)　由于新三汉中的疆域范围，括了雍凉和关中
+- [215 · 03:15](https://www.bilibili.com/video/BV1SyBbBbESV/?t=195)　汉中与中原接壤
+- [231 · 06:29](https://www.bilibili.com/video/BV1LNzuBEE1z/?t=389)　但是新三国里汉中有12郡
+- [231 · 06:32](https://www.bilibili.com/video/BV1LNzuBEE1z/?t=392)　并且囊括了雍凉关中地带
+
+### 全天下都在中原
+
+[关联剧情观测](../observations/README.md#全天下都在中原)
+
+- [215 · 03:10](https://www.bilibili.com/video/BV1SyBbBbESV/?t=190)　襄阳是中原重镇
+- [215 · 03:12](https://www.bilibili.com/video/BV1SyBbBbESV/?t=192)　徐州城是中原第一雄关
+- [242 · 15:35](https://www.bilibili.com/video/BV1FsZEBwEJf/?t=935)　你得把整个板块全给划成申原
+- [242 · 15:42](https://www.bilibili.com/video/BV1FsZEBwEJf/?t=942)　东吴整个在中原是吧？
+- [260 · 07:19](https://www.bilibili.com/video/BV1tqQXBbEZV/?t=439)　而且新三中原的范围可不是一般的大
+- [260 · 07:23](https://www.bilibili.com/video/BV1tqQXBbEZV/?t=443)　江东那边还号称自己是中原呢
+- [re07 · 02:01](https://www.bilibili.com/video/BV1YjEp6vEEG/?t=121)　全天下都在中原的范围内
+
+### 武都是中立城池
+
+[关联剧情观测](../observations/README.md#武都是中立城池)
+
+- [270 · 16:47](https://www.bilibili.com/video/BV14nQMBaEta/?t=1007)　咋的，武都城变成中立城池了？
+- [271 · 03:36](https://www.bilibili.com/video/BV18eQ8BAEyF/?t=216)　确实没有被蜀军攻下来
+- [271 · 03:41](https://www.bilibili.com/video/BV18eQ8BAEyF/?t=221)　可能真就意味着武都是中立城池
+
+### 江东亡灵骑士越界修正
+
+[关联剧情观测](../observations/README.md#江东亡灵骑士越界修正)
+
+- [237 · 05:49](https://www.bilibili.com/video/BV1U9FczNENG/?t=349)　都是因错位时间线而留在这片时空内的残影烙印
+- [237 · 05:56](https://www.bilibili.com/video/BV1U9FczNENG/?t=356)　一旦离开核心区域
+- [237 · 05:57](https://www.bilibili.com/video/BV1U9FczNENG/?t=357)　进入其他时间线范围
+- [237 · 05:59](https://www.bilibili.com/video/BV1U9FczNENG/?t=359)　立马就会因天意修正而被抹杀
+- [241 · 08:54](https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=534)　东吴的这些亡灵骑士
+- [241 · 08:58](https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=538)　但是却不能踏出东吴地界
+- [242 · 04:22](https://www.bilibili.com/video/BV1FsZEBwEJf/?t=262)　程普依靠江东机制给自己续命续了6年
 
 ## 曹氏兵法与胜负
 

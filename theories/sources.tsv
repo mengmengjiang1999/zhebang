@@ -33,11 +33,17 @@ rebel	Conversion,Ensemble	037	00:00:06,200	折棒	曹操和荀彧这一对反贼
 loyal	Conversion,Ensemble	037	00:03:21,400	折棒	这种一时失言被大汉忠臣荀彧察觉到	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=201
 chainPalace	Scenes	038	00:15:52,800	折棒	这长乐宫是全国连锁呀	https://www.bilibili.com/video/BV16F6rYxEMW/?t=952
 jump	Conversion	039	00:12:07,400	折棒	一集时间里就一直能在忠臣和反贼之间反复横跳	https://www.bilibili.com/video/BV1KmrWYsEVS/?t=727
+xuParts	Geography	040	00:12:39,600	折棒	你看这个徐州之城和六郡之地是分开算的	https://www.bilibili.com/video/BV1oUrLYSE3n/?t=759
+xuSum	Geography	040	00:12:43,000	折棒	也就是说，徐州城加徐州六郡等于徐州	https://www.bilibili.com/video/BV1oUrLYSE3n/?t=763
 healing	Traits	043	00:01:05,400	折棒	他拥有极强的自愈能力	https://www.bilibili.com/video/BV1ujcGeyEr5/?t=65
 perceive	Providence	043	00:02:29,800	折棒	他能很明显地感知到世界意志的存在	https://www.bilibili.com/video/BV1ujcGeyEr5/?t=149
 converge	Providence	043	00:02:36,000	折棒	都会被强行纠正到一个结果上	https://www.bilibili.com/video/BV1ujcGeyEr5/?t=156
 satelliteGuess	Atlas	044	00:00:17,800	折棒	这小沛可能是徐州的卫星	https://www.bilibili.com/video/BV1dBche3Eur/?t=17
 satellite	Atlas,World	044	00:00:20,000	折棒	它可以环绕徐州做圆周运动	https://www.bilibili.com/video/BV1dBche3Eur/?t=20
+mixKinds	Geography	045	00:03:48,800	折棒	州、郡、县、城、关这些玩意儿是可以混着用的	https://www.bilibili.com/video/BV1h1w5exEST/?t=228
+sameName	Geography	045	00:03:53,200	折棒	一个地名既可以是州	https://www.bilibili.com/video/BV1h1w5exEST/?t=233
+asCity	Geography	045	00:03:55,000	折棒	也可以是城	https://www.bilibili.com/video/BV1h1w5exEST/?t=235
+asPass	Geography	045	00:03:56,200	折棒	也可以是关	https://www.bilibili.com/video/BV1h1w5exEST/?t=236
 slow	Atlas,SpaceTime	046	00:03:09,800	折棒	徐州那边流速最慢	https://www.bilibili.com/video/BV1TJwTecEpi/?t=189
 clock	Atlas,SpaceTime	046	00:03:11,800	折棒	徐州一天等于其他地方一年	https://www.bilibili.com/video/BV1TJwTecEpi/?t=191
 fast	Atlas,SpaceTime	046	00:03:14,200	折棒	孙策这边的时间流速则是比世界正常流速要快	https://www.bilibili.com/video/BV1TJwTecEpi/?t=194
@@ -117,6 +123,9 @@ grief	Discoveries,Readings	086	00:05:20,200	折棒	哀兵必胜啊	https://www.b
 elo	Discoveries,Doctrine	087	00:02:40,200	折棒	因为新三国有 ELO机制	https://www.bilibili.com/video/BV1Nmd5YYE69/?t=160
 pride	Discoveries	087	00:02:45,800	折棒	而胜兵必骄，骄兵必败	https://www.bilibili.com/video/BV1Nmd5YYE69/?t=165
 sideJobs	Casting,Ensemble	090	00:08:20,200	折棒	孙乾能游走于曹孙刘三家打工还游刃有余	https://www.bilibili.com/video/BV1jNogYzEFd/?t=500
+movingPlates	Geography	090	00:15:56,200	折棒	这新三各州板块会漂移是吧	https://www.bilibili.com/video/BV1jNogYzEFd/?t=956
+notFixed	Geography	090	00:15:59,400	折棒	具体位置都是不固定的	https://www.bilibili.com/video/BV1jNogYzEFd/?t=959
+allWays	Geography	090	00:16:01,400	折棒	会四面川方持续移动	https://www.bilibili.com/video/BV1jNogYzEFd/?t=961
 liuBiao	Abilities	091	00:07:53,800	折棒	刘表发动技能放权	https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=473
 skin	Characters	091	00:13:51,800	折棒	只有主角团才有换皮的权利	https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=831
 chuErode	Abilities	093	00:03:31,000	折棒	可能许褚也被天意侵蚀了	https://www.bilibili.com/video/BV1Um5dzZEEd/?t=211
@@ -127,6 +136,7 @@ critical	Return,Signals	095	00:11:17,400	折棒	只要到了关键节点	https:/
 destined	Return,Signals	095	00:11:19,200	折棒	一定会被天意扭转成应有的样子	https://www.bilibili.com/video/BV1hjLfz6Ex6/?t=679
 weather	Abilities	096	00:18:56,400	折棒	我觉得你徐庶这天气预报的能力	https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1136
 weatherCompare	Abilities	096	00:18:59,200	折棒	比诸葛孔明厉害多了	https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1139
+jiDrift	Geography	098	00:07:01,800	折棒	这新三国各州板块是真会漂移	https://www.bilibili.com/video/BV14hVjzVEit/?t=421
 extra	Narrative	106	00:01:14,000	折棒	有的候一集就能在三个阵营之间反复横跳啊	https://www.bilibili.com/video/BV1DsJGzpEdp/?t=74
 caoSpeed	Pace	108	00:01:26,400	折棒	这曹操可以做到一日行军500里	https://www.bilibili.com/video/BV1WkJWz6ENa/?t=86
 notElite	Pace	108	00:01:29,600	折棒	而且不是虎豹骑	https://www.bilibili.com/video/BV1WkJWz6ENa/?t=89
@@ -275,6 +285,7 @@ finalCause	Conversion	209	00:00:06,600	折棒	在天意侵蚀下	https://www.bil
 lock	Assembly,Conversion,Ensemble	209	00:00:08,200	折棒	荀彧人格彻底定格为汉室忠臣	https://www.bilibili.com/video/BV1jMmhBNEZJ/?t=8
 color	Traits	209	00:19:38,200	折棒	果然是因为头上血条颜色不同吧	https://www.bilibili.com/video/BV1jMmhBNEZJ/?t=1178
 flipCard	Scenes	210	00:05:40,000	折棒	别的不说，至少能翻面降嘲讽	https://www.bilibili.com/video/BV1YgmSB2EkN/?t=340
+hanBorderGuess	Geography	210	00:19:34,200	折棒	可能是直接就跟中原接壤了	https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1174
 fuel	Conversion	210	00:20:27,600	折棒	诸葛亮的人体炼成术他就是吃钱粮	https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1227
 enough	Conversion	210	00:20:30,600	折棒	只要钱粮充足	https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1230
 output	Conversion	210	00:20:32,400	折棒	要多少兵马就有多少兵马	https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1232
@@ -284,11 +295,17 @@ note	Narrative	211	00:08:27,800	折棒	天意有的时候会告诉诸葛亮答�
 unknown	Narrative	211	00:08:31,000	折棒	但不告诉他具体过程	https://www.bilibili.com/video/BV1yPmqBwEDG/?t=511
 infer	Narrative	211	00:08:37,400	折棒	再自己倒推这个过程	https://www.bilibili.com/video/BV1yPmqBwEDG/?t=517
 four	Discoveries	211	00:18:53,600	折棒	连败四阵，这是很严重的问题	https://www.bilibili.com/video/BV1yPmqBwEDG/?t=1133
+hanSize	Geography	212	00:09:40,400	折棒	就是所谓的汉中十二郡到底有多大	https://www.bilibili.com/video/BV1aWqvB5EcJ/?t=580
+hanMaybe	Geography	212	00:09:46,200	折棒	他可能把雍凉关中这些地方全给褻进去了	https://www.bilibili.com/video/BV1aWqvB5EcJ/?t=586
+hanWei	Geography	213	00:02:29,000	折棒	由于新三汉中的疆域范围，括了雍凉和关中	https://www.bilibili.com/video/BV1y2qDBCEVC/?t=149
 zone	Doctrine,Regions,Return	213	00:05:49,600	折棒	这汉中应该是有什么天意展开的禁魔领域	https://www.bilibili.com/video/BV1y2qDBCEVC/?t=349
 limitOff	Doctrine,Regions	213	00:05:55,400	折棒	曹操先是事不过三失效	https://www.bilibili.com/video/BV1y2qDBCEVC/?t=355
 reverseOff	Doctrine,Regions	213	00:05:57,800	折棒	然后骄兵必败失效	https://www.bilibili.com/video/BV1y2qDBCEVC/?t=357
 home	Doctrine,Regions	213	00:06:01,400	折棒	老家无法选中的 Buff•也失效了	https://www.bilibili.com/video/BV1y2qDBCEVC/?t=361
 ban	Doctrine,Regions	214	00:00:07,400	折棒	封印了所有的曹氏兵法	https://www.bilibili.com/video/BV1JHqCBmEqu/?t=7
+xiangPlains	Geography	215	00:03:10,400	折棒	襄阳是中原重镇	https://www.bilibili.com/video/BV1SyBbBbESV/?t=190
+xuPlains	Geography	215	00:03:12,600	折棒	徐州城是中原第一雄关	https://www.bilibili.com/video/BV1SyBbBbESV/?t=192
+hanBorder	Geography	215	00:03:15,400	折棒	汉中与中原接壤	https://www.bilibili.com/video/BV1SyBbBbESV/?t=195
 letter	Scenes	215	00:03:52,000	折棒	凡是送到他这儿来的书信	https://www.bilibili.com/video/BV1SyBbBbESV/?t=232
 request	Scenes	215	00:03:54,400	折棒	信中言语一律视为恳求	https://www.bilibili.com/video/BV1SyBbBbESV/?t=234
 standAge	Traits	215	00:17:28,400	折棒	倒是周仓确实有在衰老啊	https://www.bilibili.com/video/BV1SyBbBbESV/?t=1048
@@ -331,6 +348,8 @@ marry	Fate	228	00:18:48,600	折棒	成为女婿之后	https://www.bilibili.com/v
 contract	Fate	228	00:18:50,000	折棒	是有概率缔结奴隶契约的	https://www.bilibili.com/video/BV17zr9BDEux/?t=1130
 drained	Providence	229	00:03:24,400	折棒	玉玺内的天意之力已经经过了极大消耗	https://www.bilibili.com/video/BV1WjkgB6EAs/?t=204
 abdicate	Cycles	230	00:01:12,800	折棒	天意绝不会让刘协死在禅位之前	https://www.bilibili.com/video/BV1N2zJBcEJ4/?t=72
+hanTwelve	Geography	231	00:06:29,600	折棒	但是新三国里汉中有12郡	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=389
+hanRegions	Geography	231	00:06:32,200	折棒	并且囊括了雍凉关中地带	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=392
 oldYi	Discoveries,Doctrine	231	00:08:53,000	折棒	之前说益州有无尽资源	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=533
 revision	Discoveries,Doctrine	231	00:08:57,400	折棒	这是不准确的	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=537
 both	Discoveries,Doctrine	231	00:08:58,800	折棒	应该说，必须同时具有荆州和益州	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=538
@@ -388,6 +407,8 @@ symptoms	Fate	240	00:12:02,600	折棒	就是寿命削减和精神错乱	https://
 rider	Echoes	241	00:08:54,400	折棒	东吴的这些亡灵骑士	https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=534
 leave	Echoes	241	00:08:58,000	折棒	但是却不能踏出东吴地界	https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=538
 six	Echoes	242	00:04:22,000	折棒	程普依靠江东机制给自己续命续了6年	https://www.bilibili.com/video/BV1FsZEBwEJf/?t=262
+wholePlate	Geography	242	00:15:35,200	折棒	你得把整个板块全给划成申原	https://www.bilibili.com/video/BV1FsZEBwEJf/?t=935
+wuPlains	Geography	242	00:15:42,400	折棒	东吴整个在中原是吧？	https://www.bilibili.com/video/BV1FsZEBwEJf/?t=942
 corrected	Echoes	243	00:00:08,800	折棒	亡灵骑土程普也被天意之箭修正抹杀	https://www.bilibili.com/video/BV1XHZgBcEdb/?t=8
 inherit	Regions	244	00:01:59,400	折棒	更别说陆逊还继承了周瑜的火无敌	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=119
 quan	Characters	244	00:12:19,000	折棒	孙权并不会打仗，凡战必败	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=739
@@ -434,6 +455,8 @@ grantWord	Signals	259	00:16:05,400	折棒	天意临时授予诸葛亮一个言�
 wei	SpaceTime	259	00:22:53,800	折棒	新三国的渭水可能也是个什么特殊领域	https://www.bilibili.com/video/BV11PAszqEDW/?t=1373
 switch	SpaceTime	259	00:22:57,000	折棒	它可以在道路和河流之间来回转换	https://www.bilibili.com/video/BV11PAszqEDW/?t=1377
 word	Signals	260	00:00:26,000	折棒	但由于他掌握了言灵术	https://www.bilibili.com/video/BV1tqQXBbEZV/?t=26
+widePlains	Geography	260	00:07:19,800	折棒	而且新三中原的范围可不是一般的大	https://www.bilibili.com/video/BV1tqQXBbEZV/?t=439
+eastPlains	Geography	260	00:07:23,800	折棒	江东那边还号称自己是中原呢	https://www.bilibili.com/video/BV1tqQXBbEZV/?t=443
 bothCities	Claims	260	00:12:19,800	折棒	长安洛阳必须被一起攻打才能掉血？	https://www.bilibili.com/video/BV1tqQXBbEZV/?t=739
 returnsAlive	Settlement	260	00:12:52,600	折棒	生死不明的司马师突然就刷新了出来	https://www.bilibili.com/video/BV1tqQXBbEZV/?t=772
 layers	Settlement	261	00:19:32,600	折棒	叠了三层哀兵 Buff	https://www.bilibili.com/video/BV1D3Q6BZEgL/?t=1172
@@ -467,6 +490,10 @@ cannot	Settlement	270	00:04:29,000	折棒	所以凝聚不起来哀气	https://ww
 flag	Claims	270	00:08:51,400	折棒	强行击退蜀军30里	https://www.bilibili.com/video/BV14nQMBaEta/?t=531
 repeatable	Claims	270	00:08:53,800	折棒	那如果这个玩意儿可以一直生效的话	https://www.bilibili.com/video/BV14nQMBaEta/?t=533
 disabled	Claims	270	00:09:06,200	折棒	哦不对，一旦插进汉中估计就失效了	https://www.bilibili.com/video/BV14nQMBaEta/?t=546
+noDistinction	Geography	270	00:14:17,600	折棒	在新三国里面看到郡和城的区分	https://www.bilibili.com/video/BV14nQMBaEta/?t=857
+neutralQuestion	Geography	270	00:16:47,400	折棒	咋的，武都城变成中立城池了？	https://www.bilibili.com/video/BV14nQMBaEta/?t=1007
+stillAttacking	Geography	271	00:03:36,800	折棒	确实没有被蜀军攻下来	https://www.bilibili.com/video/BV18eQ8BAEyF/?t=216
+neutralGuess	Geography	271	00:03:41,400	折棒	可能真就意味着武都是中立城池	https://www.bilibili.com/video/BV18eQ8BAEyF/?t=221
 cloak	Regions	271	00:04:15,400	折棒	那个尊贵的光学隐身机制真的好用	https://www.bilibili.com/video/BV18eQ8BAEyF/?t=255
 invisible	Regions	271	00:04:24,000	折棒	也完全没扫出来	https://www.bilibili.com/video/BV18eQ8BAEyF/?t=264
 decideAmbush	Doctrine	272	00:01:15,200	折棒	很多时候，只要你决定设伏	https://www.bilibili.com/video/BV1RDQHBEEaH/?t=75
@@ -584,6 +611,7 @@ spoken	Cycles,Return	re04	00:11:16,800	折棒	必须说出口才能生效	https:
 ritual	Cycles,Return	re04	00:11:21,200	折棒	其实就是一个灵魂锁链降临的仪式	https://www.bilibili.com/video/BV1GVVY6SEBh/?t=681
 cricket	Ensemble,Signals	re04	00:13:13,600	折棒	陈宫必然是有和蛐蛐儿心灵相通的能力	https://www.bilibili.com/video/BV1GVVY6SEBh/?t=793
 insect	Ensemble,Signals	re04	00:13:16,800	折棒	能派蛐蛐儿探查情报	https://www.bilibili.com/video/BV1GVVY6SEBh/?t=796
+allPlains	Geography	re07	00:02:01,400	折棒	全天下都在中原的范围内	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=121
 otherForm	Ensemble,ThreeGuan	re07	00:11:40,400	折棒	这个关羽是另外一位化身啊	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=700
 notCivil	Ensemble,ThreeGuan	re07	00:11:43,400	折棒	既不是文关羽孙乾	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=703
 notMartial	Ensemble,ThreeGuan	re07	00:11:45,000	折棒	也不是武关羽周仓	https://www.bilibili.com/video/BV1YjEp6vEEG/?t=705

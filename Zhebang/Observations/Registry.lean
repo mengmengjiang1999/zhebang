@@ -11,8 +11,10 @@ import Zhebang.Cycles
 import Zhebang.Discoveries
 import Zhebang.Doctrine
 import Zhebang.DragonKing
+import Zhebang.Echoes
 import Zhebang.Ensemble
 import Zhebang.Fate
+import Zhebang.Geography
 import Zhebang.Narrative
 import Zhebang.Network
 import Zhebang.Pace
@@ -563,6 +565,62 @@ def theory_DragonKing_reading : Theory :=
     ⟨⟨"033", 503, 503, "00:18:13,400", "https://www.bilibili.com/video/BV16FCjYFESW/?t=1093"⟩, "当然，东海龙王袁术"⟩,
     ⟨⟨"033", 504, 504, "00:18:14,800", "https://www.bilibili.com/video/BV16FCjYFESW/?t=1094"⟩, "派虾兵蟹将接管徐州地是有可能的）"⟩]⟩
 
+def theory_Geography_separate : Theory :=
+  ⟨"徐州城加六郡", ``Zhebang.Geography.xuIndex, ``Zhebang.Geography.separate,
+   [⟨⟨"040", 369, 369, "00:12:39,600", "https://www.bilibili.com/video/BV1oUrLYSE3n/?t=759"⟩, "你看这个徐州之城和六郡之地是分开算的"⟩,
+    ⟨⟨"040", 370, 370, "00:12:43,000", "https://www.bilibili.com/video/BV1oUrLYSE3n/?t=763"⟩, "也就是说，徐州城加徐州六郡等于徐州"⟩]⟩
+
+def theory_Geography_xuzhouMixed : Theory :=
+  ⟨"州郡县城关混用", ``Zhebang.Geography.mixed, ``Zhebang.Geography.xuzhouMixed,
+   [⟨⟨"045", 113, 113, "00:03:48,800", "https://www.bilibili.com/video/BV1h1w5exEST/?t=228"⟩, "州、郡、县、城、关这些玩意儿是可以混着用的"⟩,
+    ⟨⟨"045", 114, 114, "00:03:53,200", "https://www.bilibili.com/video/BV1h1w5exEST/?t=233"⟩, "一个地名既可以是州"⟩,
+    ⟨⟨"045", 115, 115, "00:03:55,000", "https://www.bilibili.com/video/BV1h1w5exEST/?t=235"⟩, "也可以是城"⟩,
+    ⟨⟨"045", 116, 116, "00:03:56,200", "https://www.bilibili.com/video/BV1h1w5exEST/?t=236"⟩, "也可以是关"⟩,
+    ⟨⟨"270", 415, 415, "00:14:17,600", "https://www.bilibili.com/video/BV14nQMBaEta/?t=857"⟩, "在新三国里面看到郡和城的区分"⟩]⟩
+
+def theory_Geography_notStationary : Theory :=
+  ⟨"各州板块持续漂移", ``Zhebang.Geography.mobile, ``Zhebang.Geography.notStationary,
+   [⟨⟨"090", 435, 435, "00:15:56,200", "https://www.bilibili.com/video/BV1jNogYzEFd/?t=956"⟩, "这新三各州板块会漂移是吧"⟩,
+    ⟨⟨"090", 436, 436, "00:15:59,400", "https://www.bilibili.com/video/BV1jNogYzEFd/?t=959"⟩, "具体位置都是不固定的"⟩,
+    ⟨⟨"090", 437, 437, "00:16:01,400", "https://www.bilibili.com/video/BV1jNogYzEFd/?t=961"⟩, "会四面川方持续移动"⟩,
+    ⟨⟨"098", 206, 206, "00:07:01,800", "https://www.bilibili.com/video/BV14hVjzVEit/?t=421"⟩, "这新三国各州板块是真会漂移"⟩]⟩
+
+def theory_Geography_hanReading : Theory :=
+  ⟨"汉中十二郡囊括雍凉关中", ``Zhebang.Geography.Hanzhong, ``Zhebang.Geography.hanReading,
+   [⟨⟨"210", 483, 483, "00:19:34,200", "https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1174"⟩, "可能是直接就跟中原接壤了"⟩,
+    ⟨⟨"212", 281, 281, "00:09:40,400", "https://www.bilibili.com/video/BV1aWqvB5EcJ/?t=580"⟩, "就是所谓的汉中十二郡到底有多大"⟩,
+    ⟨⟨"212", 283, 283, "00:09:46,200", "https://www.bilibili.com/video/BV1aWqvB5EcJ/?t=586"⟩, "他可能把雍凉关中这些地方全给褻进去了"⟩,
+    ⟨⟨"213", 78, 78, "00:02:29,000", "https://www.bilibili.com/video/BV1y2qDBCEVC/?t=149"⟩, "由于新三汉中的疆域范围，括了雍凉和关中"⟩,
+    ⟨⟨"215", 110, 110, "00:03:15,400", "https://www.bilibili.com/video/BV1SyBbBbESV/?t=195"⟩, "汉中与中原接壤"⟩,
+    ⟨⟨"231", 174, 174, "00:06:29,600", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=389"⟩, "但是新三国里汉中有12郡"⟩,
+    ⟨⟨"231", 175, 175, "00:06:32,200", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=392"⟩, "并且囊括了雍凉关中地带"⟩]⟩
+
+def theory_Geography_examples : Theory :=
+  ⟨"全天下都在中原", ``Zhebang.Geography.allPlains, ``Zhebang.Geography.examples,
+   [⟨⟨"215", 108, 108, "00:03:10,400", "https://www.bilibili.com/video/BV1SyBbBbESV/?t=190"⟩, "襄阳是中原重镇"⟩,
+    ⟨⟨"215", 109, 109, "00:03:12,600", "https://www.bilibili.com/video/BV1SyBbBbESV/?t=192"⟩, "徐州城是中原第一雄关"⟩,
+    ⟨⟨"242", 342, 342, "00:15:35,200", "https://www.bilibili.com/video/BV1FsZEBwEJf/?t=935"⟩, "你得把整个板块全给划成申原"⟩,
+    ⟨⟨"242", 345, 345, "00:15:42,400", "https://www.bilibili.com/video/BV1FsZEBwEJf/?t=942"⟩, "东吴整个在中原是吧？"⟩,
+    ⟨⟨"260", 221, 221, "00:07:19,800", "https://www.bilibili.com/video/BV1tqQXBbEZV/?t=439"⟩, "而且新三中原的范围可不是一般的大"⟩,
+    ⟨⟨"260", 223, 223, "00:07:23,800", "https://www.bilibili.com/video/BV1tqQXBbEZV/?t=443"⟩, "江东那边还号称自己是中原呢"⟩,
+    ⟨⟨"re07", 73, 73, "00:02:01,400", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=121"⟩, "全天下都在中原的范围内"⟩]⟩
+
+def theory_Geography_neutralPossible : Theory :=
+  ⟨"武都是中立城池", ``Zhebang.Geography.wuduCompatible, ``Zhebang.Geography.neutralPossible,
+   [⟨⟨"270", 482, 482, "00:16:47,400", "https://www.bilibili.com/video/BV14nQMBaEta/?t=1007"⟩, "咋的，武都城变成中立城池了？"⟩,
+    ⟨⟨"271", 103, 103, "00:03:36,800", "https://www.bilibili.com/video/BV18eQ8BAEyF/?t=216"⟩, "确实没有被蜀军攻下来"⟩,
+    ⟨⟨"271", 105, 105, "00:03:41,400", "https://www.bilibili.com/video/BV18eQ8BAEyF/?t=221"⟩, "可能真就意味着武都是中立城池"⟩]⟩
+
+def theory_Echoes_noReturn : Theory :=
+  ⟨"江东亡灵骑士越界修正", ``Zhebang.Echoes.Rider, ``Zhebang.Echoes.noReturn,
+   [⟨⟨"237", 153, 153, "00:05:49,000", "https://www.bilibili.com/video/BV1U9FczNENG/?t=349"⟩, "都是因错位时间线而留在这片时空内的残影烙印"⟩,
+    ⟨⟨"237", 155, 155, "00:05:56,000", "https://www.bilibili.com/video/BV1U9FczNENG/?t=356"⟩, "一旦离开核心区域"⟩,
+    ⟨⟨"237", 156, 156, "00:05:57,800", "https://www.bilibili.com/video/BV1U9FczNENG/?t=357"⟩, "进入其他时间线范围"⟩,
+    ⟨⟨"237", 157, 157, "00:05:59,800", "https://www.bilibili.com/video/BV1U9FczNENG/?t=359"⟩, "立马就会因天意修正而被抹杀"⟩,
+    ⟨⟨"241", 213, 213, "00:08:54,400", "https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=534"⟩, "东吴的这些亡灵骑士"⟩,
+    ⟨⟨"241", 215, 215, "00:08:58,000", "https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=538"⟩, "但是却不能踏出东吴地界"⟩,
+    ⟨⟨"242", 118, 118, "00:04:22,000", "https://www.bilibili.com/video/BV1FsZEBwEJf/?t=262"⟩, "程普依靠江东机制给自己续命续了6年"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -652,7 +710,14 @@ def allTheories : List Theory := [
   theory_Return_sameKnowledge,
   theory_Return_breakExists,
   theory_Return_corrected,
-  theory_DragonKing_reading]
+  theory_DragonKing_reading,
+  theory_Geography_separate,
+  theory_Geography_xuzhouMixed,
+  theory_Geography_notStationary,
+  theory_Geography_hanReading,
+  theory_Geography_examples,
+  theory_Geography_neutralPossible,
+  theory_Echoes_noReturn]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -1815,6 +1880,118 @@ def obs_029_59 : Observation :=
    [],
    [theory_DragonKing_reading]⟩
 
+def obs_040_365 : Observation :=
+  ⟨"obs-040-365", ⟨"040", 365, 367, "00:12:31,000", "https://www.bilibili.com/video/BV1oUrLYSE3n/?t=751"⟩, .dialogue,
+   "台词把徐州之城与六郡之地并列。",
+   ⟨.dialogue, .geography ⟨"徐州城", "与之并列", "六郡之地", none, none⟩⟩,
+   [],
+   [theory_Geography_separate]⟩
+
+def obs_045_101 : Observation :=
+  ⟨"obs-045-101", ⟨"045", 101, 105, "00:03:25,400", "https://www.bilibili.com/video/BV1h1w5exEST/?t=205"⟩, .dialogue,
+   "袁术问庐江城是否拿下，答话称庐江两郡四县五座城池已归主公。",
+   ⟨.dialogue, .geography ⟨"庐江", "先称城，后报", "两郡四县五座城池", none, none⟩⟩,
+   [],
+   [theory_Geography_xuzhouMixed]⟩
+
+def obs_057_369 : Observation :=
+  ⟨"obs-057-369", ⟨"057", 369, 370, "00:15:02,600", "https://www.bilibili.com/video/BV1tpNDeZEpY/?t=902"⟩, .dialogue,
+   "台词将徐州城称为中原第一雄关。",
+   ⟨.dialogue, .geography ⟨"徐州城", "称为第一雄关", "中原", none, none⟩⟩,
+   [],
+   [theory_Geography_xuzhouMixed, theory_Geography_examples]⟩
+
+def obs_090_423 : Observation :=
+  ⟨"obs-090-423", ⟨"090", 423, 427, "00:15:29,400", "https://www.bilibili.com/video/BV1jNogYzEFd/?t=929"⟩, .dialogue,
+   "曹操谈向荆州用兵，称自己如挥师东进，刘景升会开城乞降。",
+   ⟨.dialogue, .geography ⟨"荆州", "曹操谈东进时的用兵目标", "曹军出发地", some .east, none⟩⟩,
+   [],
+   [theory_Geography_notStationary]⟩
+
+def obs_098_198 : Observation :=
+  ⟨"obs-098-198", ⟨"098", 198, 201, "00:06:43,000", "https://www.bilibili.com/video/BV14hVjzVEit/?t=403"⟩, .dialogue,
+   "台词称老母居于北方，冀州早就归于了北方。",
+   ⟨.dialogue, .geography ⟨"冀州", "被称早已归于", "北方", none, none⟩⟩,
+   [],
+   [theory_Geography_notStationary]⟩
+
+def obs_207_131 : Observation :=
+  ⟨"obs-207-131", ⟨"207", 131, 135, "00:05:55,800", "https://www.bilibili.com/video/BV1Ef29BvExh/?t=355"⟩, .dialogue,
+   "军报称张鲁已降，汉中十二郡已归曹操。",
+   ⟨.dialogue, .geography ⟨"汉中", "军报称辖", "十二郡", none, none⟩⟩,
+   [],
+   [theory_Geography_hanReading]⟩
+
+def obs_210_470 : Observation :=
+  ⟨"obs-210-470", ⟨"210", 470, 474, "00:19:03,000", "https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1143"⟩, .dialogue,
+   "台词称汉中一失，刘备便可居高临下出兵中原。",
+   ⟨.dialogue, .geography ⟨"汉中", "被说成出兵起点，目标为", "中原", none, none⟩⟩,
+   [],
+   [theory_Geography_hanReading]⟩
+
+def obs_212_256 : Observation :=
+  ⟨"obs-212-256", ⟨"212", 256, 259, "00:08:49,600", "https://www.bilibili.com/video/BV1aWqvB5EcJ/?t=529"⟩, .dialogue,
+   "问刘备兵至何处，报先锋赵云、黄忠已渡过渭河之滨。",
+   ⟨.dialogue, .geography ⟨"刘备军先锋", "军报称已渡过", "渭河之滨", none, none⟩⟩,
+   [],
+   [theory_Geography_hanReading]⟩
+
+def obs_213_76 : Observation :=
+  ⟨"obs-213-76", ⟨"213", 76, 76, "00:02:28,000", "https://www.bilibili.com/video/BV1y2qDBCEVC/?t=148"⟩, .dialogue,
+   "汉中战事中报马超从左翼杀至渭河。",
+   ⟨.dialogue, .geography ⟨"马超所部", "从左翼杀至", "渭河", none, none⟩⟩,
+   [],
+   [theory_Geography_hanReading]⟩
+
+def obs_215_104 : Observation :=
+  ⟨"obs-215-104", ⟨"215", 104, 106, "00:03:04,400", "https://www.bilibili.com/video/BV1SyBbBbESV/?t=184"⟩, .dialogue,
+   "军报称关羽攻下中原重镇襄阳。",
+   ⟨.dialogue, .geography ⟨"襄阳", "被称为重镇", "中原", none, none⟩⟩,
+   [],
+   [theory_Geography_examples]⟩
+
+def obs_242_337 : Observation :=
+  ⟨"obs-242-337", ⟨"242", 337, 338, "00:15:21,800", "https://www.bilibili.com/video/BV1FsZEBwEJf/?t=921"⟩, .dialogue,
+   "台词称刘备大军直逼夷陵，那里是“我中原最后一道屏障”。",
+   ⟨.dialogue, .geography ⟨"夷陵", "被称为最后一道屏障", "中原", none, none⟩⟩,
+   [],
+   [theory_Geography_examples]⟩
+
+def obs_re07_58 : Observation :=
+  ⟨"obs-re07-58", ⟨"re07", 58, 62, "00:01:35,000", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=95"⟩, .dialogue,
+   "台词称中原十八镇诸侯加盟已占大半天下。",
+   ⟨.dialogue, .geography ⟨"十八镇诸侯", "被冠以地域称呼", "中原", none, none⟩⟩,
+   [],
+   [theory_Geography_examples]⟩
+
+def obs_270_458 : Observation :=
+  ⟨"obs-270-458", ⟨"270", 458, 469, "00:15:54,200", "https://www.bilibili.com/video/BV14nQMBaEta/?t=954"⟩, .dialogue,
+   "司马懿命孙礼拿下武都，称攻不下武都城就不要回来。",
+   ⟨.dialogue, .geography ⟨"武都城", "受命攻取者为", "魏军孙礼部", none, none⟩⟩,
+   [],
+   [theory_Geography_neutralPossible]⟩
+
+def obs_271_97 : Observation :=
+  ⟨"obs-271-97", ⟨"271", 97, 100, "00:03:30,000", "https://www.bilibili.com/video/BV18eQ8BAEyF/?t=210"⟩, .dialogue,
+   "探报称蜀军正在急攻县城。",
+   ⟨.dialogue, .geography ⟨"武都城", "探报称正在受攻，攻方为", "蜀军", none, none⟩⟩,
+   [],
+   [theory_Geography_neutralPossible]⟩
+
+def obs_241_208 : Observation :=
+  ⟨"obs-241-208", ⟨"241", 208, 211, "00:08:44,800", "https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=524"⟩, .dialogue,
+   "有人向老将军请命同上战场并为他驾车，折棒指明是程普出战。",
+   ⟨.dialogue, .character ⟨"程普", "准备参战", "有人请命为其驾车"⟩⟩,
+   [],
+   [theory_Echoes_noReturn]⟩
+
+def obs_242_110 : Observation :=
+  ⟨"obs-242-110", ⟨"242", 110, 112, "00:04:05,600", "https://www.bilibili.com/video/BV1FsZEBwEJf/?t=245"⟩, .visualReport,
+   "据折棒描述，程普被一箭射飞。",
+   ⟨.visualReport, .character ⟨"程普", "中箭", "被射飞数米"⟩⟩,
+   [],
+   [theory_Echoes_noReturn]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -1978,6 +2155,22 @@ def all : List Observation := [
   obs_211_78,
   obs_214_8,
   obs_256_9,
-  obs_029_59]
+  obs_029_59,
+  obs_040_365,
+  obs_045_101,
+  obs_057_369,
+  obs_090_423,
+  obs_098_198,
+  obs_207_131,
+  obs_210_470,
+  obs_212_256,
+  obs_213_76,
+  obs_215_104,
+  obs_242_337,
+  obs_re07_58,
+  obs_270_458,
+  obs_271_97,
+  obs_241_208,
+  obs_242_110]
 
 end Zhebang.Observations

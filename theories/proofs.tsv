@@ -140,6 +140,12 @@ Fate.separate	Fate.lean	86
 Fate.attribution	Fate.lean	92
 Fate.contractOptional	Fate.lean	95
 Fate.chanceModel	Fate.lean	99
+Geography.separate	Geography.lean	12
+Geography.xuzhouMixed	Geography.lean	22
+Geography.notStationary	Geography.lean	31
+Geography.hanReading	Geography.lean	46
+Geography.examples	Geography.lean	54
+Geography.neutralPossible	Geography.lean	64
 Narrative.notOnDuty	Narrative.lean	8
 Narrative.noDecoder	Narrative.lean	13
 Narrative.incompatible	Narrative.lean	22

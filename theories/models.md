@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-88 条原理论 · 268 条蓝字摘录
+95 条原理论 · 303 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -128,3 +128,10 @@
 | 原理论 | 定义 | 代表定理 | 形式化范围 |
 |---|---|---|---|
 | [东海龙王袁术](README.md#东海龙王袁术) | [`DragonKing.Laws`](../Zhebang/DragonKing.lean#L14) | [`DragonKing.reading`](../Zhebang/DragonKing.lean#L19) | 采用折棒对徐州东面的海域解释，袁术是东海龙王，驻东海龙宫，可派虾兵蟹将接管徐州。未断言实际出兵。 |
+| [徐州城加六郡](README.md#徐州城加六郡) | [`Geography.xuIndex`](../Zhebang/Geography.lean#L8) | [`Geography.separate`](../Zhebang/Geography.lean#L12) | 徐州城与六郡分开列项，不据此判断现实辖区是否重叠。 |
+| [州郡县城关混用](README.md#州郡县城关混用) | [`Geography.mixed`](../Zhebang/Geography.lean#L19) | [`Geography.xuzhouMixed`](../Zhebang/Geography.lean#L22) | 同一地名可有多种称法。检验徐州兼称城和关，不要求地名固定对应一种区划。 |
+| [各州板块持续漂移](README.md#各州板块持续漂移) | [`Geography.mobile`](../Zhebang/Geography.lean#L28) | [`Geography.notStationary`](../Zhebang/Geography.lean#L31) | 各州位置可持续变化，不设方向和速率。与重看第八期的传送门触发说分开。 |
+| [汉中十二郡囊括雍凉关中](README.md#汉中十二郡囊括雍凉关中) | [`Geography.Hanzhong`](../Zhebang/Geography.lean#L41) | [`Geography.hanReading`](../Zhebang/Geography.lean#L46) | 分别记录十二郡、囊括雍凉关中、与中原接壤三项说法，不补造郡名。 |
+| [全天下都在中原](README.md#全天下都在中原) | [`Geography.allPlains`](../Zhebang/Geography.lean#L52) | [`Geography.examples`](../Zhebang/Geography.lean#L54) | 按重看第七期的夸张说法，徐州、襄阳和江东都可以称作中原。 |
+| [武都是中立城池](README.md#武都是中立城池) | [`Geography.wuduCompatible`](../Zhebang/Geography.lean#L61) | [`Geography.neutralPossible`](../Zhebang/Geography.lean#L64) | 按折棒的解读，蜀军仍在攻城，魏军也接到攻城命令。中立与魏有两种解释均与这些条件相容。 |
+| [江东亡灵骑士越界修正](README.md#江东亡灵骑士越界修正) | [`Echoes.Rider`](../Zhebang/Echoes.lean#L17) | [`Echoes.noReturn`](../Zhebang/Echoes.lean#L23) | 限错位时间线留下的江东亡灵。越界后遭天意修正，抹杀状态持续。沿用已有模型。 |

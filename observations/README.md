@@ -1,6 +1,6 @@
 # 剧情观测库
 
-163 条观测 · 关联 88/88 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+179 条观测 · 关联 95/95 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -651,3 +651,55 @@
 [折棒原话](../theories/README.md#东海龙王袁术) · [`DragonKing.Laws`](../Zhebang/DragonKing.lean#L14)
 
 - [obs-029-59](scenes.md#obs-029-59)　陶谦说徐州乃四战之地，列举各方诸侯时说“东面的袁术”。
+
+### 徐州城加六郡
+
+[折棒原话](../theories/README.md#徐州城加六郡) · [`Geography.xuIndex`](../Zhebang/Geography.lean#L8)
+
+- [obs-040-365](scenes.md#obs-040-365)　台词把徐州之城与六郡之地并列。
+
+### 州郡县城关混用
+
+[折棒原话](../theories/README.md#州郡县城关混用) · [`Geography.mixed`](../Zhebang/Geography.lean#L19)
+
+- [obs-045-101](scenes.md#obs-045-101)　袁术问庐江城是否拿下，答话称庐江两郡四县五座城池已归主公。
+- [obs-057-369](scenes.md#obs-057-369)　台词将徐州城称为中原第一雄关。
+
+### 各州板块持续漂移
+
+[折棒原话](../theories/README.md#各州板块持续漂移) · [`Geography.mobile`](../Zhebang/Geography.lean#L28)
+
+- [obs-090-423](scenes.md#obs-090-423)　曹操谈向荆州用兵，称自己如挥师东进，刘景升会开城乞降。
+- [obs-098-198](scenes.md#obs-098-198)　台词称老母居于北方，冀州早就归于了北方。
+
+### 汉中十二郡囊括雍凉关中
+
+[折棒原话](../theories/README.md#汉中十二郡囊括雍凉关中) · [`Geography.Hanzhong`](../Zhebang/Geography.lean#L41)
+
+- [obs-207-131](scenes.md#obs-207-131)　军报称张鲁已降，汉中十二郡已归曹操。
+- [obs-210-470](scenes.md#obs-210-470)　台词称汉中一失，刘备便可居高临下出兵中原。
+- [obs-212-256](scenes.md#obs-212-256)　问刘备兵至何处，报先锋赵云、黄忠已渡过渭河之滨。
+- [obs-213-76](scenes.md#obs-213-76)　汉中战事中报马超从左翼杀至渭河。
+
+### 全天下都在中原
+
+[折棒原话](../theories/README.md#全天下都在中原) · [`Geography.allPlains`](../Zhebang/Geography.lean#L52)
+
+- [obs-057-369](scenes.md#obs-057-369)　台词将徐州城称为中原第一雄关。
+- [obs-215-104](scenes.md#obs-215-104)　军报称关羽攻下中原重镇襄阳。
+- [obs-242-337](scenes.md#obs-242-337)　台词称刘备大军直逼夷陵，那里是“我中原最后一道屏障”。
+- [obs-re07-58](scenes.md#obs-re07-58)　台词称中原十八镇诸侯加盟已占大半天下。
+
+### 武都是中立城池
+
+[折棒原话](../theories/README.md#武都是中立城池) · [`Geography.wuduCompatible`](../Zhebang/Geography.lean#L61)
+
+- [obs-270-458](scenes.md#obs-270-458)　司马懿命孙礼拿下武都，称攻不下武都城就不要回来。
+- [obs-271-97](scenes.md#obs-271-97)　探报称蜀军正在急攻县城。
+
+### 江东亡灵骑士越界修正
+
+[折棒原话](../theories/README.md#江东亡灵骑士越界修正) · [`Echoes.Rider`](../Zhebang/Echoes.lean#L17)
+
+- [obs-241-208](scenes.md#obs-241-208)　有人向老将军请命同上战场并为他驾车，折棒指明是程普出战。
+- [obs-242-110](scenes.md#obs-242-110)　据折棒描述，程普被一箭射飞。

@@ -274,3 +274,9 @@ open Zhebang
 #print axioms Ensemble.miFang
 #print axioms Ensemble.forgotten
 #print axioms DragonKing.reading
+#print axioms Geography.separate
+#print axioms Geography.xuzhouMixed
+#print axioms Geography.notStationary
+#print axioms Geography.hanReading
+#print axioms Geography.examples
+#print axioms Geography.neutralPossible

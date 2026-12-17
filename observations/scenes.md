@@ -90,6 +90,14 @@
 
 关联理论　[荀彧忠臣反贼横跳](README.md#荀彧忠臣反贼横跳)
 
+### obs-040-365
+
+[040 · 00:12:31](https://www.bilibili.com/video/BV1oUrLYSE3n/?t=751) · [双轨字幕 L365–367](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/040/context.tsv?plain=1#L365-L367) · 台词
+
+台词把徐州之城与六郡之地并列。
+
+关联理论　[徐州城加六郡](README.md#徐州城加六郡)
+
 ### obs-043-157
 
 [043 · 00:05:35](https://www.bilibili.com/video/BV1ujcGeyEr5/?t=335) · [双轨字幕 L157–160](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/043/context.tsv?plain=1#L157-L160) · 画面
@@ -121,6 +129,14 @@
 折棒回顾刘备回徐州后与吕布商定暂住小沛，随即列出东、西、南、北。这里是回顾，不能当成四次独立方位记录。
 
 关联理论　[小沛环徐州运动](README.md#小沛环徐州运动)
+
+### obs-045-101
+
+[045 · 00:03:25](https://www.bilibili.com/video/BV1h1w5exEST/?t=205) · [双轨字幕 L101–105](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/045/context.tsv?plain=1#L101-L105) · 台词
+
+袁术问庐江城是否拿下，答话称庐江两郡四县五座城池已归主公。
+
+关联理论　[州郡县城关混用](README.md#州郡县城关混用)
 
 ### obs-046-75
 
@@ -185,6 +201,14 @@
 下令弓箭手准备时，折棒在曹操一侧认出了孙乾，并注意到这身官服。
 
 关联理论　[孙乾跨阵营打工](README.md#孙乾跨阵营打工)
+
+### obs-057-369
+
+[057 · 00:15:02](https://www.bilibili.com/video/BV1tpNDeZEpY/?t=902) · [双轨字幕 L369–370](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/057/context.tsv?plain=1#L369-L370) · 台词
+
+台词将徐州城称为中原第一雄关。
+
+关联理论　[州郡县城关混用](README.md#州郡县城关混用) · [全天下都在中原](README.md#全天下都在中原)
 
 ### obs-059-406
 
@@ -338,6 +362,14 @@
 
 关联理论　[孙乾跨阵营打工](README.md#孙乾跨阵营打工)
 
+### obs-090-423
+
+[090 · 00:15:29](https://www.bilibili.com/video/BV1jNogYzEFd/?t=929) · [双轨字幕 L423–427](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/090/context.tsv?plain=1#L423-L427) · 台词
+
+曹操谈向荆州用兵，称自己如挥师东进，刘景升会开城乞降。
+
+关联理论　[各州板块持续漂移](README.md#各州板块持续漂移)
+
 ### obs-094-368
 
 [094 · 00:12:14](https://www.bilibili.com/video/BV1mjL3zNEkL/?t=734) · [双轨字幕 L368–373](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/094/context.tsv?plain=1#L368-L373) · 画面
@@ -361,6 +393,14 @@
 有人催刘备从偏门逃走，他却说一辈子总在逃命，问能不能不逃，随后说听天由命。
 
 关联理论　[天意与世界收束](README.md#天意与世界收束) · [刘备摆烂与曹操疯狂](README.md#刘备摆烂与曹操疯狂)
+
+### obs-098-198
+
+[098 · 00:06:43](https://www.bilibili.com/video/BV14hVjzVEit/?t=403) · [双轨字幕 L198–201](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/098/context.tsv?plain=1#L198-L201) · 台词
+
+台词称老母居于北方，冀州早就归于了北方。
+
+关联理论　[各州板块持续漂移](README.md#各州板块持续漂移)
 
 ### obs-108-46
 
@@ -730,6 +770,14 @@
 
 关联理论　[江东大都督的代价](README.md#江东大都督的代价) · [观测天意的代价](README.md#观测天意的代价)
 
+### obs-207-131
+
+[207 · 00:05:55](https://www.bilibili.com/video/BV1Ef29BvExh/?t=355) · [双轨字幕 L131–135](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/207/context.tsv?plain=1#L131-L135) · 台词
+
+军报称张鲁已降，汉中十二郡已归曹操。
+
+关联理论　[汉中十二郡囊括雍凉关中](README.md#汉中十二郡囊括雍凉关中)
+
 ### obs-208-7
 
 [208 · 00:00:04](https://www.bilibili.com/video/BV1U222B8Egs/?t=4) · [双轨字幕 L7–11](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/208/context.tsv?plain=1#L7-L11) · 转述
@@ -754,6 +802,14 @@
 
 关联理论　[荀彧忠臣反贼横跳](README.md#荀彧忠臣反贼横跳)
 
+### obs-210-470
+
+[210 · 00:19:03](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1143) · [双轨字幕 L470–474](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/210/context.tsv?plain=1#L470-L474) · 台词
+
+台词称汉中一失，刘备便可居高临下出兵中原。
+
+关联理论　[汉中十二郡囊括雍凉关中](README.md#汉中十二郡囊括雍凉关中)
+
 ### obs-210-503
 
 [210 · 00:20:18](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1218) · [双轨字幕 L503–508](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/210/context.tsv?plain=1#L503-L508) · 台词
@@ -769,6 +825,22 @@
 司马懿建议联合孙权攻荆襄、事后平分。折棒指出汉中之战尚未开打，曹营已经在考虑联吴。
 
 关联理论　[诸葛亮的人体炼成术](README.md#诸葛亮的人体炼成术)
+
+### obs-212-256
+
+[212 · 00:08:49](https://www.bilibili.com/video/BV1aWqvB5EcJ/?t=529) · [双轨字幕 L256–259](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/212/context.tsv?plain=1#L256-L259) · 台词
+
+问刘备兵至何处，报先锋赵云、黄忠已渡过渭河之滨。
+
+关联理论　[汉中十二郡囊括雍凉关中](README.md#汉中十二郡囊括雍凉关中)
+
+### obs-213-76
+
+[213 · 00:02:28](https://www.bilibili.com/video/BV1y2qDBCEVC/?t=148) · [双轨字幕 L76–76](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/213/context.tsv?plain=1#L76-L76) · 台词
+
+汉中战事中报马超从左翼杀至渭河。
+
+关联理论　[汉中十二郡囊括雍凉关中](README.md#汉中十二郡囊括雍凉关中)
 
 ### obs-213-157
 
@@ -793,6 +865,14 @@
 关平、廖化奉命为先锋，折棒称这是唐小虎第二次演有名有姓的将领，没有在此句点明是哪一位。
 
 关联理论　[唐小虎转正与兼职](README.md#唐小虎转正与兼职)
+
+### obs-215-104
+
+[215 · 00:03:04](https://www.bilibili.com/video/BV1SyBbBbESV/?t=184) · [双轨字幕 L104–106](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/215/context.tsv?plain=1#L104-L106) · 台词
+
+军报称关羽攻下中原重镇襄阳。
+
+关联理论　[全天下都在中原](README.md#全天下都在中原)
 
 ### obs-218-224
 
@@ -905,6 +985,30 @@
 张昭说上降表则东吴必胜，理由是刘备称帝后三足鼎立，缺一足天下必然崩塌。
 
 关联理论　[三足支撑世界](README.md#三足支撑世界)
+
+### obs-241-208
+
+[241 · 00:08:44](https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=524) · [双轨字幕 L208–211](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/241/context.tsv?plain=1#L208-L211) · 台词
+
+有人向老将军请命同上战场并为他驾车，折棒指明是程普出战。
+
+关联理论　[江东亡灵骑士越界修正](README.md#江东亡灵骑士越界修正)
+
+### obs-242-110
+
+[242 · 00:04:05](https://www.bilibili.com/video/BV1FsZEBwEJf/?t=245) · [双轨字幕 L110–112](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/242/context.tsv?plain=1#L110-L112) · 画面
+
+据折棒描述，程普被一箭射飞。
+
+关联理论　[江东亡灵骑士越界修正](README.md#江东亡灵骑士越界修正)
+
+### obs-242-337
+
+[242 · 00:15:21](https://www.bilibili.com/video/BV1FsZEBwEJf/?t=921) · [双轨字幕 L337–338](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/242/context.tsv?plain=1#L337-L338) · 台词
+
+台词称刘备大军直逼夷陵，那里是“我中原最后一道屏障”。
+
+关联理论　[全天下都在中原](README.md#全天下都在中原)
 
 ### obs-247-290
 
@@ -1041,6 +1145,22 @@
 蜀军诈降胜过曹真，又撤进汉中埋伏追兵，诸葛亮另拨五万兵取陈仓。
 
 关联理论　[汉中禁魔领域](README.md#汉中禁魔领域) · [汉中胜负规则](README.md#汉中胜负规则)
+
+### obs-270-458
+
+[270 · 00:15:54](https://www.bilibili.com/video/BV14nQMBaEta/?t=954) · [双轨字幕 L458–469](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/270/context.tsv?plain=1#L458-L469) · 台词
+
+司马懿命孙礼拿下武都，称攻不下武都城就不要回来。
+
+关联理论　[武都是中立城池](README.md#武都是中立城池)
+
+### obs-271-97
+
+[271 · 00:03:30](https://www.bilibili.com/video/BV18eQ8BAEyF/?t=210) · [双轨字幕 L97–100](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/271/context.tsv?plain=1#L97-L100) · 台词
+
+探报称蜀军正在急攻县城。
+
+关联理论　[武都是中立城池](README.md#武都是中立城池)
 
 ### obs-272-35
 
@@ -1249,6 +1369,14 @@
 陈宫谈起曹操一向轻狂傲慢，折棒觉得口气像是早已熟识曹操。
 
 关联理论　[轮回记忆碎片](README.md#轮回记忆碎片)
+
+### obs-re07-58
+
+[re07 · 00:01:35](https://www.bilibili.com/video/BV1YjEp6vEEG/?t=95) · [双轨字幕 L58–62](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/re07/context.tsv?plain=1#L58-L62) · 台词
+
+台词称中原十八镇诸侯加盟已占大半天下。
+
+关联理论　[全天下都在中原](README.md#全天下都在中原)
 
 ### obs-re07-331
 
