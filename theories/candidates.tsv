@@ -313,6 +313,7 @@
 036	00:00:28,000			落到哪个地步？	诶，我发现新三国这帮人真有意思	不但都是白眼狼	https://www.bilibili.com/video/BV1qT6aYfEio/?t=28
 036	00:03:14,600	Scenes		这什么破转场啊	怎么零帧起手啊	前一个镜头	https://www.bilibili.com/video/BV1qT6aYfEio/?t=194
 036	00:03:52,800	Scenes		所以要么就是汉献帝花了两年时间长成了这样	要么就是刚才那个零帧起手的转场	又转过去五六年	https://www.bilibili.com/video/BV1qT6aYfEio/?t=232
+036	00:07:06,200		mangRoute	这智商也写得太低了点儿吧	从长安到洛阳必须经过芒砀山一带	你逗我玩儿呢	https://www.bilibili.com/video/BV1qT6aYfEio/?t=426
 036	00:07:54,400	Regions		还不如担心一下从长安到洛阳	要经过那些刷新的中立伏兵呢	我算是看出来了	https://www.bilibili.com/video/BV1qT6aYfEio/?t=474
 036	00:08:23,400	Conversion		当然，这些年呢	网上是越来越把荀彧吹成大汉忠臣	但咱们之前讲神荀彧的时候就说过	https://www.bilibili.com/video/BV1qT6aYfEio/?t=503
 036	00:08:37,600	Conversion		你说在新三国里面吧	要是单纯把荀彧塑造成反贼也就罢了	最厉害的是他能塑造的又忠又奸	https://www.bilibili.com/video/BV1qT6aYfEio/?t=517
@@ -322,7 +323,9 @@
 037	00:00:49,600			一天一夜走了500多里	我发现新三国是人均一个神速	一天一夜就能奔袭500里	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=49
 037	00:00:56,600	Pace		三国时期最快的奔袭记录	我没记错的话应该是日行300里	这记录的创造者是曹纯的虎豹骑	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=56
 037	00:02:04,400	Pace		还能在冀州探完消息之后追上你们回信	日行千里呗	袁绍离芒砀山如此之近	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=124
+037	00:02:30,400		mangBetween	便按照新三国的说法	这个芒砀山在长安到洛阳之间	那袁绍离芒砀山的距离	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=150
 037	00:03:21,400		loyal	天子非我莫属	这种一时失言被大汉忠臣荀彧察觉到	于是曹操意识到了自己的错误，立刻改口	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=201
+037	00:04:20,400		mangWest	即便按照新三国的描述	那芒砀山他不也在洛阳西边吗	曹操从兖州出发	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=260
 037	00:09:07,000	Assembly		他们要来，不应该从城西来吗？	前一段刚说这天子下诏念各路诸侯救驾	那救驾的兵该从哪儿来呀	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=547
 037	00:16:20,200	Casting		好家伙，新三国里面曹仁真是什么都干呐	还兼职大厨，熬汤这种事儿也得他亲自去	话说你们都一天奔袭600里了	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=980
 038	00:00:03,400	Scenes		我是折棒	上回说到，曹操率领异次元骑兵奔袭千里	终于成功在洛阳捕获了天子	https://www.bilibili.com/video/BV16F6rYxEMW/?t=3
@@ -705,7 +708,11 @@
 072	00:04:08,400	Network		总不能说，几个时辰的时间	曹操就从徐州瞬移回了许昌吧	再说打下徐州之后	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=248
 072	00:04:41,000	Network		但是等到刘备劫营的时候	他瞬移到了营外	我们当时推理，应该是有人叫醒了他	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=281
 072	00:05:29,400	World		编剧你要不要自己看看你写的都什么玩意儿	然后小沛这个徐州屏障这会儿又突然出现了	运转到近徐点了是吧	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=329
-072	00:09:47,400	Network		也不知道刘备和张飞怎么才能被围困在芒砀山上	是这俩 瞬移过去了	还是曹操使用了什么搬山秘术	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=587
+072	00:09:33,600		westAgain	所以说新三国的芒砀山	它在洛阳的西边	原本徐州那个芒砀山已经不存在了	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=573
+072	00:09:38,200		trueMountain	原本徐州那个芒砀山已经不存在了	新三里面这个是真•芒砀山	这真 •芒砀山，离徐州也得有个止千里	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=578
+072	00:09:47,400	Network	mangJump	也不知道刘备和张飞怎么才能被围困在芒砀山上	是这俩 瞬移过去了	还是曹操使用了什么搬山秘术	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=587
+072	00:09:49,400		mangSpell	是这俩 瞬移过去了	还是曹操使用了什么搬山秘术	把芒砀山搬过来了	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=589
+072	00:09:51,800		mangCarry	还是曹操使用了什么搬山秘术	把芒砀山搬过来了	另外，如果按照原著设定呢	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=591
 072	00:10:00,000	Discoveries		是让刘备手下的投降之兵进入下邳	伪装成败兵，把关羽引出城	新三里没明说，但应该也是这个设定	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=600
 072	00:10:02,600			伪装成败兵，把关羽引出城	新三里没明说，但应该也是这个设定	因为刘备肯定没有跟张飞被围困在一起嘛	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=602
 072	00:10:39,800	Network		其次，就算这是事实	那也证明曾操确实能让自己的大军瞬移回许昌	应该是一键回城功能	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=639
@@ -715,6 +722,9 @@
 072	00:18:41,400	Discoveries,Providence		新三国里面无比强调这个同年同息同日死	已经是灵魂锁链的级别了	原著第一罪的重点在于	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=1121
 072	00:19:31,000	Discoveries		另外，什么叫关羽一死	•只怕没火能管得住那些骄兵悍将	咋的，关羽死了	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=1171
 072	00:19:49,000	Discoveries		任由将士撒野	那这应该叫没人管那些骄兵悍将	而不叫没人管得住吧	https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=1189
+073	00:00:15,000		caoMoves	一路迷路到了徐州，最后不战自退	与此同时，曹操施展搬山秘术	把原本位于长安和洛阳之间的芒砀山	https://www.bilibili.com/video/BV1JnQWYMECs/?t=15
+073	00:00:17,600		oldMountain	与此同时，曹操施展搬山秘术	把原本位于长安和洛阳之间的芒砀山	从千里之外挪移到了徐州	https://www.bilibili.com/video/BV1JnQWYMECs/?t=17
+073	00:00:20,600		toXuzhou	把原本位于长安和洛阳之间的芒砀山	从千里之外挪移到了徐州	关羽全军出击，被困于芒砀山之上	https://www.bilibili.com/video/BV1JnQWYMECs/?t=20
 073	00:06:18,000	Signals		确实是值得纪念一下	话说这曹操整的还挺有仪式感	这一副关羽现成的样子	https://www.bilibili.com/video/BV1JnQWYMECs/?t=378
 073	00:15:27,000	Fate		拿琴谱当聘礼	你孙策不是江东之主吗	难道没钱出正常聘礼？	https://www.bilibili.com/video/BV1JnQWYMECs/?t=927
 073	00:19:37,000	Fate		那关羽自然就知道	你发世界公告不是只能引发其他人的不满吗	别人看到你开盒子开个66也得骂声狗托呢	https://www.bilibili.com/video/BV1JnQWYMECs/?t=1177

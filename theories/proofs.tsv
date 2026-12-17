@@ -156,6 +156,8 @@ Geography.neutralPossible	Geography.lean	64
 Locations.moves	Locations.lean	12
 Locations.faster	Locations.lean	20
 Locations.notGuaranteed	Locations.lean	28
+Mangdang.westOfLuoyang	Mangdang.lean	14
+Mangdang.changed	Mangdang.lean	24
 Narrative.notOnDuty	Narrative.lean	8
 Narrative.noDecoder	Narrative.lean	13
 Narrative.incompatible	Narrative.lean	22

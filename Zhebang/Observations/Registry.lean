@@ -17,6 +17,7 @@ import Zhebang.Fate
 import Zhebang.Fields
 import Zhebang.Geography
 import Zhebang.Locations
+import Zhebang.Mangdang
 import Zhebang.Narrative
 import Zhebang.Network
 import Zhebang.Pace
@@ -750,6 +751,23 @@ def theory_Network_groupSpawn : Theory :=
     ⟨⟨"191", 215, 215, "00:07:17,200", "https://www.bilibili.com/video/BV13s1nBdEgJ/?t=437"⟩, "所以小小的卡一个 bug"⟩,
     ⟨⟨"191", 216, 216, "00:07:19,200", "https://www.bilibili.com/video/BV13s1nBdEgJ/?t=439"⟩, "就可以在这儿把己方很多人都当成窃听角色刷新"⟩]⟩
 
+def theory_Mangdang_westOfLuoyang : Theory :=
+  ⟨"芒砀山在长安与洛阳之间", ``Zhebang.Mangdang.between, ``Zhebang.Mangdang.westOfLuoyang,
+   [⟨⟨"036", 223, 223, "00:07:06,200", "https://www.bilibili.com/video/BV1qT6aYfEio/?t=426"⟩, "从长安到洛阳必须经过芒砀山一带"⟩,
+    ⟨⟨"037", 85, 85, "00:02:30,400", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=150"⟩, "这个芒砀山在长安到洛阳之间"⟩,
+    ⟨⟨"037", 139, 139, "00:04:20,400", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=260"⟩, "那芒砀山他不也在洛阳西边吗"⟩,
+    ⟨⟨"072", 268, 268, "00:09:33,600", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=573"⟩, "它在洛阳的西边"⟩,
+    ⟨⟨"072", 270, 270, "00:09:38,200", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=578"⟩, "新三里面这个是真•芒砀山"⟩]⟩
+
+def theory_Mangdang_changed : Theory :=
+  ⟨"曹操搬山秘术", ``Zhebang.Mangdang.Relocation, ``Zhebang.Mangdang.changed,
+   [⟨⟨"072", 273, 273, "00:09:47,400", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=587"⟩, "是这俩 瞬移过去了"⟩,
+    ⟨⟨"072", 274, 274, "00:09:49,400", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=589"⟩, "还是曹操使用了什么搬山秘术"⟩,
+    ⟨⟨"072", 275, 275, "00:09:51,800", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=591"⟩, "把芒砀山搬过来了"⟩,
+    ⟨⟨"073", 17, 17, "00:00:15,000", "https://www.bilibili.com/video/BV1JnQWYMECs/?t=15"⟩, "与此同时，曹操施展搬山秘术"⟩,
+    ⟨⟨"073", 19, 19, "00:00:17,600", "https://www.bilibili.com/video/BV1JnQWYMECs/?t=17"⟩, "把原本位于长安和洛阳之间的芒砀山"⟩,
+    ⟨⟨"073", 22, 22, "00:00:20,600", "https://www.bilibili.com/video/BV1JnQWYMECs/?t=20"⟩, "从千里之外挪移到了徐州"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -865,7 +883,9 @@ def allTheories : List Theory := [
   theory_Locations_moves,
   theory_Locations_faster,
   theory_Locations_notGuaranteed,
-  theory_Network_groupSpawn]
+  theory_Network_groupSpawn,
+  theory_Mangdang_westOfLuoyang,
+  theory_Mangdang_changed]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -2330,6 +2350,41 @@ def obs_079_95 : Observation :=
    [],
    [theory_Locations_notGuaranteed]⟩
 
+def obs_036_220 : Observation :=
+  ⟨"obs-036-220", ⟨"036", 220, 222, "00:07:00,800", "https://www.bilibili.com/video/BV1qT6aYfEio/?t=420"⟩, .dialogue,
+   "荀彧说从长安到洛阳必须经过芒砀山一带。",
+   ⟨.dialogue, .geography ⟨"长安至洛阳的路线", "台词称必须经过", "芒砀山一带", none, none⟩⟩,
+   [],
+   [theory_Mangdang_westOfLuoyang]⟩
+
+def obs_037_77 : Observation :=
+  ⟨"obs-037-77", ⟨"037", 77, 78, "00:02:15,800", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=135"⟩, .dialogue,
+   "台词称袁绍离芒砀山很近，折棒据此重新讨论山的位置。",
+   ⟨.dialogue, .geography ⟨"袁绍", "台词称很近", "芒砀山", none, none⟩⟩,
+   [],
+   [theory_Mangdang_westOfLuoyang]⟩
+
+def obs_072_249 : Observation :=
+  ⟨"obs-072-249", ⟨"072", 249, 253, "00:08:57,200", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=537"⟩, .dialogue,
+   "来人向关羽报称刘备与张飞被围在芒砀山，未核实军报真假。",
+   ⟨.dialogue, .geography ⟨"刘备、张飞", "军报称被围于", "芒砀山", none, none⟩⟩,
+   [],
+   [theory_Mangdang_changed]⟩
+
+def obs_072_263 : Observation :=
+  ⟨"obs-072-263", ⟨"072", 263, 265, "00:09:23,000", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=563"⟩, .dialogue,
+   "折棒回放从长安到洛阳必须经过芒砀山的台词。",
+   ⟨.dialogue, .geography ⟨"长安至洛阳的路线", "回放称必经", "芒砀山一带", none, none⟩⟩,
+   [],
+   [theory_Mangdang_westOfLuoyang, theory_Mangdang_changed]⟩
+
+def obs_072_311 : Observation :=
+  ⟨"obs-072-311", ⟨"072", 311, 314, "00:10:57,400", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=657"⟩, .dialogue,
+   "关羽急于出城救援，说芒砀山距此三十多里，眨眼便到。",
+   ⟨.dialogue, .geography ⟨"芒砀山", "台词称距三十多里", "关羽说话处", none, some ⟨.over, 30⟩⟩⟩,
+   [],
+   [theory_Mangdang_changed]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -2536,6 +2591,11 @@ def all : List Observation := [
   obs_067_181,
   obs_re07_48,
   obs_151_163,
-  obs_079_95]
+  obs_079_95,
+  obs_036_220,
+  obs_037_77,
+  obs_072_249,
+  obs_072_263,
+  obs_072_311]
 
 end Zhebang.Observations

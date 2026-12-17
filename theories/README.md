@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 114 条说法 · 372 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 116 条说法 · 383 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -367,6 +367,27 @@
 - [191 · 07:14](https://www.bilibili.com/video/BV13s1nBdEgJ/?t=434)　因为新三国国道本身就是传送点
 - [191 · 07:17](https://www.bilibili.com/video/BV13s1nBdEgJ/?t=437)　所以小小的卡一个 bug
 - [191 · 07:19](https://www.bilibili.com/video/BV13s1nBdEgJ/?t=439)　就可以在这儿把己方很多人都当成窃听角色刷新
+
+### 芒砀山在长安与洛阳之间
+
+[关联剧情观测](../observations/README.md#芒砀山在长安与洛阳之间)
+
+- [036 · 07:06](https://www.bilibili.com/video/BV1qT6aYfEio/?t=426)　从长安到洛阳必须经过芒砀山一带
+- [037 · 02:30](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=150)　这个芒砀山在长安到洛阳之间
+- [037 · 04:20](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=260)　那芒砀山他不也在洛阳西边吗
+- [072 · 09:33](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=573)　它在洛阳的西边
+- [072 · 09:38](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=578)　新三里面这个是真•芒砀山
+
+### 曹操搬山秘术
+
+[关联剧情观测](../observations/README.md#曹操搬山秘术)
+
+- [072 · 09:47](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=587)　是这俩 瞬移过去了
+- [072 · 09:49](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=589)　还是曹操使用了什么搬山秘术
+- [072 · 09:51](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=591)　把芒砀山搬过来了
+- [073 · 00:15](https://www.bilibili.com/video/BV1JnQWYMECs/?t=15)　与此同时，曹操施展搬山秘术
+- [073 · 00:17](https://www.bilibili.com/video/BV1JnQWYMECs/?t=17)　把原本位于长安和洛阳之间的芒砀山
+- [073 · 00:20](https://www.bilibili.com/video/BV1JnQWYMECs/?t=20)　从千里之外挪移到了徐州
 
 ## 曹氏兵法与胜负
 

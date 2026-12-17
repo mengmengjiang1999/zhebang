@@ -294,3 +294,5 @@ open Zhebang
 #print axioms Locations.moves
 #print axioms Locations.faster
 #print axioms Locations.notGuaranteed
+#print axioms Mangdang.westOfLuoyang
+#print axioms Mangdang.changed

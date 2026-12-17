@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-114 条原理论 · 372 条蓝字摘录
+116 条原理论 · 383 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -154,3 +154,5 @@
 | [长沙高速时区](README.md#长沙高速时区) | [`Locations.changsha`](../Zhebang/Locations.lean#L18) | [`Locations.faster`](../Zhebang/Locations.lean#L20) | 对照报功的十九天与折棒数的两天，不断言从受命和从抵达开始计时是同一起点。 |
 | [长安洛阳道随机刷新中立伏兵](README.md#长安洛阳道随机刷新中立伏兵) | [`Locations.ambush`](../Zhebang/Locations.lean#L26) | [`Locations.notGuaranteed`](../Zhebang/Locations.lean#L28) | 仅针对折棒所说的长安至洛阳路段，将随机刷新弱读为可出现也可不出现。 |
 | [国道传送点批量刷新窃听角色](README.md#国道传送点批量刷新窃听角色) | [`Network.Multiplicity`](../Zhebang/Network.lean#L50) | [`Network.groupSpawn`](../Zhebang/Network.lean#L53) | 沿用多人刷新模型，二人谈话可以同时刷新多个角色，不断言每条道路都有这种效果。 |
+| [芒砀山在长安与洛阳之间](README.md#芒砀山在长安与洛阳之间) | [`Mangdang.between`](../Zhebang/Mangdang.lean#L11) | [`Mangdang.westOfLuoyang`](../Zhebang/Mangdang.lean#L14) | 取折棒按新三叙述给出的东西次序，长安、芒砀山、洛阳依次向东。仅凭必经台词不能确定方位。 |
+| [曹操搬山秘术](README.md#曹操搬山秘术) | [`Mangdang.Relocation`](../Zhebang/Mangdang.lean#L19) | [`Mangdang.changed`](../Zhebang/Mangdang.lean#L24) | 第 072 期并列刘张瞬移与曹操搬山，第 073 期沿用搬山说。按该解释，原在长安和洛阳之间的芒砀山被移到徐州。 |

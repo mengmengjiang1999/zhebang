@@ -74,6 +74,14 @@
 
 关联理论　[马的光合作用](README.md#马的光合作用)
 
+### obs-036-220
+
+[036 · 00:07:00](https://www.bilibili.com/video/BV1qT6aYfEio/?t=420) · [双轨字幕 L220–222](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/036/context.tsv?plain=1#L220-L222) · 台词
+
+荀彧说从长安到洛阳必须经过芒砀山一带。
+
+关联理论　[芒砀山在长安与洛阳之间](README.md#芒砀山在长安与洛阳之间)
+
 ### obs-037-7
 
 [037 · 00:00:03](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=3) · [双轨字幕 L7–11](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/037/context.tsv?plain=1#L7-L11) · 台词
@@ -89,6 +97,14 @@
 登上芒砀山时有人报出一天一夜走了五百多里。是否普通部队另见第 108 期回顾。
 
 关联理论　[曹操普通部队日行五百里](README.md#曹操普通部队日行五百里)
+
+### obs-037-77
+
+[037 · 00:02:15](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=135) · [双轨字幕 L77–78](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/037/context.tsv?plain=1#L77-L78) · 台词
+
+台词称袁绍离芒砀山很近，折棒据此重新讨论山的位置。
+
+关联理论　[芒砀山在长安与洛阳之间](README.md#芒砀山在长安与洛阳之间)
 
 ### obs-037-101
 
@@ -313,6 +329,30 @@
 曹军说必须把刘备引出城才能消灭他。
 
 关联理论　[刘备徐州城内无敌](README.md#刘备徐州城内无敌)
+
+### obs-072-249
+
+[072 · 00:08:57](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=537) · [双轨字幕 L249–253](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/072/context.tsv?plain=1#L249-L253) · 台词
+
+来人向关羽报称刘备与张飞被围在芒砀山，未核实军报真假。
+
+关联理论　[曹操搬山秘术](README.md#曹操搬山秘术)
+
+### obs-072-263
+
+[072 · 00:09:23](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=563) · [双轨字幕 L263–265](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/072/context.tsv?plain=1#L263-L265) · 台词
+
+折棒回放从长安到洛阳必须经过芒砀山的台词。
+
+关联理论　[芒砀山在长安与洛阳之间](README.md#芒砀山在长安与洛阳之间) · [曹操搬山秘术](README.md#曹操搬山秘术)
+
+### obs-072-311
+
+[072 · 00:10:57](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=657) · [双轨字幕 L311–314](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/072/context.tsv?plain=1#L311-L314) · 台词
+
+关羽急于出城救援，说芒砀山距此三十多里，眨眼便到。
+
+关联理论　[曹操搬山秘术](README.md#曹操搬山秘术)
 
 ### obs-072-464
 

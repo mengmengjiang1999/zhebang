@@ -1,6 +1,6 @@
 # 剧情观测库
 
-206 条观测 · 关联 114/114 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+211 条观测 · 关联 116/116 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -827,3 +827,19 @@
 [折棒原话](../theories/README.md#国道传送点批量刷新窃听角色) · [`Network.Multiplicity`](../Zhebang/Network.lean#L50)
 
 - [obs-191-202](scenes.md#obs-191-202)　张松在路上提到刘备，庞统等人突然出现在谈话现场。
+
+### 芒砀山在长安与洛阳之间
+
+[折棒原话](../theories/README.md#芒砀山在长安与洛阳之间) · [`Mangdang.between`](../Zhebang/Mangdang.lean#L11)
+
+- [obs-036-220](scenes.md#obs-036-220)　荀彧说从长安到洛阳必须经过芒砀山一带。
+- [obs-037-77](scenes.md#obs-037-77)　台词称袁绍离芒砀山很近，折棒据此重新讨论山的位置。
+- [obs-072-263](scenes.md#obs-072-263)　折棒回放从长安到洛阳必须经过芒砀山的台词。
+
+### 曹操搬山秘术
+
+[折棒原话](../theories/README.md#曹操搬山秘术) · [`Mangdang.Relocation`](../Zhebang/Mangdang.lean#L19)
+
+- [obs-072-249](scenes.md#obs-072-249)　来人向关羽报称刘备与张飞被围在芒砀山，未核实军报真假。
+- [obs-072-263](scenes.md#obs-072-263)　折棒回放从长安到洛阳必须经过芒砀山的台词。
+- [obs-072-311](scenes.md#obs-072-311)　关羽急于出城救援，说芒砀山距此三十多里，眨眼便到。
