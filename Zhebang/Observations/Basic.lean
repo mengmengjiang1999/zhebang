@@ -116,10 +116,16 @@ structure Source where
   videoUrl : String
   deriving Repr
 
+structure Citation where
+  source : Source
+  text : String
+  deriving Repr
+
 structure Theory where
   title : String
   model : Lean.Name
   representative : Lean.Name
+  citations : List Citation
   deriving Repr
 
 structure Record where

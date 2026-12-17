@@ -1,12 +1,12 @@
 # 剧情观测库
 
-162 条观测 · 关联 87/87 条原理论 · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+162 条观测 · 关联 87/87 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
 「台词」记录白字中的说法，人物可能误判。「画面」据折棒描述的镜头整理，未逐帧核验。「转述」依据蓝字回顾，可能跨期。观测均为整理者摘述，原文以双轨字幕和视频为准。
 
-逐行反查表包含选段的完整上下文，邻近台词不一定支持该理论。按期号和字幕行定位，用观测编号在场景页搜索。维护时修改 events.tsv，行号包含表头。运行 python3 scripts/observations.py 和 python3 scripts/originals.py 刷新索引，追加 --check 可检查一致性。更新字幕子模块时须复核行号。
+逐行反查表包含选段的完整上下文，邻近台词不一定支持该理论。按期号和字幕行定位，用观测编号在场景页搜索。维护时修改 events.tsv，行号包含表头。运行 python3 scripts/observations.py 和 python3 scripts/originals.py 刷新索引，追加 --check 可检查一致性。更新字幕子模块时须复核行号。用 details.tsv 维护细项，最后运行 python3 scripts/observation_models.py。
 
 ## 时空与地理
 

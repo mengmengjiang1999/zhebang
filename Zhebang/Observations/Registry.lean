@@ -30,93 +30,529 @@ import Zhebang.World
 
 namespace Zhebang.Observations
 
-def theory_Atlas_visits : Theory := ⟨"小沛环徐州运动", ``Zhebang.World.Laws, ``Zhebang.Atlas.visits⟩
-def theory_Atlas_changing : Theory := ⟨"时间流速不同", ``Zhebang.Atlas.Periods, ``Zhebang.Atlas.changing⟩
-def theory_Atlas_driftApart : Theory := ⟨"隔江两岸的时间流速", ``Zhebang.Atlas.Shores, ``Zhebang.Atlas.driftApart⟩
-def theory_Atlas_directed : Theory := ⟨"新三国道与传送门", ``Zhebang.Atlas.Roads, ``Zhebang.Atlas.directed⟩
-def theory_Atlas_sharedLead : Theory := ⟨"西凉的传送门技术", ``Zhebang.Atlas.Leads, ``Zhebang.Atlas.sharedLead⟩
-def theory_Atlas_jingChoices : Theory := ⟨"荆州核心传送门", ``Zhebang.Network.Charter, ``Zhebang.Atlas.jingChoices⟩
-def theory_Network_twoCities : Theory := ⟨"街亭传送枢纽", ``Zhebang.Network.Reach, ``Zhebang.Network.twoCities⟩
-def theory_SpaceTime_fixedExcludesBusy : Theory := ⟨"传送门与板块漂移", ``Zhebang.SpaceTime.Drift, ``Zhebang.SpaceTime.fixedExcludesBusy⟩
-def theory_Readings_clusterWithoutShortcut : Theory := ⟨"祁山、五丈原、陈仓贴在一起", ``Zhebang.Readings.Cluster, ``Zhebang.Readings.clusterWithoutShortcut⟩
-def theory_SpaceTime_weiCycle : Theory := ⟨"渭水特殊领域", ``Zhebang.SpaceTime.Wei, ``Zhebang.SpaceTime.weiCycle⟩
-def theory_Atlas_otherBranch : Theory := ⟨"长乐宫连锁酒店", ``Zhebang.Atlas.InCapital, ``Zhebang.Atlas.otherBranch⟩
-def theory_Atlas_confirm : Theory := ⟨"香炉定律", ``Zhebang.Atlas.candidate, ``Zhebang.Atlas.confirm⟩
-def theory_Atlas_sameCamp : Theory := ⟨"随身携带的制式大营", ``Zhebang.Atlas.pitch, ``Zhebang.Atlas.sameCamp⟩
-def theory_Atlas_boatVariants : Theory := ⟨"异次元空间船", ``Zhebang.Atlas.liuVoyage, ``Zhebang.Atlas.boatVariants⟩
-def theory_Atlas_pocketShield : Theory := ⟨"异次元空间与不可选中", ``Zhebang.Scenes.selectable, ``Zhebang.Atlas.pocketShield⟩
-def theory_Doctrine_matchesElo : Theory := ⟨"曹氏十六字兵法（ELO机制）", ``Zhebang.Doctrine.Sixteen, ``Zhebang.Doctrine.matchesElo⟩
-def theory_Readings_sameRebound : Theory := ⟨"哀兵的伤亡人数判定", ``Zhebang.Readings.CountOnly, ``Zhebang.Readings.sameRebound⟩
-def theory_Doctrine_sizeIndependent : Theory := ⟨"曹操的垫子战术", ``Zhebang.Doctrine.Cushion, ``Zhebang.Doctrine.sizeIndependent⟩
-def theory_Doctrine_deferred : Theory := ⟨"陆逊延迟结算哀兵", ``Zhebang.Doctrine.release, ``Zhebang.Doctrine.deferred⟩
-def theory_Doctrine_cancelled : Theory := ⟨"汉中禁魔领域", ``Zhebang.Doctrine.homeSelectable, ``Zhebang.Doctrine.cancelled⟩
-def theory_Doctrine_preserved : Theory := ⟨"汉中胜负规则", ``Zhebang.Regions.Hanzhong, ``Zhebang.Doctrine.preserved⟩
-def theory_Doctrine_differentLimits : Theory := ⟨"事不过三", ``Zhebang.Doctrine.dayOrAttempt, ``Zhebang.Doctrine.differentLimits⟩
-def theory_Settlement_linked : Theory := ⟨"中军大寨与败阵判定", ``Zhebang.Settlement.Judge, ``Zhebang.Settlement.linked⟩
-def theory_Pace_rates : Theory := ⟨"日行三百里与荆州加成", ``Zhebang.Pace.baseline, ``Zhebang.Pace.rates⟩
-def theory_Pace_beyondJing : Theory := ⟨"曹操普通部队日行五百里", ``Zhebang.Pace.caoOrdinary, ``Zhebang.Pace.beyondJing⟩
-def theory_Pace_nightRange : Theory := ⟨"星夜赶路加成", ``Zhebang.Pace.baseline, ``Zhebang.Pace.nightRange⟩
-def theory_Narrative_distinction : Theory := ⟨"星夜不能处决", ``Zhebang.Narrative.Night, ``Zhebang.Narrative.distinction⟩
-def theory_Doctrine_fixedFrame : Theory := ⟨"伏兵无视距离", ``Zhebang.Doctrine.sceneChange, ``Zhebang.Doctrine.fixedFrame⟩
-def theory_Claims_highOnly : Theory := ⟨"野生中立伏兵不下山", ``Zhebang.Claims.Wild, ``Zhebang.Claims.highOnly⟩
-def theory_Doctrine_neitherAlone : Theory := ⟨"荆益连携与无尽资源", ``Zhebang.Discoveries.Geography, ``Zhebang.Doctrine.neitherAlone⟩
-def theory_Conversion_unlimited : Theory := ⟨"诸葛亮的人体炼成术", ``Zhebang.Conversion.CanMake, ``Zhebang.Conversion.unlimited⟩
-def theory_Regions_suppression : Theory := ⟨"陆逊的火无敌光环", ``Zhebang.Regions.Fire, ``Zhebang.Regions.suppression⟩
-def theory_Claims_singleCity : Theory := ⟨"长安洛阳联动", ``Zhebang.Claims.Twin, ``Zhebang.Claims.singleCity⟩
-def theory_Ensemble_possibleForAll : Theory := ⟨"人均分身术", ``Zhebang.Ensemble.CanSplit, ``Zhebang.Ensemble.possibleForAll⟩
-def theory_Ensemble_yuanEditions : Theory := ⟨"标袁绍和界袁绍", ``Zhebang.Ensemble.edition, ``Zhebang.Ensemble.yuanEditions⟩
-def theory_Ensemble_outOfRange : Theory := ⟨"孙坚的降智光环", ``Zhebang.Ensemble.SunField, ``Zhebang.Ensemble.outOfRange⟩
-def theory_Ensemble_diao : Theory := ⟨"貂蝉瞬移", ``Zhebang.Ensemble.Jump, ``Zhebang.Ensemble.diao⟩
-def theory_Ensemble_xun : Theory := ⟨"荀彧忠臣反贼横跳", ``Zhebang.Cast.replay, ``Zhebang.Ensemble.xun⟩
-def theory_Claims_lastWord : Theory := ⟨"袁绍采纳最后一个意见", ``Zhebang.Claims.yuan, ``Zhebang.Claims.lastWord⟩
-def theory_Ensemble_miFang : Theory := ⟨"糜芳自动跟随", ``Zhebang.Claims.Follow, ``Zhebang.Ensemble.miFang⟩
-def theory_Ensemble_workRecord : Theory := ⟨"孙乾跨阵营打工", ``Zhebang.Casting.credits, ``Zhebang.Ensemble.workRecord⟩
-def theory_Casting_tangCareer : Theory := ⟨"唐小虎转正与兼职", ``Zhebang.Casting.tangLater, ``Zhebang.Casting.tangCareer⟩
-def theory_Ensemble_reunion : Theory := ⟨"文关羽孙乾、武关羽周仓", ``Zhebang.ThreeGuan.Law, ``Zhebang.Ensemble.reunion⟩
-def theory_Ensemble_guest : Theory := ⟨"关羽的其他化身", ``Zhebang.Ensemble.Other, ``Zhebang.Ensemble.guest⟩
-def theory_Ensemble_substitutes : Theory := ⟨"孙乾周仓替关羽折寿", ``Zhebang.ThreeGuan.cost, ``Zhebang.Ensemble.substitutes⟩
-def theory_Ensemble_laugh : Theory := ⟨"黄忠的被动技能", ``Zhebang.Characters.Triggers, ``Zhebang.Ensemble.laugh⟩
-def theory_Ensemble_candor : Theory := ⟨"鲁肃的老实人光环", ``Zhebang.Ensemble.SuField, ``Zhebang.Ensemble.candor⟩
-def theory_Scenes_sameTone : Theory := ⟨"曹操能闻出情报真假", ``Zhebang.Scenes.Reads, ``Zhebang.Scenes.sameTone⟩
-def theory_Ensemble_xuYou : Theory := ⟨"许攸的顺风耳", ``Zhebang.Ensemble.audible, ``Zhebang.Ensemble.xuYou⟩
-def theory_Fate_sharedAndChanging : Theory := ⟨"江东之主轮班制", ``Zhebang.Fate.Shifts, ``Zhebang.Fate.sharedAndChanging⟩
-def theory_Ensemble_rotation : Theory := ⟨"孙权锁定技祸首", ``Zhebang.Narrative.Huoshou, ``Zhebang.Ensemble.rotation⟩
-def theory_Ensemble_price : Theory := ⟨"江东大都督的代价", ``Zhebang.Fate.Laws, ``Zhebang.Ensemble.price⟩
-def theory_Ensemble_relay : Theory := ⟨"陈宫与蛐蛐心灵相通", ``Zhebang.Ensemble.Cricket, ``Zhebang.Ensemble.relay⟩
-def theory_Ensemble_centaurModel : Theory := ⟨"半人马华雄", ``Zhebang.Narrative.EcologyLaws, ``Zhebang.Ensemble.centaurModel⟩
-def theory_Discoveries_thirdGuest : Theory := ⟨"二人密谋触发窃听", ``Zhebang.Discoveries.Whisper, ``Zhebang.Discoveries.thirdGuest⟩
-def theory_Readings_thirdGuestRisk : Theory := ⟨"三人会谈规避窃听", ``Zhebang.Readings.Leak, ``Zhebang.Readings.thirdGuestRisk⟩
-def theory_Ensemble_mixedPair : Theory := ⟨"天意化身参与密谋", ``Zhebang.Ensemble.mortalCount, ``Zhebang.Ensemble.mixedPair⟩
-def theory_Ensemble_whisperBoundary : Theory := ⟨"庞统耳语负负得正", ``Zhebang.Ensemble.overheard, ``Zhebang.Ensemble.whisperBoundary⟩
-def theory_Fate_remoteOnly : Theory := ⟨"大庭广众密谋", ``Zhebang.Fate.Channels, ``Zhebang.Fate.remoteOnly⟩
-def theory_Ensemble_publicDecree : Theory := ⟨"玉玺诏令与世界公告", ``Zhebang.Ensemble.Edict, ``Zhebang.Ensemble.publicDecree⟩
-def theory_Discoveries_noFixedReply : Theory := ⟨"群众附和机制", ``Zhebang.Discoveries.Chorus, ``Zhebang.Discoveries.noFixedReply⟩
-def theory_Narrative_skippedDays : Theory := ⟨"对话无缝衔接", ``Zhebang.Narrative.Seamless, ``Zhebang.Narrative.skippedDays⟩
-def theory_Ensemble_jiangWei : Theory := ⟨"千里眼与顺风耳", ``Zhebang.Ensemble.perceptive, ``Zhebang.Ensemble.jiangWei⟩
-def theory_Ensemble_forgotten : Theory := ⟨"一提酒就忘事", ``Zhebang.Narrative.Attention, ``Zhebang.Ensemble.forgotten⟩
-def theory_Traits_unchangedAbsence : Theory := ⟨"军杖与自愈", ``Zhebang.Traits.Recovery, ``Zhebang.Traits.unchangedAbsence⟩
-def theory_Fate_contractOptional : Theory := ⟨"女婿与奴隶契约", ``Zhebang.Fate.Possibilities, ``Zhebang.Fate.contractOptional⟩
-def theory_Ensemble_horseRule : Theory := ⟨"马的光合作用", ``Zhebang.Ensemble.Pasture, ``Zhebang.Ensemble.horseRule⟩
-def theory_Assembly_exactlyTwo : Theory := ⟨"虚空诸侯", ``Zhebang.Assembly.Meeting, ``Zhebang.Assembly.exactlyTwo⟩
-def theory_Return_sameEnding : Theory := ⟨"天意与世界收束", ``Zhebang.Signals.Converges, ``Zhebang.Return.sameEnding⟩
-def theory_Return_priority : Theory := ⟨"世界规则污染与先果后因", ``Zhebang.Return.render, ``Zhebang.Return.priority⟩
-def theory_Relics_beforeEnd : Theory := ⟨"三足支撑世界", ``Zhebang.Relics.Tripod, ``Zhebang.Relics.beforeEnd⟩
-def theory_Return_fall : Theory := ⟨"庞统的落凤坡节点", ``Zhebang.Cycles.Script, ``Zhebang.Return.fall⟩
-def theory_Return_moreThanPuppet : Theory := ⟨"玉玺是天意之力的实质化", ``Zhebang.Return.Mandate, ``Zhebang.Return.moreThanPuppet⟩
-def theory_Return_flute : Theory := ⟨"玉箫沟通阴阳", ``Zhebang.Relics.Jade, ``Zhebang.Return.flute⟩
-def theory_Return_downpour : Theory := ⟨"天意降临与大魏合唱团", ``Zhebang.Return.reversal, ``Zhebang.Return.downpour⟩
-def theory_Fate_lastNoLoop : Theory := ⟨"临终感知天意", ``Zhebang.Fate.Last, ``Zhebang.Fate.lastNoLoop⟩
-def theory_Providence_finiteUses : Theory := ⟨"观测天意的代价", ``Zhebang.Providence.Costs, ``Zhebang.Providence.finiteUses⟩
-def theory_Return_acceleratedAge : Theory := ⟨"司马懿失去护佑与衰老", ``Zhebang.Return.wearAt, ``Zhebang.Return.acceleratedAge⟩
-def theory_Return_detachedYetLimited : Theory := ⟨"老太监与天意化身", ``Zhebang.Return.Eunuch, ``Zhebang.Return.detachedYetLimited⟩
-def theory_Return_psychic : Theory := ⟨"王允是天意傀儡", ``Zhebang.Return.wangYun, ``Zhebang.Return.psychic⟩
-def theory_Return_missingLine : Theory := ⟨"桃园结义与灵魂锁链", ``Zhebang.Return.Peach, ``Zhebang.Return.missingLine⟩
-def theory_Return_fork : Theory := ⟨"灵魂锁链与复仇", ``Zhebang.Return.reckoning, ``Zhebang.Return.fork⟩
-def theory_Return_endless : Theory := ⟨"衔尾蛇与周目重启", ``Zhebang.Return.cycleStart, ``Zhebang.Return.endless⟩
-def theory_Return_memoryExample : Theory := ⟨"轮回记忆碎片", ``Zhebang.Return.Minority, ``Zhebang.Return.memoryExample⟩
-def theory_Return_sameKnowledge : Theory := ⟨"刘备摆烂与曹操疯狂", ``Zhebang.Return.response, ``Zhebang.Return.sameKnowledge⟩
-def theory_Return_breakExists : Theory := ⟨"死亡与轮回间歇", ``Zhebang.Return.Intermission, ``Zhebang.Return.breakExists⟩
-def theory_Return_corrected : Theory := ⟨"不同周目的会盟修正", ``Zhebang.Return.assembly, ``Zhebang.Return.corrected⟩
+def theory_Atlas_visits : Theory :=
+  ⟨"小沛环徐州运动", ``Zhebang.World.Laws, ``Zhebang.Atlas.visits,
+   [⟨⟨"044", 18, 18, "00:00:17,800", "https://www.bilibili.com/video/BV1dBche3Eur/?t=17"⟩, "这小沛可能是徐州的卫星"⟩,
+    ⟨⟨"044", 20, 20, "00:00:20,000", "https://www.bilibili.com/video/BV1dBche3Eur/?t=20"⟩, "它可以环绕徐州做圆周运动"⟩]⟩
+
+def theory_Atlas_changing : Theory :=
+  ⟨"时间流速不同", ``Zhebang.Atlas.Periods, ``Zhebang.Atlas.changing,
+   [⟨⟨"046", 87, 87, "00:03:09,800", "https://www.bilibili.com/video/BV1TJwTecEpi/?t=189"⟩, "徐州那边流速最慢"⟩,
+    ⟨⟨"046", 88, 88, "00:03:11,800", "https://www.bilibili.com/video/BV1TJwTecEpi/?t=191"⟩, "徐州一天等于其他地方一年"⟩,
+    ⟨⟨"046", 89, 89, "00:03:14,200", "https://www.bilibili.com/video/BV1TJwTecEpi/?t=194"⟩, "孙策这边的时间流速则是比世界正常流速要快"⟩,
+    ⟨⟨"171", 162, 162, "00:05:09,600", "https://www.bilibili.com/video/BV1NJnhzYEwq/?t=309"⟩, "江东那边时间流速比其他的地方慢"⟩]⟩
+
+def theory_Atlas_driftApart : Theory :=
+  ⟨"隔江两岸的时间流速", ``Zhebang.Atlas.Shores, ``Zhebang.Atlas.driftApart,
+   [⟨⟨"123", 228, 228, "00:12:15,200", "https://www.bilibili.com/video/BV1CxNmzBEkA/?t=735"⟩, "这江的两岸时间流速不同"⟩,
+    ⟨⟨"123", 229, 229, "00:12:17,600", "https://www.bilibili.com/video/BV1CxNmzBEkA/?t=737"⟩, "他这边虽然已经天暖花开、春水泛滥了"⟩,
+    ⟨⟨"123", 231, 231, "00:12:23,200", "https://www.bilibili.com/video/BV1CxNmzBEkA/?t=743"⟩, "依然是隆冬严寒"⟩]⟩
+
+def theory_Atlas_directed : Theory :=
+  ⟨"新三国道与传送门", ``Zhebang.Atlas.Roads, ``Zhebang.Atlas.directed,
+   [⟨⟨"127", 192, 192, "00:06:50,600", "https://www.bilibili.com/video/BV18P3AzqEVP/?t=410"⟩, "就能通过国道上的传送门去东吴是吧"⟩,
+    ⟨⟨"191", 214, 214, "00:07:14,200", "https://www.bilibili.com/video/BV13s1nBdEgJ/?t=434"⟩, "因为新三国国道本身就是传送点"⟩,
+    ⟨⟨"231", 254, 254, "00:09:33,600", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=573"⟩, "我们知道，新三国道连接着新三世界各地"⟩,
+    ⟨⟨"231", 256, 256, "00:09:40,000", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=580"⟩, "但是很多传送门是单向的，有去无回"⟩,
+    ⟨⟨"108", 59, 59, "00:01:34,600", "https://www.bilibili.com/video/BV1WkJWz6ENa/?t=94"⟩, "开个传送门直接能从徐州瞬移回兖州"⟩]⟩
+
+def theory_Atlas_sharedLead : Theory :=
+  ⟨"西凉的传送门技术", ``Zhebang.Atlas.Leads, ``Zhebang.Atlas.sharedLead,
+   [⟨⟨"181", 239, 239, "00:09:04,400", "https://www.bilibili.com/video/BV1Wy4qzwE7D/?t=544"⟩, "西凉应该掌握着最为发达的传送门技术"⟩,
+    ⟨⟨"182", 262, 262, "00:09:58,400", "https://www.bilibili.com/video/BV1RDWHzcEWf/?t=598"⟩, "西凉必定掌握着新三国道这个传送枢纽"⟩,
+    ⟨⟨"182", 80, 80, "00:02:10,200", "https://www.bilibili.com/video/BV1RDWHzcEWf/?t=130"⟩, "难道指的是让马腾给孙权开放传送门权限"⟩]⟩
+
+def theory_Atlas_jingChoices : Theory :=
+  ⟨"荆州核心传送门", ``Zhebang.Network.Charter, ``Zhebang.Atlas.jingChoices,
+   [⟨⟨"231", 253, 253, "00:09:29,400", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=569"⟩, "荆州应该是具有新三国道的一个核心传送门"⟩]⟩
+
+def theory_Network_twoCities : Theory :=
+  ⟨"街亭传送枢纽", ``Zhebang.Network.Reach, ``Zhebang.Network.twoCities,
+   [⟨⟨"262", 460, 460, "00:16:27,800", "https://www.bilibili.com/video/BV1rGX4BCEft/?t=987"⟩, "街亭就是新三国道的传送枢纽之一"⟩,
+    ⟨⟨"262", 459, 459, "00:16:23,800", "https://www.bilibili.com/video/BV1rGX4BCEft/?t=983"⟩, "其实就是获得了街亭这边的至尊传送门权限"⟩]⟩
+
+def theory_SpaceTime_fixedExcludesBusy : Theory :=
+  ⟨"传送门与板块漂移", ``Zhebang.SpaceTime.Drift, ``Zhebang.SpaceTime.fixedExcludesBusy,
+   [⟨⟨"re08", 494, 494, "00:19:13,800", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1153"⟩, "指不定是新三传送门开太频繁了"⟩,
+    ⟨⟨"re08", 495, 495, "00:19:16,600", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1156"⟩, "触发了板块漂移机制"⟩]⟩
+
+def theory_Readings_clusterWithoutShortcut : Theory :=
+  ⟨"祁山、五丈原、陈仓贴在一起", ``Zhebang.Readings.Cluster, ``Zhebang.Readings.clusterWithoutShortcut,
+   [⟨⟨"287", 80, 80, "00:01:48,800", "https://www.bilibili.com/video/BV17f5i6zEWA/?t=108"⟩, "我怀疑在新三国里面"⟩,
+    ⟨⟨"287", 81, 81, "00:01:50,600", "https://www.bilibili.com/video/BV17f5i6zEWA/?t=110"⟩, "祁山、五丈原、陈仓这几个地方"⟩,
+    ⟨⟨"287", 82, 82, "00:01:53,600", "https://www.bilibili.com/video/BV17f5i6zEWA/?t=113"⟩, "他们应该是贴在一块儿的"⟩]⟩
+
+def theory_SpaceTime_weiCycle : Theory :=
+  ⟨"渭水特殊领域", ``Zhebang.SpaceTime.Wei, ``Zhebang.SpaceTime.weiCycle,
+   [⟨⟨"259", 511, 511, "00:22:53,800", "https://www.bilibili.com/video/BV11PAszqEDW/?t=1373"⟩, "新三国的渭水可能也是个什么特殊领域"⟩]⟩
+
+def theory_Atlas_otherBranch : Theory :=
+  ⟨"长乐宫连锁酒店", ``Zhebang.Atlas.InCapital, ``Zhebang.Atlas.otherBranch,
+   [⟨⟨"re01", 479, 479, "00:18:57,600", "https://www.bilibili.com/video/BV1DHG66YE1i/?t=1137"⟩, "因为新三国的长乐宫是连锁大酒店嘛"⟩,
+    ⟨⟨"208", 105, 105, "00:04:15,400", "https://www.bilibili.com/video/BV1U222B8Egs/?t=255"⟩, "这个连锁长乐宫不也是在许都盖的吗"⟩]⟩
+
+def theory_Atlas_confirm : Theory :=
+  ⟨"香炉定律", ``Zhebang.Atlas.candidate, ``Zhebang.Atlas.confirm,
+   [⟨⟨"054", 60, 60, "00:01:03,400", "https://www.bilibili.com/video/BV1o1PdeWEhd/?t=63"⟩, "我觉得以后我们可以提出一个香炉定律"⟩,
+    ⟨⟨"054", 61, 61, "00:01:06,000", "https://www.bilibili.com/video/BV1o1PdeWEhd/?t=66"⟩, "当我们看到桌子左上角有香炉"⟩,
+    ⟨⟨"054", 62, 62, "00:01:08,400", "https://www.bilibili.com/video/BV1o1PdeWEhd/?t=68"⟩, "基本上就可以直接锁定场景了"⟩,
+    ⟨⟨"054", 63, 63, "00:01:10,800", "https://www.bilibili.com/video/BV1o1PdeWEhd/?t=70"⟩, "再看到这种台阶式的木地板和两边的烛台"⟩]⟩
+
+def theory_Atlas_sameCamp : Theory :=
+  ⟨"随身携带的制式大营", ``Zhebang.Atlas.pitch, ``Zhebang.Atlas.sameCamp,
+   [⟨⟨"070", 41, 41, "00:01:13,600", "https://www.bilibili.com/video/BV1ph92Y2EZg/?t=73"⟩, "可见，新三国所有军队的大营都是制式的"⟩,
+    ⟨⟨"070", 42, 42, "00:01:16,800", "https://www.bilibili.com/video/BV1ph92Y2EZg/?t=76"⟩, "应该是随身携带"⟩,
+    ⟨⟨"070", 43, 43, "00:01:18,200", "https://www.bilibili.com/video/BV1ph92Y2EZg/?t=78"⟩, "等到需要下营的时候"⟩,
+    ⟨⟨"070", 44, 44, "00:01:19,800", "https://www.bilibili.com/video/BV1ph92Y2EZg/?t=79"⟩, "把它扔出来"⟩,
+    ⟨⟨"070", 45, 45, "00:01:20,600", "https://www.bilibili.com/video/BV1ph92Y2EZg/?t=80"⟩, "就会自动展开成这样一幅场面"⟩]⟩
+
+def theory_Atlas_boatVariants : Theory :=
+  ⟨"异次元空间船", ``Zhebang.Atlas.liuVoyage, ``Zhebang.Atlas.boatVariants,
+   [⟨⟨"159", 7, 7, "00:00:04,000", "https://www.bilibili.com/video/BV1sdaHzTEfw/?t=4"⟩, "上回说到，刘备开着异次元空间船前往江东"⟩]⟩
+
+def theory_Atlas_pocketShield : Theory :=
+  ⟨"异次元空间与不可选中", ``Zhebang.Scenes.selectable, ``Zhebang.Atlas.pocketShield,
+   [⟨⟨"200", 246, 246, "00:10:22,400", "https://www.bilibili.com/video/BV144UxB6E13/?t=622"⟩, "得是躲到异次元空间去了"⟩,
+    ⟨⟨"200", 247, 247, "00:10:24,600", "https://www.bilibili.com/video/BV144UxB6E13/?t=624"⟩, "不可选中为目标"⟩]⟩
+
+def theory_Doctrine_matchesElo : Theory :=
+  ⟨"曹氏十六字兵法（ELO机制）", ``Zhebang.Doctrine.Sixteen, ``Zhebang.Doctrine.matchesElo,
+   [⟨⟨"066", 92, 92, "00:03:06,600", "https://www.bilibili.com/video/BV1mx9AYcEKf/?t=186"⟩, "曹操给曹丕的兵书上面"⟩,
+    ⟨⟨"066", 93, 93, "00:03:08,400", "https://www.bilibili.com/video/BV1mx9AYcEKf/?t=188"⟩, "估计就16个字儿"⟩,
+    ⟨⟨"066", 94, 94, "00:03:09,600", "https://www.bilibili.com/video/BV1mx9AYcEKf/?t=189"⟩, "胜兵必骄"⟩,
+    ⟨⟨"066", 95, 95, "00:03:10,800", "https://www.bilibili.com/video/BV1mx9AYcEKf/?t=190"⟩, "骄兵必败"⟩,
+    ⟨⟨"066", 96, 96, "00:03:12,000", "https://www.bilibili.com/video/BV1mx9AYcEKf/?t=192"⟩, "败兵必哀"⟩,
+    ⟨⟨"066", 97, 97, "00:03:13,000", "https://www.bilibili.com/video/BV1mx9AYcEKf/?t=193"⟩, "哀兵必胜"⟩,
+    ⟨⟨"087", 91, 91, "00:02:40,200", "https://www.bilibili.com/video/BV1Nmd5YYE69/?t=160"⟩, "因为新三国有 ELO机制"⟩,
+    ⟨⟨"283", 267, 267, "00:08:42,400", "https://www.bilibili.com/video/BV1nBdABJEvC/?t=522"⟩, "比如我们的经典16字兵法"⟩,
+    ⟨⟨"283", 268, 268, "00:08:44,400", "https://www.bilibili.com/video/BV1nBdABJEvC/?t=524"⟩, "而他们的本质，其实是道"⟩,
+    ⟨⟨"283", 269, 269, "00:08:46,600", "https://www.bilibili.com/video/BV1nBdABJEvC/?t=526"⟩, "是天意影响世界规则的具象化"⟩]⟩
+
+def theory_Readings_sameRebound : Theory :=
+  ⟨"哀兵的伤亡人数判定", ``Zhebang.Readings.CountOnly, ``Zhebang.Readings.sameRebound,
+   [⟨⟨"071", 135, 135, "00:04:13,800", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=253"⟩, "曹操在这儿折损了几千人，已成哀兵"⟩,
+    ⟨⟨"071", 136, 136, "00:04:17,000", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=257"⟩, "而哀兵必胜呀"⟩,
+    ⟨⟨"071", 142, 142, "00:04:27,200", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=267"⟩, "因为这个机制只判定伤亡人数"⟩]⟩
+
+def theory_Doctrine_sizeIndependent : Theory :=
+  ⟨"曹操的垫子战术", ``Zhebang.Doctrine.Cushion, ``Zhebang.Doctrine.sizeIndependent,
+   [⟨⟨"247", 306, 306, "00:11:39,000", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=699"⟩, "但曹操他就会用垫子战术"⟩,
+    ⟨⟨"247", 307, 307, "00:11:41,200", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=701"⟩, "先小败、再大胜"⟩]⟩
+
+def theory_Doctrine_deferred : Theory :=
+  ⟨"陆逊延迟结算哀兵", ``Zhebang.Doctrine.release, ``Zhebang.Doctrine.deferred,
+   [⟨⟨"247", 308, 308, "00:11:43,000", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=703"⟩, "而陆逊这边呢"⟩,
+    ⟨⟨"247", 309, 309, "00:11:44,200", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=704"⟩, "他可以不立刻触发哀兵必胜"⟩,
+    ⟨⟨"247", 310, 310, "00:11:46,800", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=706"⟩, "先叠加无数个哀兵"⟩,
+    ⟨⟨"247", 311, 311, "00:11:49,000", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=709"⟩, "给刘备那边上无数层骄兵"⟩,
+    ⟨⟨"247", 312, 312, "00:11:51,400", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=711"⟩, "等到最关键的一战再全部爆发出来"⟩]⟩
+
+def theory_Doctrine_cancelled : Theory :=
+  ⟨"汉中禁魔领域", ``Zhebang.Doctrine.homeSelectable, ``Zhebang.Doctrine.cancelled,
+   [⟨⟨"213", 169, 169, "00:05:49,600", "https://www.bilibili.com/video/BV1y2qDBCEVC/?t=349"⟩, "这汉中应该是有什么天意展开的禁魔领域"⟩,
+    ⟨⟨"213", 171, 171, "00:05:55,400", "https://www.bilibili.com/video/BV1y2qDBCEVC/?t=355"⟩, "曹操先是事不过三失效"⟩,
+    ⟨⟨"213", 172, 172, "00:05:57,800", "https://www.bilibili.com/video/BV1y2qDBCEVC/?t=357"⟩, "然后骄兵必败失效"⟩,
+    ⟨⟨"213", 174, 174, "00:06:01,400", "https://www.bilibili.com/video/BV1y2qDBCEVC/?t=361"⟩, "老家无法选中的 Buff•也失效了"⟩,
+    ⟨⟨"214", 11, 11, "00:00:07,400", "https://www.bilibili.com/video/BV1JHqCBmEqu/?t=7"⟩, "封印了所有的曹氏兵法"⟩]⟩
+
+def theory_Doctrine_preserved : Theory :=
+  ⟨"汉中胜负规则", ``Zhebang.Regions.Hanzhong, ``Zhebang.Doctrine.preserved,
+   [⟨⟨"269", 328, 328, "00:10:33,200", "https://www.bilibili.com/video/BV1JWDtBME4o/?t=633"⟩, "胜兵必胜"⟩,
+    ⟨⟨"269", 329, 329, "00:10:34,200", "https://www.bilibili.com/video/BV1JWDtBME4o/?t=634"⟩, "骄兵必骄"⟩,
+    ⟨⟨"269", 330, 330, "00:10:35,400", "https://www.bilibili.com/video/BV1JWDtBME4o/?t=635"⟩, "败兵必败"⟩,
+    ⟨⟨"269", 331, 331, "00:10:36,400", "https://www.bilibili.com/video/BV1JWDtBME4o/?t=636"⟩, "哀兵必哀"⟩]⟩
+
+def theory_Doctrine_differentLimits : Theory :=
+  ⟨"事不过三", ``Zhebang.Doctrine.dayOrAttempt, ``Zhebang.Doctrine.differentLimits,
+   [⟨⟨"257", 142, 142, "00:04:47,800", "https://www.bilibili.com/video/BV1srwUziEi6/?t=287"⟩, "可能是因为新三国固有的世界定律是事不过三"⟩,
+    ⟨⟨"134", 81, 81, "00:03:12,800", "https://www.bilibili.com/video/BV1fUuAzUECo/?t=192"⟩, "事不过三，第三天就到目的地了"⟩,
+    ⟨⟨"134", 84, 84, "00:03:20,200", "https://www.bilibili.com/video/BV1fUuAzUECo/?t=200"⟩, "事不过三，第三天就该攻下来了"⟩,
+    ⟨⟨"218", 231, 231, "00:09:15,800", "https://www.bilibili.com/video/BV1T3vyB4EZR/?t=555"⟩, "事不过三，第四次一定能攻下来了"⟩]⟩
+
+def theory_Settlement_linked : Theory :=
+  ⟨"中军大寨与败阵判定", ``Zhebang.Settlement.Judge, ``Zhebang.Settlement.linked,
+   [⟨⟨"283", 578, 578, "00:19:35,200", "https://www.bilibili.com/video/BV1nBdABJEvC/?t=1175"⟩, "中军大寨被攻破了"⟩,
+    ⟨⟨"283", 579, 579, "00:19:37,200", "https://www.bilibili.com/video/BV1nBdABJEvC/?t=1177"⟩, "才会判定为蜀军败阵"⟩,
+    ⟨⟨"283", 581, 581, "00:19:40,600", "https://www.bilibili.com/video/BV1nBdABJEvC/?t=1180"⟩, "那蜀军就成了哀兵"⟩,
+    ⟨⟨"283", 582, 582, "00:19:42,400", "https://www.bilibili.com/video/BV1nBdABJEvC/?t=1182"⟩, "魏军就成了骄兵"⟩]⟩
+
+def theory_Pace_rates : Theory :=
+  ⟨"日行三百里与荆州加成", ``Zhebang.Pace.baseline, ``Zhebang.Pace.rates,
+   [⟨⟨"231", 263, 263, "00:09:55,800", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=595"⟩, "比如基础速度是日行300里"⟩,
+    ⟨⟨"231", 264, 264, "00:09:58,200", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=598"⟩, "有了荆州就能日行400里"⟩]⟩
+
+def theory_Pace_beyondJing : Theory :=
+  ⟨"曹操普通部队日行五百里", ``Zhebang.Pace.caoOrdinary, ``Zhebang.Pace.beyondJing,
+   [⟨⟨"108", 55, 55, "00:01:26,400", "https://www.bilibili.com/video/BV1WkJWz6ENa/?t=86"⟩, "这曹操可以做到一日行军500里"⟩,
+    ⟨⟨"108", 56, 56, "00:01:29,600", "https://www.bilibili.com/video/BV1WkJWz6ENa/?t=89"⟩, "而且不是虎豹骑"⟩,
+    ⟨⟨"108", 57, 57, "00:01:31,200", "https://www.bilibili.com/video/BV1WkJWz6ENa/?t=91"⟩, "就是他最普通的那支部队"⟩]⟩
+
+def theory_Pace_nightRange : Theory :=
+  ⟨"星夜赶路加成", ``Zhebang.Pace.baseline, ``Zhebang.Pace.nightRange,
+   [⟨⟨"153", 537, 537, "00:21:20,000", "https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1280"⟩, "星夜赶路是有加成的"⟩,
+    ⟨⟨"153", 538, 538, "00:21:22,200", "https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1282"⟩, "而相对应的白天行动可能会有诸多限制"⟩,
+    ⟨⟨"186", 359, 359, "00:16:59,800", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1019"⟩, "星夜有额外加成"⟩]⟩
+
+def theory_Narrative_distinction : Theory :=
+  ⟨"星夜不能处决", ``Zhebang.Narrative.Night, ``Zhebang.Narrative.distinction,
+   [⟨⟨"068", 42, 42, "00:00:48,600", "https://www.bilibili.com/video/BV1bT9BYcEFz/?t=48"⟩, "由于新三国按照设定不能星夜处死人"⟩,
+    ⟨⟨"068", 43, 43, "00:00:52,000", "https://www.bilibili.com/video/BV1bT9BYcEFz/?t=52"⟩, "只能星夜赶路"⟩]⟩
+
+def theory_Doctrine_fixedFrame : Theory :=
+  ⟨"伏兵无视距离", ``Zhebang.Doctrine.sceneChange, ``Zhebang.Doctrine.fixedFrame,
+   [⟨⟨"272", 44, 44, "00:01:15,200", "https://www.bilibili.com/video/BV1RDQHBEEaH/?t=75"⟩, "很多时候，只要你决定设伏"⟩,
+    ⟨⟨"272", 45, 45, "00:01:17,400", "https://www.bilibili.com/video/BV1RDQHBEEaH/?t=77"⟩, "i就可以无视距离"⟩,
+    ⟨⟨"272", 46, 46, "00:01:18,800", "https://www.bilibili.com/video/BV1RDQHBEEaH/?t=78"⟩, "直接移动到敌军前方固定位置"⟩]⟩
+
+def theory_Claims_highOnly : Theory :=
+  ⟨"野生中立伏兵不下山", ``Zhebang.Claims.Wild, ``Zhebang.Claims.highOnly,
+   [⟨⟨"275", 182, 182, "00:06:03,000", "https://www.bilibili.com/video/BV1A6dDBWEEW/?t=363"⟩, "新三世界的野生中立伏兵是从不下山的"⟩,
+    ⟨⟨"287", 247, 247, "00:08:29,800", "https://www.bilibili.com/video/BV17f5i6zEWA/?t=509"⟩, "只喊杀不下山的行为也很眼熟啊"⟩]⟩
+
+def theory_Doctrine_neitherAlone : Theory :=
+  ⟨"荆益连携与无尽资源", ``Zhebang.Discoveries.Geography, ``Zhebang.Doctrine.neitherAlone,
+   [⟨⟨"231", 235, 235, "00:08:53,000", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=533"⟩, "之前说益州有无尽资源"⟩,
+    ⟨⟨"231", 237, 237, "00:08:57,400", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=537"⟩, "这是不准确的"⟩,
+    ⟨⟨"231", 238, 238, "00:08:58,800", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=538"⟩, "应该说，必须同时具有荆州和益州"⟩,
+    ⟨⟨"231", 239, 239, "00:09:02,200", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=542"⟩, "才能触发益州的无尽资源机制"⟩,
+    ⟨⟨"231", 242, 242, "00:09:08,400", "https://www.bilibili.com/video/BV1LNzuBEE1z/?t=548"⟩, "现在荆州一丢，这个机制就失效了"⟩]⟩
+
+def theory_Conversion_unlimited : Theory :=
+  ⟨"诸葛亮的人体炼成术", ``Zhebang.Conversion.CanMake, ``Zhebang.Conversion.unlimited,
+   [⟨⟨"210", 509, 509, "00:20:27,600", "https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1227"⟩, "诸葛亮的人体炼成术他就是吃钱粮"⟩,
+    ⟨⟨"210", 510, 510, "00:20:30,600", "https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1230"⟩, "只要钱粮充足"⟩,
+    ⟨⟨"210", 511, 511, "00:20:32,400", "https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1232"⟩, "要多少兵马就有多少兵马"⟩,
+    ⟨⟨"211", 90, 90, "00:02:40,800", "https://www.bilibili.com/video/BV1yPmqBwEDG/?t=160"⟩, "没办法，无尽资源和人体炼成术的结合"⟩]⟩
+
+def theory_Regions_suppression : Theory :=
+  ⟨"陆逊的火无敌光环", ``Zhebang.Regions.Fire, ``Zhebang.Regions.suppression,
+   [⟨⟨"248", 368, 368, "00:15:36,600", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=936"⟩, "陆逊在这儿把火无敌给吴军一套"⟩,
+    ⟨⟨"248", 369, 369, "00:15:39,600", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=939"⟩, "，吴军就能立马无视一切火伤"⟩]⟩
+
+def theory_Claims_singleCity : Theory :=
+  ⟨"长安洛阳联动", ``Zhebang.Claims.Twin, ``Zhebang.Claims.singleCity,
+   [⟨⟨"260", 355, 355, "00:12:19,800", "https://www.bilibili.com/video/BV1tqQXBbEZV/?t=739"⟩, "长安洛阳必须被一起攻打才能掉血？"⟩]⟩
+
+def theory_Ensemble_possibleForAll : Theory :=
+  ⟨"人均分身术", ``Zhebang.Ensemble.CanSplit, ``Zhebang.Ensemble.possibleForAll,
+   [⟨⟨"005", 23, 23, "00:00:29,600", "https://www.bilibili.com/video/BV1vDSgYpEA5/?t=29"⟩, "这新三国明显人均会分身术"⟩]⟩
+
+def theory_Ensemble_yuanEditions : Theory :=
+  ⟨"标袁绍和界袁绍", ``Zhebang.Ensemble.edition, ``Zhebang.Ensemble.yuanEditions,
+   [⟨⟨"005", 26, 26, "00:00:34,600", "https://www.bilibili.com/video/BV1vDSgYpEA5/?t=34"⟩, "那可能在渤海起兵的诸侯是标袁绍"⟩,
+    ⟨⟨"005", 28, 28, "00:00:37,800", "https://www.bilibili.com/video/BV1vDSgYpEA5/?t=37"⟩, "在平阳起兵的诸侯是界袁绍"⟩]⟩
+
+def theory_Ensemble_outOfRange : Theory :=
+  ⟨"孙坚的降智光环", ``Zhebang.Ensemble.SunField, ``Zhebang.Ensemble.outOfRange,
+   [⟨⟨"018", 189, 189, "00:06:27,400", "https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=387"⟩, "是不是孙坚不光是傻子"⟩,
+    ⟨⟨"018", 190, 190, "00:06:29,000", "https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=389"⟩, "他还自带降智光环啊"⟩,
+    ⟨⟨"018", 191, 191, "00:06:30,800", "https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=390"⟩, "周身一定范围内所有人跟他一块儿变傻子"⟩]⟩
+
+def theory_Ensemble_diao : Theory :=
+  ⟨"貂蝉瞬移", ``Zhebang.Ensemble.Jump, ``Zhebang.Ensemble.diao,
+   [⟨⟨"057", 191, 191, "00:06:46,200", "https://www.bilibili.com/video/BV1tpNDeZEpY/?t=406"⟩, "说起来，貂蝉好像也是会瞬移术是吧"⟩]⟩
+
+def theory_Ensemble_xun : Theory :=
+  ⟨"荀彧忠臣反贼横跳", ``Zhebang.Cast.replay, ``Zhebang.Ensemble.xun,
+   [⟨⟨"037", 9, 9, "00:00:06,200", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=6"⟩, "曹操和荀彧这一对反贼开始兴高采烈的谋划"⟩,
+    ⟨⟨"037", 112, 112, "00:03:21,400", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=201"⟩, "这种一时失言被大汉忠臣荀彧察觉到"⟩,
+    ⟨⟨"060", 447, 447, "00:17:56,200", "https://www.bilibili.com/video/BV172AKe2Eio/?t=1076"⟩, "反贼荀彧下线"⟩,
+    ⟨⟨"060", 448, 448, "00:17:57,800", "https://www.bilibili.com/video/BV172AKe2Eio/?t=1077"⟩, "忠臣荀彧登场"⟩,
+    ⟨⟨"060", 449, 449, "00:17:59,200", "https://www.bilibili.com/video/BV172AKe2Eio/?t=1079"⟩, "身份牌由绿变黄"⟩,
+    ⟨⟨"209", 11, 11, "00:00:08,200", "https://www.bilibili.com/video/BV1jMmhBNEZJ/?t=8"⟩, "荀彧人格彻底定格为汉室忠臣"⟩]⟩
+
+def theory_Claims_lastWord : Theory :=
+  ⟨"袁绍采纳最后一个意见", ``Zhebang.Claims.yuan, ``Zhebang.Claims.lastWord,
+   [⟨⟨"076", 14, 14, "00:00:11,600", "https://www.bilibili.com/video/BV1v9QfYaEad/?t=11"⟩, "只要有人提出新的意见"⟩,
+    ⟨⟨"076", 15, 15, "00:00:13,400", "https://www.bilibili.com/video/BV1v9QfYaEad/?t=13"⟩, "他就会立马欣然采纳"⟩,
+    ⟨⟨"076", 17, 17, "00:00:15,200", "https://www.bilibili.com/video/BV1v9QfYaEad/?t=15"⟩, "直接舍弃掉旧的方案"⟩]⟩
+
+def theory_Ensemble_miFang : Theory :=
+  ⟨"糜芳自动跟随", ``Zhebang.Claims.Follow, ``Zhebang.Ensemble.miFang,
+   [⟨⟨"075", 76, 76, "00:02:22,000", "https://www.bilibili.com/video/BV1osXTYWE2h/?t=142"⟩, "糜芳这设置了自动跟随吗"⟩,
+    ⟨⟨"076", 7, 7, "00:00:03,200", "https://www.bilibili.com/video/BV1v9QfYaEad/?t=3"⟩, "刘备和他设置了自动跟随的宠物糜芳"⟩]⟩
+
+def theory_Ensemble_workRecord : Theory :=
+  ⟨"孙乾跨阵营打工", ``Zhebang.Casting.credits, ``Zhebang.Ensemble.workRecord,
+   [⟨⟨"090", 238, 238, "00:08:20,200", "https://www.bilibili.com/video/BV1jNogYzEFd/?t=500"⟩, "孙乾能游走于曹孙刘三家打工还游刃有余"⟩,
+    ⟨⟨"162", 199, 199, "00:09:26,800", "https://www.bilibili.com/video/BV1vqYEz1ECi/?t=566"⟩, "孙乾由简雍来演"⟩,
+    ⟨⟨"162", 200, 200, "00:09:29,000", "https://www.bilibili.com/video/BV1vqYEz1ECi/?t=569"⟩, "孙乾本人去当了东吴的伏兵"⟩,
+    ⟨⟨"114", 149, 149, "00:05:03,800", "https://www.bilibili.com/video/BV1Xx7ez5Eui/?t=303"⟩, "然后薛综又是孙乾来扮演的"⟩,
+    ⟨⟨"151", 100, 100, "00:04:01,400", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=241"⟩, "懂了这集孙乾演的是文黄忠"⟩,
+    ⟨⟨"263", 59, 59, "00:01:10,400", "https://www.bilibili.com/video/BV19sX1BEEu6/?t=70"⟩, "离去的魏延实际上是孙乾"⟩]⟩
+
+def theory_Casting_tangCareer : Theory :=
+  ⟨"唐小虎转正与兼职", ``Zhebang.Casting.tangLater, ``Zhebang.Casting.tangCareer,
+   [⟨⟨"153", 170, 170, "00:05:59,800", "https://www.bilibili.com/video/BV1NVeVzDEd7/?t=359"⟩, "唐小虎演的是蒋钦"⟩,
+    ⟨⟨"169", 179, 179, "00:07:16,000", "https://www.bilibili.com/video/BV1ExJRzXEx5/?t=436"⟩, "哎呦，唐小虎今天依然在勤勤恳恳的做兼职"⟩,
+    ⟨⟨"206", 137, 137, "00:05:07,400", "https://www.bilibili.com/video/BV1uk2vBeESw/?t=307"⟩, "确实是有正职的啊"⟩,
+    ⟨⟨"206", 138, 138, "00:05:08,800", "https://www.bilibili.com/video/BV1uk2vBeESw/?t=308"⟩, "他不是蒋钦嘛"⟩,
+    ⟨⟨"254", 450, 450, "00:17:44,200", "https://www.bilibili.com/video/BV1G4c9ztEeY/?t=1064"⟩, "新三国的秦宓是唐小虎变的"⟩]⟩
+
+def theory_Ensemble_reunion : Theory :=
+  ⟨"文关羽孙乾、武关羽周仓", ``Zhebang.ThreeGuan.Law, ``Zhebang.Ensemble.reunion,
+   [⟨⟨"080", 172, 172, "00:06:00,000", "https://www.bilibili.com/video/BV11FZVYYE1n/?t=360"⟩, "新三国里面的关羽"⟩,
+    ⟨⟨"080", 173, 173, "00:06:01,800", "https://www.bilibili.com/video/BV11FZVYYE1n/?t=361"⟩, "大部分时候是周仓和孙乾变身的"⟩,
+    ⟨⟨"221", 191, 191, "00:08:57,000", "https://www.bilibili.com/video/BV1yhiiBeEgM/?t=537"⟩, "他还有文关羽孙乾、武关羽周仓这两大化身"⟩,
+    ⟨⟨"221", 192, 192, "00:09:01,200", "https://www.bilibili.com/video/BV1yhiiBeEgM/?t=541"⟩, "所以关羽要走"⟩,
+    ⟨⟨"221", 193, 193, "00:09:02,400", "https://www.bilibili.com/video/BV1yhiiBeEgM/?t=542"⟩, "他也不是一个人走"⟩,
+    ⟨⟨"221", 194, 194, "00:09:04,000", "https://www.bilibili.com/video/BV1yhiiBeEgM/?t=544"⟩, "在真正下线之前"⟩,
+    ⟨⟨"221", 195, 195, "00:09:05,800", "https://www.bilibili.com/video/BV1yhiiBeEgM/?t=545"⟩, "他要把两具分身召唤回来"⟩,
+    ⟨⟨"221", 196, 196, "00:09:08,000", "https://www.bilibili.com/video/BV1yhiiBeEgM/?t=548"⟩, "三羽合一"⟩]⟩
+
+def theory_Ensemble_guest : Theory :=
+  ⟨"关羽的其他化身", ``Zhebang.Ensemble.Other, ``Zhebang.Ensemble.guest,
+   [⟨⟨"re07", 335, 335, "00:11:40,400", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=700"⟩, "这个关羽是另外一位化身啊"⟩,
+    ⟨⟨"re07", 336, 336, "00:11:43,400", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=703"⟩, "既不是文关羽孙乾"⟩,
+    ⟨⟨"re07", 337, 337, "00:11:45,000", "https://www.bilibili.com/video/BV1YjEp6vEEG/?t=705"⟩, "也不是武关羽周仓"⟩]⟩
+
+def theory_Ensemble_substitutes : Theory :=
+  ⟨"孙乾周仓替关羽折寿", ``Zhebang.ThreeGuan.cost, ``Zhebang.Ensemble.substitutes,
+   [⟨⟨"219", 312, 312, "00:12:00,800", "https://www.bilibili.com/video/BV1E3veB2EKs/?t=720"⟩, "是他来现场的时间实在犬少了"⟩,
+    ⟨⟨"219", 313, 313, "00:12:03,200", "https://www.bilibili.com/video/BV1E3veB2EKs/?t=723"⟩, "所以寿命折损都被孙乾、周仓他们承担了"⟩]⟩
+
+def theory_Ensemble_laugh : Theory :=
+  ⟨"黄忠的被动技能", ``Zhebang.Characters.Triggers, ``Zhebang.Ensemble.laugh,
+   [⟨⟨"151", 144, 144, "00:05:59,000", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=359"⟩, "不得不说，哈哈确实是黄忠的被动技能啊"⟩]⟩
+
+def theory_Ensemble_candor : Theory :=
+  ⟨"鲁肃的老实人光环", ``Zhebang.Ensemble.SuField, ``Zhebang.Ensemble.candor,
+   [⟨⟨"115", 132, 132, "00:06:11,000", "https://www.bilibili.com/video/BV1MqT4ztE6p/?t=371"⟩, "新三的魯肃是不是老实人我不知道"⟩,
+    ⟨⟨"115", 133, 133, "00:06:14,000", "https://www.bilibili.com/video/BV1MqT4ztE6p/?t=374"⟩, "但我觉得他应该是自带一个老实人光环"⟩,
+    ⟨⟨"115", 134, 134, "00:06:17,600", "https://www.bilibili.com/video/BV1MqT4ztE6p/?t=377"⟩, "每次只要这光环一开"⟩,
+    ⟨⟨"115", 135, 135, "00:06:19,800", "https://www.bilibili.com/video/BV1MqT4ztE6p/?t=379"⟩, "他身边的人立马什么都招了"⟩]⟩
+
+def theory_Scenes_sameTone : Theory :=
+  ⟨"曹操能闻出情报真假", ``Zhebang.Scenes.Reads, ``Zhebang.Scenes.sameTone,
+   [⟨⟨"131", 162, 162, "00:06:11,200", "https://www.bilibili.com/video/BV13G3CzWEvx/?t=371"⟩, "曹操的这个嗅觉灵敏度好像是概念级的"⟩,
+    ⟨⟨"131", 163, 163, "00:06:14,600", "https://www.bilibili.com/video/BV13G3CzWEvx/?t=374"⟩, "他能闻出情报的真假"⟩]⟩
+
+def theory_Ensemble_xuYou : Theory :=
+  ⟨"许攸的顺风耳", ``Zhebang.Ensemble.audible, ``Zhebang.Ensemble.xuYou,
+   [⟨⟨"082", 323, 323, "00:11:40,000", "https://www.bilibili.com/video/BV1nKZpYnEXy/?t=700"⟩, "这许攸的顺风耳神通明显已经练至大成了"⟩]⟩
+
+def theory_Fate_sharedAndChanging : Theory :=
+  ⟨"江东之主轮班制", ``Zhebang.Fate.Shifts, ``Zhebang.Fate.sharedAndChanging,
+   [⟨⟨"169", 473, 473, "00:20:31,600", "https://www.bilibili.com/video/BV1ExJRzXEx5/?t=1231"⟩, "结果因为江东之主是轮班制"⟩,
+    ⟨⟨"169", 474, 474, "00:20:34,600", "https://www.bilibili.com/video/BV1ExJRzXEx5/?t=1234"⟩, "周瑜回到建康第一天他就下班了"⟩,
+    ⟨⟨"171", 15, 15, "00:00:12,200", "https://www.bilibili.com/video/BV1NJnhzYEwq/?t=12"⟩, "江东之主的位置再一次轮换给了周瑜和鲁肃"⟩]⟩
+
+def theory_Ensemble_rotation : Theory :=
+  ⟨"孙权锁定技祸首", ``Zhebang.Narrative.Huoshou, ``Zhebang.Ensemble.rotation,
+   [⟨⟨"255", 192, 192, "00:07:26,200", "https://www.bilibili.com/video/BV16jcyz5EnL/?t=446"⟩, "我发现这新三孙权好像也有锁定技啊"⟩,
+    ⟨⟨"255", 193, 193, "00:07:29,200", "https://www.bilibili.com/video/BV16jcyz5EnL/?t=449"⟩, "只要江东之主的权限在他身上"⟩,
+    ⟨⟨"255", 194, 194, "00:07:31,800", "https://www.bilibili.com/video/BV16jcyz5EnL/?t=451"⟩, "他立马就会开始背黑锅"⟩,
+    ⟨⟨"256", 8, 8, "00:00:07,400", "https://www.bilibili.com/video/BV1tfwbzpEoK/?t=7"⟩, "孙权触发了锁定技祸首"⟩]⟩
+
+def theory_Ensemble_price : Theory :=
+  ⟨"江东大都督的代价", ``Zhebang.Fate.Laws, ``Zhebang.Ensemble.price,
+   [⟨⟨"174", 45, 45, "00:01:25,200", "https://www.bilibili.com/video/BV1hNHxzhEDv/?t=85"⟩, "当你成为大都督之后"⟩,
+    ⟨⟨"174", 46, 46, "00:01:27,000", "https://www.bilibili.com/video/BV1hNHxzhEDv/?t=87"⟩, "要时时刻刻承受天意侵蚀"⟩,
+    ⟨⟨"174", 47, 47, "00:01:30,000", "https://www.bilibili.com/video/BV1hNHxzhEDv/?t=90"⟩, "并且寿命大幅缩短"⟩]⟩
+
+def theory_Ensemble_relay : Theory :=
+  ⟨"陈宫与蛐蛐心灵相通", ``Zhebang.Ensemble.Cricket, ``Zhebang.Ensemble.relay,
+   [⟨⟨"re04", 328, 328, "00:13:13,600", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=793"⟩, "陈宫必然是有和蛐蛐儿心灵相通的能力"⟩,
+    ⟨⟨"re04", 329, 329, "00:13:16,800", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=796"⟩, "能派蛐蛐儿探查情报"⟩]⟩
+
+def theory_Ensemble_centaurModel : Theory :=
+  ⟨"半人马华雄", ``Zhebang.Narrative.EcologyLaws, ``Zhebang.Ensemble.centaurModel,
+   [⟨⟨"re08", 499, 499, "00:19:25,400", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1165"⟩, "关羽斩杀半人马华雄"⟩,
+    ⟨⟨"re08", 501, 501, "00:19:29,800", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1169"⟩, "新三国确实有半人马这种物种"⟩]⟩
+
+def theory_Discoveries_thirdGuest : Theory :=
+  ⟨"二人密谋触发窃听", ``Zhebang.Discoveries.Whisper, ``Zhebang.Discoveries.thirdGuest,
+   [⟨⟨"155", 444, 444, "00:19:22,200", "https://www.bilibili.com/video/BV1EPeHzfE3E/?t=1162"⟩, "凡两人密谈则必被窃听"⟩]⟩
+
+def theory_Readings_thirdGuestRisk : Theory :=
+  ⟨"三人会谈规避窃听", ``Zhebang.Readings.Leak, ``Zhebang.Readings.thirdGuestRisk,
+   [⟨⟨"247", 404, 404, "00:16:05,200", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=965"⟩, "这次二人密谋不刷新窃听角色了"⟩,
+    ⟨⟨"247", 509, 509, "00:20:21,200", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=1221"⟩, "就是要让二人密谋升级成三人会谈"⟩]⟩
+
+def theory_Ensemble_mixedPair : Theory :=
+  ⟨"天意化身参与密谋", ``Zhebang.Ensemble.mortalCount, ``Zhebang.Ensemble.mixedPair,
+   [⟨⟨"re02", 136, 136, "00:04:02,000", "https://www.bilibili.com/video/BV17PG46BEer/?t=242"⟩, "如果有天意化身、天意傀儡参与"⟩,
+    ⟨⟨"re02", 137, 137, "00:04:04,600", "https://www.bilibili.com/video/BV17PG46BEer/?t=244"⟩, "那么，密谋机制有可能是不生效的"⟩,
+    ⟨⟨"re02", 140, 140, "00:04:12,200", "https://www.bilibili.com/video/BV17PG46BEer/?t=252"⟩, "按理说人数不是两人"⟩]⟩
+
+def theory_Ensemble_whisperBoundary : Theory :=
+  ⟨"庞统耳语负负得正", ``Zhebang.Ensemble.overheard, ``Zhebang.Ensemble.whisperBoundary,
+   [⟨⟨"199", 160, 160, "00:05:59,400", "https://www.bilibili.com/video/BV1U8yABvErE/?t=359"⟩, "但是呢，二人密谋会触发窃听"⟩,
+    ⟨⟨"199", 161, 161, "00:06:02,400", "https://www.bilibili.com/video/BV1U8yABvErE/?t=362"⟩, "直接说计划有概率触发世界公告"⟩,
+    ⟨⟨"199", 162, 162, "00:06:05,400", "https://www.bilibili.com/video/BV1U8yABvErE/?t=365"⟩, "所以庞统就再加上一层耳语"⟩,
+    ⟨⟨"199", 163, 163, "00:06:07,800", "https://www.bilibili.com/video/BV1U8yABvErE/?t=367"⟩, "负负得正，卡bug 大师"⟩]⟩
+
+def theory_Fate_remoteOnly : Theory :=
+  ⟨"大庭广众密谋", ``Zhebang.Fate.Channels, ``Zhebang.Fate.remoteOnly,
+   [⟨⟨"206", 440, 440, "00:19:42,400", "https://www.bilibili.com/video/BV1uk2vBeESw/?t=1182"⟩, "大庭广众之下密谋"⟩,
+    ⟨⟨"206", 441, 441, "00:19:44,200", "https://www.bilibili.com/video/BV1uk2vBeESw/?t=1184"⟩, "反正大家都听不见"⟩]⟩
+
+def theory_Ensemble_publicDecree : Theory :=
+  ⟨"玉玺诏令与世界公告", ``Zhebang.Ensemble.Edict, ``Zhebang.Ensemble.publicDecree,
+   [⟨⟨"re04", 40, 40, "00:01:18,400", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=78"⟩, "拿着玉玺发布诏令"⟩,
+    ⟨⟨"re04", 41, 41, "00:01:20,000", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=80"⟩, "其实就是直接发世界公告"⟩]⟩
+
+def theory_Discoveries_noFixedReply : Theory :=
+  ⟨"群众附和机制", ``Zhebang.Discoveries.Chorus, ``Zhebang.Discoveries.noFixedReply,
+   [⟨⟨"re08", 38, 38, "00:00:48,400", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=48"⟩, "新三国的经典群众附和机制"⟩,
+    ⟨⟨"re08", 41, 41, "00:00:56,200", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=56"⟩, "不管谁发表什么意见"⟩,
+    ⟨⟨"re08", 42, 42, "00:00:57,800", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=57"⟩, "啊对对对就行了"⟩]⟩
+
+def theory_Narrative_skippedDays : Theory :=
+  ⟨"对话无缝衔接", ``Zhebang.Narrative.Seamless, ``Zhebang.Narrative.skippedDays,
+   [⟨⟨"081", 90, 90, "00:02:58,200", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=178"⟩, "新三国经典特性对话永远无缝衔接"⟩]⟩
+
+def theory_Ensemble_jiangWei : Theory :=
+  ⟨"千里眼与顺风耳", ``Zhebang.Ensemble.perceptive, ``Zhebang.Ensemble.jiangWei,
+   [⟨⟨"121", 224, 224, "00:07:56,600", "https://www.bilibili.com/video/BV1eaNzzaETg/?t=476"⟩, "新三国这帮人不是千里眼就是顺风耳"⟩,
+    ⟨⟨"284", 186, 186, "00:05:42,200", "https://www.bilibili.com/video/BV14gRRBiETx/?t=342"⟩, "，可见姜维不是千里眼，也是百里眼"⟩]⟩
+
+def theory_Ensemble_forgotten : Theory :=
+  ⟨"一提酒就忘事", ``Zhebang.Narrative.Attention, ``Zhebang.Ensemble.forgotten,
+   [⟨⟨"072", 471, 471, "00:16:53,400", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=1013"⟩, "新三国只要一提起酒"⟩,
+    ⟨⟨"072", 472, 472, "00:16:55,200", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=1015"⟩, "那么立马什么事都能放在脑后"⟩]⟩
+
+def theory_Traits_unchangedAbsence : Theory :=
+  ⟨"军杖与自愈", ``Zhebang.Traits.Recovery, ``Zhebang.Traits.unchangedAbsence,
+   [⟨⟨"122", 105, 105, "00:02:58,000", "https://www.bilibili.com/video/BV1kUNZzYEg7/?t=178"⟩, "凡是挨军杖的人"⟩,
+    ⟨⟨"122", 106, 106, "00:02:59,600", "https://www.bilibili.com/video/BV1kUNZzYEg7/?t=179"⟩, "都有超强的自愈能力"⟩]⟩
+
+def theory_Fate_contractOptional : Theory :=
+  ⟨"女婿与奴隶契约", ``Zhebang.Fate.Possibilities, ``Zhebang.Fate.contractOptional,
+   [⟨⟨"228", 416, 416, "00:18:48,600", "https://www.bilibili.com/video/BV17zr9BDEux/?t=1128"⟩, "成为女婿之后"⟩,
+    ⟨⟨"228", 417, 417, "00:18:50,000", "https://www.bilibili.com/video/BV17zr9BDEux/?t=1130"⟩, "是有概率缔结奴隶契约的"⟩]⟩
+
+def theory_Ensemble_horseRule : Theory :=
+  ⟨"马的光合作用", ``Zhebang.Ensemble.Pasture, ``Zhebang.Ensemble.horseRule,
+   [⟨⟨"034", 203, 203, "00:07:18,000", "https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=438"⟩, "新三国的马可能都是进行光合作用的"⟩]⟩
+
+def theory_Assembly_exactlyTwo : Theory :=
+  ⟨"虚空诸侯", ``Zhebang.Assembly.Meeting, ``Zhebang.Assembly.exactlyTwo,
+   [⟨⟨"re08", 258, 258, "00:09:15,800", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=555"⟩, "刘备和曹操都不是18路诸侯之一"⟩,
+    ⟨⟨"re08", 259, 259, "00:09:19,000", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=559"⟩, "但是场地里面算上刘备和曹操—数"⟩,
+    ⟨⟨"re08", 260, 260, "00:09:22,600", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=562"⟩, "芷好18人"⟩,
+    ⟨⟨"re08", 261, 261, "00:09:23,800", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=563"⟩, "也就是说，有两路是虚空诸候啊"⟩]⟩
+
+def theory_Return_sameEnding : Theory :=
+  ⟨"天意与世界收束", ``Zhebang.Signals.Converges, ``Zhebang.Return.sameEnding,
+   [⟨⟨"063", 493, 493, "00:17:48,600", "https://www.bilibili.com/video/BV1PSPFe5EzT/?t=1068"⟩, "因为天意代表着世界收束之力"⟩,
+    ⟨⟨"095", 285, 285, "00:11:17,400", "https://www.bilibili.com/video/BV1hjLfz6Ex6/?t=677"⟩, "只要到了关键节点"⟩,
+    ⟨⟨"095", 286, 286, "00:11:19,200", "https://www.bilibili.com/video/BV1hjLfz6Ex6/?t=679"⟩, "一定会被天意扭转成应有的样子"⟩]⟩
+
+def theory_Return_priority : Theory :=
+  ⟨"世界规则污染与先果后因", ``Zhebang.Return.render, ``Zhebang.Return.priority,
+   [⟨⟨"276", 164, 164, "00:06:35,400", "https://www.bilibili.com/video/BV1jroTBoEQy/?t=395"⟩, "但是，新三国的世界规则早就被污染了"⟩,
+    ⟨⟨"276", 167, 167, "00:06:43,400", "https://www.bilibili.com/video/BV1jroTBoEQy/?t=403"⟩, "先有了这个结果"⟩,
+    ⟨⟨"276", 168, 168, "00:06:45,000", "https://www.bilibili.com/video/BV1jroTBoEQy/?t=405"⟩, "再扭曲中间的过程"⟩,
+    ⟨⟨"276", 169, 169, "00:06:46,800", "https://www.bilibili.com/video/BV1jroTBoEQy/?t=406"⟩, "而且在生成环节还经常跳着来"⟩]⟩
+
+def theory_Relics_beforeEnd : Theory :=
+  ⟨"三足支撑世界", ``Zhebang.Relics.Tripod, ``Zhebang.Relics.beforeEnd,
+   [⟨⟨"239", 191, 191, "00:07:32,000", "https://www.bilibili.com/video/BV18ncPzEER6/?t=452"⟩, "这新三国的世界也需要三国来支撑啊"⟩,
+    ⟨⟨"239", 192, 192, "00:07:35,400", "https://www.bilibili.com/video/BV18ncPzEER6/?t=455"⟩, "如果还没到关键剧情节点，就少了一足"⟩,
+    ⟨⟨"239", 193, 193, "00:07:38,200", "https://www.bilibili.com/video/BV18ncPzEER6/?t=458"⟩, "那世界自然崩坏了"⟩]⟩
+
+def theory_Return_fall : Theory :=
+  ⟨"庞统的落凤坡节点", ``Zhebang.Cycles.Script, ``Zhebang.Return.fall,
+   [⟨⟨"200", 409, 409, "00:16:42,600", "https://www.bilibili.com/video/BV144UxB6E13/?t=1002"⟩, ".让世界线强行回归到庞统在落凤坡中伏而死"⟩,
+    ⟨⟨"200", 425, 425, "00:17:35,400", "https://www.bilibili.com/video/BV144UxB6E13/?t=1055"⟩, "因为天意规定了庞统必须死在落凤坡呀"⟩]⟩
+
+def theory_Return_moreThanPuppet : Theory :=
+  ⟨"玉玺是天意之力的实质化", ``Zhebang.Return.Mandate, ``Zhebang.Return.moreThanPuppet,
+   [⟨⟨"228", 279, 279, "00:12:19,800", "https://www.bilibili.com/video/BV17zr9BDEux/?t=739"⟩, "新三玉玺，它本质上应该是天意之力的实质化"⟩,
+    ⟨⟨"re04", 36, 36, "00:01:08,400", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=68"⟩, "自身就有心灵控制、瞬间传送"⟩,
+    ⟨⟨"re04", 37, 37, "00:01:11,000", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=71"⟩, "炼兵复活等多项权能"⟩]⟩
+
+def theory_Return_flute : Theory :=
+  ⟨"玉箫沟通阴阳", ``Zhebang.Relics.Jade, ``Zhebang.Return.flute,
+   [⟨⟨"162", 86, 86, "00:02:53,200", "https://www.bilibili.com/video/BV1vqYEz1ECi/?t=173"⟩, "是凝聚着天意的传奇装备"⟩,
+    ⟨⟨"162", 88, 88, "00:02:58,600", "https://www.bilibili.com/video/BV1vqYEz1ECi/?t=178"⟩, "可以沟通阴阳"⟩,
+    ⟨⟨"162", 89, 89, "00:03:00,400", "https://www.bilibili.com/video/BV1vqYEz1ECi/?t=180"⟩, "吹起这管玉箫"⟩,
+    ⟨⟨"162", 90, 90, "00:03:01,800", "https://www.bilibili.com/video/BV1vqYEz1ECi/?t=181"⟩, "就可以看到身处阴间的角色"⟩,
+    ⟨⟨"162", 409, 409, "00:19:25,800", "https://www.bilibili.com/video/BV1vqYEz1ECi/?t=1165"⟩, "箫声响起就代表着天意已经降临了"⟩]⟩
+
+def theory_Return_downpour : Theory :=
+  ⟨"天意降临与大魏合唱团", ``Zhebang.Return.reversal, ``Zhebang.Return.downpour,
+   [⟨⟨"285", 24, 24, "00:00:28,400", "https://www.bilibili.com/video/BV1CY5t6sENm/?t=28"⟩, "组成大魏合唱团"⟩,
+    ⟨⟨"285", 31, 31, "00:00:34,400", "https://www.bilibili.com/video/BV1CY5t6sENm/?t=34"⟩, "终于成功扭转天意"⟩,
+    ⟨⟨"285", 32, 32, "00:00:36,200", "https://www.bilibili.com/video/BV1CY5t6sENm/?t=36"⟩, "召唤来了暴雨倾盆"⟩]⟩
+
+def theory_Fate_lastNoLoop : Theory :=
+  ⟨"临终感知天意", ``Zhebang.Fate.Last, ``Zhebang.Fate.lastNoLoop,
+   [⟨⟨"203", 540, 540, "00:20:40,600", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=1240"⟩, "在一个人临死前"⟩,
+    ⟨⟨"203", 542, 542, "00:20:44,200", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=1244"⟩, "他对于天意的感知力就会急剧上升"⟩]⟩
+
+def theory_Providence_finiteUses : Theory :=
+  ⟨"观测天意的代价", ``Zhebang.Providence.Costs, ``Zhebang.Providence.finiteUses,
+   [⟨⟨"206", 473, 473, "00:21:30,800", "https://www.bilibili.com/video/BV1uk2vBeESw/?t=1290"⟩, "硬扛天意侵蚀观测天意是要付出巨大代价的"⟩]⟩
+
+def theory_Return_acceleratedAge : Theory :=
+  ⟨"司马懿失去护佑与衰老", ``Zhebang.Return.wearAt, ``Zhebang.Return.acceleratedAge,
+   [⟨⟨"290", 207, 207, "00:08:48,600", "https://www.bilibili.com/video/BV1kCLb68E9X/?t=528"⟩, "天意终于不再护佑司马懿了"⟩,
+    ⟨⟨"290", 208, 208, "00:08:51,000", "https://www.bilibili.com/video/BV1kCLb68E9X/?t=531"⟩, "司马懿也开始经历天意侵蚀，急速衰老"⟩]⟩
+
+def theory_Return_detachedYetLimited : Theory :=
+  ⟨"老太监与天意化身", ``Zhebang.Return.Eunuch, ``Zhebang.Return.detachedYetLimited,
+   [⟨⟨"290", 224, 224, "00:09:32,400", "https://www.bilibili.com/video/BV1kCLb68E9X/?t=572"⟩, "这老太监可能是天意爷在人间的一个化身"⟩,
+    ⟨⟨"290", 225, 225, "00:09:35,400", "https://www.bilibili.com/video/BV1kCLb68E9X/?t=575"⟩, "虽然化身不能像本体一样全知全能"⟩,
+    ⟨⟨"290", 226, 226, "00:09:38,200", "https://www.bilibili.com/video/BV1kCLb68E9X/?t=578"⟩, "却依然能以一个超然物外的视角来看待世间一切"⟩]⟩
+
+def theory_Return_psychic : Theory :=
+  ⟨"王允是天意傀儡", ``Zhebang.Return.wangYun, ``Zhebang.Return.psychic,
+   [⟨⟨"re02", 92, 92, "00:02:31,600", "https://www.bilibili.com/video/BV17PG46BEer/?t=151"⟩, "毕竟王允是天意傀儡"⟩,
+    ⟨⟨"re02", 93, 93, "00:02:33,600", "https://www.bilibili.com/video/BV17PG46BEer/?t=153"⟩, "会点心灵感应和瞬间传送应该不奇怪吧"⟩]⟩
+
+def theory_Return_missingLine : Theory :=
+  ⟨"桃园结义与灵魂锁链", ``Zhebang.Return.Peach, ``Zhebang.Return.missingLine,
+   [⟨⟨"re04", 288, 288, "00:11:07,000", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=667"⟩, "在整个桃园结义的过程中"⟩,
+    ⟨⟨"re04", 289, 289, "00:11:09,400", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=669"⟩, "只有这两句话关羽、张飞开口了"⟩,
+    ⟨⟨"re04", 291, 291, "00:11:13,200", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=673"⟩, "这两句话应该是缔结灵魂锁链的核心咒文"⟩,
+    ⟨⟨"re04", 292, 292, "00:11:16,800", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=676"⟩, "必须说出口才能生效"⟩,
+    ⟨⟨"re04", 294, 294, "00:11:21,200", "https://www.bilibili.com/video/BV1GVVY6SEBh/?t=681"⟩, "其实就是一个灵魂锁链降临的仪式"⟩]⟩
+
+def theory_Return_fork : Theory :=
+  ⟨"灵魂锁链与复仇", ``Zhebang.Return.reckoning, ``Zhebang.Return.fork,
+   [⟨⟨"236", 79, 79, "00:04:09,400", "https://www.bilibili.com/video/BV1eeFMzwELk/?t=249"⟩, "灵魂锁链有复仇机制和侵蚀斩杀机制"⟩,
+    ⟨⟨"233", 412, 412, "00:17:46,600", "https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1066"⟩, "如果你能成功复仇"⟩,
+    ⟨⟨"233", 413, 413, "00:17:48,400", "https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1068"⟩, "就有概率能逃过灵魂锁链的结算"⟩]⟩
+
+def theory_Return_endless : Theory :=
+  ⟨"衔尾蛇与周目重启", ``Zhebang.Return.cycleStart, ``Zhebang.Return.endless,
+   [⟨⟨"re01", 88, 88, "00:02:49,200", "https://www.bilibili.com/video/BV1DHG66YE1i/?t=169"⟩, "所以说，新三国是首尾相接的衔尾蛇"⟩,
+    ⟨⟨"re01", 91, 91, "00:02:58,400", "https://www.bilibili.com/video/BV1DHG66YE1i/?t=178"⟩, "这一周目结束了"⟩,
+    ⟨⟨"re01", 92, 92, "00:02:59,800", "https://www.bilibili.com/video/BV1DHG66YE1i/?t=179"⟩, "下一周目开始了"⟩,
+    ⟨⟨"re02", 312, 312, "00:11:47,000", "https://www.bilibili.com/video/BV17PG46BEer/?t=707"⟩, "新三国是一个无限轮回的世界"⟩,
+    ⟨⟨"re02", 313, 313, "00:11:49,600", "https://www.bilibili.com/video/BV17PG46BEer/?t=709"⟩, "每次天下终归司马氏之后"⟩,
+    ⟨⟨"re02", 314, 314, "00:11:51,800", "https://www.bilibili.com/video/BV17PG46BEer/?t=711"⟩, "紧跟着就是董卓独霸朝纲"⟩]⟩
+
+def theory_Return_memoryExample : Theory :=
+  ⟨"轮回记忆碎片", ``Zhebang.Return.Minority, ``Zhebang.Return.memoryExample,
+   [⟨⟨"re01", 93, 93, "00:03:01,000", "https://www.bilibili.com/video/BV1DHG66YE1i/?t=181"⟩, "但是，新的周目能保留记忆的人并不多"⟩,
+    ⟨⟨"re01", 94, 94, "00:03:04,200", "https://www.bilibili.com/video/BV1DHG66YE1i/?t=184"⟩, "即便有，可能也只是一些记忆碎片"⟩,
+    ⟨⟨"re01", 95, 95, "00:03:07,000", "https://www.bilibili.com/video/BV1DHG66YE1i/?t=187"⟩, "少数人能保留较多记忆"⟩,
+    ⟨⟨"re01", 96, 96, "00:03:09,000", "https://www.bilibili.com/video/BV1DHG66YE1i/?t=189"⟩, "并且有和天意沟通的能力"⟩]⟩
+
+def theory_Return_sameKnowledge : Theory :=
+  ⟨"刘备摆烂与曹操疯狂", ``Zhebang.Return.response, ``Zhebang.Return.sameKnowledge,
+   [⟨⟨"re02", 319, 319, "00:12:02,000", "https://www.bilibili.com/video/BV17PG46BEer/?t=722"⟩, "保留较多记忆"⟩,
+    ⟨⟨"re02", 320, 320, "00:12:03,400", "https://www.bilibili.com/video/BV17PG46BEer/?t=723"⟩, "又明知天意不可违的"⟩,
+    ⟨⟨"re02", 322, 322, "00:12:08,000", "https://www.bilibili.com/video/BV17PG46BEer/?t=728"⟩, "一种是像新三刘备那样彻底摆烂"⟩,
+    ⟨⟨"re02", 323, 323, "00:12:10,800", "https://www.bilibili.com/video/BV17PG46BEer/?t=730"⟩, "另一种就是像新三曹操这样彻底疯狂"⟩]⟩
+
+def theory_Return_breakExists : Theory :=
+  ⟨"死亡与轮回间歇", ``Zhebang.Return.Intermission, ``Zhebang.Return.breakExists,
+   [⟨⟨"re02", 332, 332, "00:12:27,800", "https://www.bilibili.com/video/BV17PG46BEer/?t=747"⟩, "所以只有在人物下线死亡的时候"⟩,
+    ⟨⟨"re02", 333, 333, "00:12:30,400", "https://www.bilibili.com/video/BV17PG46BEer/?t=750"⟩, "才能得到一定的休息时间"⟩]⟩
+
+def theory_Return_corrected : Theory :=
+  ⟨"不同周目的会盟修正", ``Zhebang.Return.assembly, ``Zhebang.Return.corrected,
+   [⟨⟨"re02", 483, 483, "00:18:08,200", "https://www.bilibili.com/video/BV17PG46BEer/?t=1088"⟩, "总会有各种偏移"⟩,
+    ⟨⟨"re02", 484, 484, "00:18:09,600", "https://www.bilibili.com/video/BV17PG46BEer/?t=1089"⟩, "这一周目可能不是由曹操召集"⟩,
+    ⟨⟨"re02", 485, 485, "00:18:12,200", "https://www.bilibili.com/video/BV17PG46BEer/?t=1092"⟩, "是由袁绍召集"⟩,
+    ⟨⟨"re02", 486, 486, "00:18:13,600", "https://www.bilibili.com/video/BV17PG46BEer/?t=1093"⟩, "曹操可能不是18路诸侯之一"⟩,
+    ⟨⟨"re02", 488, 488, "00:18:17,200", "https://www.bilibili.com/video/BV17PG46BEer/?t=1097"⟩, "但关链节点是一定要有18路诸侯"⟩,
+    ⟨⟨"re02", 491, 491, "00:18:24,800", "https://www.bilibili.com/video/BV17PG46BEer/?t=1104"⟩, "天意爷自然会出手修正的"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,

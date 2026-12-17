@@ -4,7 +4,7 @@
 
 受 [lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) 启发，本项目把 B 站 UP 主「吃蛋挞的折棒」对《新三国》的解说整理成一套虚构世界的公理，用 Lean 4 推演后果。字幕里的猜想可以作为世界设定采纳。能从已有规则推出的结论，才在相应模型中称为定理。
 
-**当前进度**　已扫描 298 期的 88,312 条折棒蓝字，保留 3,479 条候选。模型引用 175 期的 595 处字幕，均来自折棒蓝字。Lean 已验证 272 条定理。文字仍在校对。
+**当前进度**　已扫描 298 期的 88,312 条折棒蓝字，保留 3,479 条候选。原理论模型引用 175 期的 595 处字幕，均来自折棒蓝字。Lean 已验证 272 条定理。文字仍在校对。
 
 [分批理论目录](#后续分批建模) · [分期覆盖](theories/coverage.tsv) · [候选与上下文](theories/candidates.tsv) · [正式引用与视频定位](theories/sources.tsv) · [定理索引](theories/proofs.tsv)
 
@@ -20,6 +20,10 @@ cd zhebang
 已有工作副本在拉取主仓库后，运行 `git submodule update --init --recursive`。从迁移前的个人仓库克隆的用户可先执行 `git remote set-url origin https://github.com/new3-research/zhebang.git`。网页链接指向各库的最新版本，复现模型时以主仓库锁定的提交为准。
 
 ## 剧情观测库
+
+[按七类浏览](observations/categories.md) · [Lean 类型与查询示例](observations/model.md) · [结构化细项](observations/details.tsv)
+
+L0 保存双轨字幕，L1 将 162 场观测分为 296 项记录，L2 通过 189 条关联接入全部 87 条折棒原理论。每个实例都能查到场景出处、关联理论的原话和 Lean 定义。这里只登记和查验关联，不从剧情自动推出世界规律。
 
 [按理论查观测](observations/README.md) · [按期查史料与关联理论](observations/scenes.md) · [逐行反查字幕](observations/sources.tsv) · [观测数据表](observations/events.tsv)
 
@@ -135,9 +139,11 @@ python3 scripts/check.py
 python3 scripts/check_evidence.py
 python3 scripts/originals.py --check
 python3 scripts/observations.py --check
+python3 scripts/observation_models.py --check
 python3 scripts/screen.py --check
 python3 scripts/models.py --check
 lake env lean CheckModels.lean
+lake env lean CheckObservations.lean
 python3 scripts/people.py --check
 ```
 
