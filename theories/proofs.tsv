@@ -334,6 +334,17 @@ ThreeGuan.needBoth	ThreeGuan.lean	42
 ThreeGuan.temporaryOptional	ThreeGuan.lean	46
 ThreeGuan.accounted	ThreeGuan.lean	57
 ThreeGuan.compatible	ThreeGuan.lean	71
+Timelines.wolongGap	Timelines.lean	7
+Timelines.northGap	Timelines.lean	13
+Timelines.serviceGap	Timelines.lean	19
+Timelines.deadlineContext	Timelines.lean	27
+Timelines.withinMonth	Timelines.lean	33
+Timelines.returnAndBattle	Timelines.lean	37
+Timelines.equalLegs	Timelines.lean	43
+Timelines.revisedAtLeastMonth	Timelines.lean	49
+Timelines.mailLegs	Timelines.lean	53
+Timelines.assumedYears	Timelines.lean	59
+Timelines.possibleYears	Timelines.lean	63
 Traits.splitCost	Traits.lean	15
 Traits.substitute	Traits.lean	22
 Traits.abnormal	Traits.lean	32

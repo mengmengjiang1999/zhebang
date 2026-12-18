@@ -37,6 +37,7 @@ import Zhebang.Settlement
 import Zhebang.Signals
 import Zhebang.SpaceTime
 import Zhebang.ThreeGuan
+import Zhebang.Timelines
 import Zhebang.Traits
 import Zhebang.World
 
@@ -1157,6 +1158,94 @@ def theory_Marches_valleyRoundTrip : Theory :=
     ⟨⟨"284", 189, 189, "00:05:48,000", "https://www.bilibili.com/video/BV14gRRBiETx/?t=348"⟩, "那请问你派个传令兵去探消息"⟩,
     ⟨⟨"284", 191, 191, "00:05:52,400", "https://www.bilibili.com/video/BV14gRRBiETx/?t=352"⟩, "四个时辰，八个小时？"⟩]⟩
 
+def theory_Echoes_calibration : Theory :=
+  ⟨"江东时间线整体后移", ``Zhebang.Echoes.early, ``Zhebang.Echoes.calibration,
+   [⟨⟨"110", 149, 149, "00:06:48,600", "https://www.bilibili.com/video/BV1a1jSzXEag/?t=408"⟩, "被整体向后移动了8到9年"⟩,
+    ⟨⟨"113", 256, 256, "00:08:42,200", "https://www.bilibili.com/video/BV1iG7rzTEF4/?t=522"⟩, "顺延了10年嘛"⟩,
+    ⟨⟨"129", 242, 242, "00:08:55,800", "https://www.bilibili.com/video/BV1vt3gzPEAv/?t=535"⟩, "江东的公元208年"⟩,
+    ⟨⟨"129", 243, 243, "00:08:58,000", "https://www.bilibili.com/video/BV1vt3gzPEAv/?t=538"⟩, "差不多相当于真实时间线的公元200年"⟩,
+    ⟨⟨"156", 106, 106, "00:03:15,400", "https://www.bilibili.com/video/BV1LtvPzVEwY/?t=195"⟩, "他们的时间线和世界其他地方要差了七八年"⟩]⟩
+
+def theory_Scenes_jump : Theory :=
+  ⟨"天意截断时间长河", ``Zhebang.Scenes.sourceTime, ``Zhebang.Scenes.jump,
+   [⟨⟨"255", 472, 472, "00:19:19,400", "https://www.bilibili.com/video/BV16jcyz5EnL/?t=1159"⟩, "奈何新三国没有七擒孟获"⟩,
+    ⟨⟨"255", 474, 474, "00:19:24,800", "https://www.bilibili.com/video/BV16jcyz5EnL/?t=1164"⟩, "直接抹除了中间这几年的历史"⟩,
+    ⟨⟨"255", 476, 476, "00:19:30,000", "https://www.bilibili.com/video/BV16jcyz5EnL/?t=1170"⟩, "然后把前一段和后一段无缝拼接"⟩]⟩
+
+def theory_Timelines_wolongGap : Theory :=
+  ⟨"卧龙出山到夷陵蜀汉正好二十年", ``Zhebang.Timelines.wolong, ``Zhebang.Timelines.wolongGap,
+   [⟨⟨"251", 351, 351, "00:13:19,600", "https://www.bilibili.com/video/BV17XPiztEgH/?t=799"⟩, "蜀汉阵营的时间流速"⟩,
+    ⟨⟨"251", 352, 352, "00:13:21,600", "https://www.bilibili.com/video/BV17XPiztEgH/?t=801"⟩, "从卧龙出山到夷陵之战"⟩,
+    ⟨⟨"251", 353, 353, "00:13:23,400", "https://www.bilibili.com/video/BV17XPiztEgH/?t=803"⟩, "正好过去20年"⟩,
+    ⟨⟨"247", 94, 94, "00:02:33,200", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=153"⟩, "诸葛亮是公元208年出山"⟩,
+    ⟨⟨"247", 95, 95, "00:02:35,800", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=155"⟩, "夷陵之战发生在公元222年"⟩,
+    ⟨⟨"247", 96, 96, "00:02:38,800", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=158"⟩, "其实也就14年"⟩,
+    ⟨⟨"247", 101, 101, "00:02:49,400", "https://www.bilibili.com/video/BV1BDfUBUELC/?t=169"⟩, "至少过了六七年"⟩]⟩
+
+def theory_Timelines_northGap : Theory :=
+  ⟨"按成都时间北伐十年", ``Zhebang.Timelines.north, ``Zhebang.Timelines.northGap,
+   [⟨⟨"280", 13, 13, "00:00:10,600", "https://www.bilibili.com/video/BV1tDR3BJEWz/?t=10"⟩, "由于时间流速不同"⟩,
+    ⟨⟨"280", 14, 14, "00:00:12,200", "https://www.bilibili.com/video/BV1tDR3BJEWz/?t=12"⟩, "按成都时间，诸葛亮此时已北伐了10年"⟩,
+    ⟨⟨"279", 150, 150, "00:04:58,600", "https://www.bilibili.com/video/BV1gw9xBxEWd/?t=298"⟩, "首先，诸葛亮从公元228年开始北伐"⟩,
+    ⟨⟨"279", 151, 151, "00:05:01,600", "https://www.bilibili.com/video/BV1gw9xBxEWd/?t=301"⟩, "他即便北伐到死，也就6年"⟩,
+    ⟨⟨"285", 80, 80, "00:02:50,800", "https://www.bilibili.com/video/BV1CY5t6sENm/?t=170"⟩, "北伐10年的问题之前说过了啊"⟩,
+    ⟨⟨"285", 81, 81, "00:02:53,400", "https://www.bilibili.com/video/BV1CY5t6sENm/?t=173"⟩, "时间流速不同导致的"⟩]⟩
+
+def theory_Timelines_serviceGap : Theory :=
+  ⟨"孙乾追随二十三年与三十五年", ``Zhebang.Timelines.service, ``Zhebang.Timelines.serviceGap,
+   [⟨⟨"232", 228, 228, "00:08:21,800", "https://www.bilibili.com/video/BV17vztB6EAF/?t=501"⟩, "那中平三年到现在是35年啊"⟩,
+    ⟨⟨"232", 229, 229, "00:08:24,800", "https://www.bilibili.com/video/BV17vztB6EAF/?t=504"⟩, "也不是23年呢"⟩,
+    ⟨⟨"232", 230, 230, "00:08:26,600", "https://www.bilibili.com/video/BV17vztB6EAF/?t=506"⟩, "别问，问就是时间流速不同"⟩]⟩
+
+def theory_Timelines_deadlineContext : Theory :=
+  ⟨"长沙多耽误一天就到三十日之限", ``Zhebang.Timelines.changsha, ``Zhebang.Timelines.deadlineContext,
+   [⟨⟨"151", 228, 228, "00:09:19,000", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=559"⟩, "哪怕多耽误一天"⟩,
+    ⟨⟨"151", 229, 229, "00:09:20,800", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=560"⟩, "按照长沙郡这边的时间流速"⟩,
+    ⟨⟨"151", 230, 230, "00:09:23,000", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=563"⟩, "30天就过去了"⟩,
+    ⟨⟨"154", 362, 362, "00:13:52,600", "https://www.bilibili.com/video/BV1CxebzoEtQ/?t=832"⟩, "可能是长沙那边时间流速实在太快了"⟩,
+    ⟨⟨"154", 363, 363, "00:13:55,800", "https://www.bilibili.com/video/BV1CxebzoEtQ/?t=835"⟩, "刘备呆了几天"⟩,
+    ⟨⟨"154", 364, 364, "00:13:57,000", "https://www.bilibili.com/video/BV1CxebzoEtQ/?t=837"⟩, "直接又一年过去了"⟩]⟩
+
+def theory_Timelines_withinMonth : Theory :=
+  ⟨"陈宫浪迹四方至多一个月", ``Zhebang.Timelines.wander, ``Zhebang.Timelines.withinMonth,
+   [⟨⟨"026", 189, 189, "00:06:26,400", "https://www.bilibili.com/video/BV1WHqNY9EWp/?t=386"⟩, "按新三时间线最多最多一个月"⟩,
+    ⟨⟨"026", 190, 190, "00:06:29,000", "https://www.bilibili.com/video/BV1WHqNY9EWp/?t=389"⟩, "就这么短的时间内，他就能浪迹四方"⟩]⟩
+
+def theory_Timelines_returnAndBattle : Theory :=
+  ⟨"曹操不到三天抵徐州瞬移回兖州", ``Zhebang.Timelines.xuzhou, ``Zhebang.Timelines.returnAndBattle,
+   [⟨⟨"035", 206, 206, "00:07:13,200", "https://www.bilibili.com/video/BV1mFCsYwEif/?t=433"⟩, "曹操赶到徐州花了不到三天"⟩,
+    ⟨⟨"035", 207, 207, "00:07:15,800", "https://www.bilibili.com/video/BV1mFCsYwEif/?t=435"⟩, "从徐州赶回兖州是瞬移回去的"⟩,
+    ⟨⟨"035", 208, 208, "00:07:18,200", "https://www.bilibili.com/video/BV1mFCsYwEif/?t=438"⟩, "然后半天击败了吕布"⟩]⟩
+
+def theory_Timelines_equalLegs : Theory :=
+  ⟨"袁术估庐江八百里往返至少二十天", ``Zhebang.Timelines.lujiang, ``Zhebang.Timelines.equalLegs,
+   [⟨⟨"045", 83, 83, "00:02:47,000", "https://www.bilibili.com/video/BV1h1w5exEST/?t=167"⟩, "袁术是目前为止唯一一个明确说出"⟩,
+    ⟨⟨"045", 84, 84, "00:02:49,600", "https://www.bilibili.com/video/BV1h1w5exEST/?t=169"⟩, "800里路程至少需要两位数的人"⟩,
+    ⟨⟨"045", 86, 86, "00:02:54,200", "https://www.bilibili.com/video/BV1h1w5exEST/?t=174"⟩, "十天奔袭800里"⟩]⟩
+
+def theory_Timelines_revisedAtLeastMonth : Theory :=
+  ⟨"西川至许昌十日与月余两版", ``Zhebang.Timelines.xuchang, ``Zhebang.Timelines.revisedAtLeastMonth,
+   [⟨⟨"189", 358, 358, "00:13:57,400", "https://www.bilibili.com/video/BV1M81uB9EGA/?t=837"⟩, "老规矩，继续首播版"⟩,
+    ⟨⟨"189", 366, 366, "00:14:21,200", "https://www.bilibili.com/video/BV1M81uB9EGA/?t=861"⟩, "10日从西川到许昌算啥呀"⟩]⟩
+
+def theory_Timelines_mailLegs : Theory :=
+  ⟨"葭萌关到汉中首次传信两天往返", ``Zhebang.Timelines.dispatch, ``Zhebang.Timelines.mailLegs,
+   [⟨⟨"203", 101, 101, "00:02:57,800", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=177"⟩, "你着，第一次从葭萌关到汉中"⟩,
+    ⟨⟨"203", 102, 102, "00:03:00,200", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=180"⟩, "传信速度很快呀"⟩,
+    ⟨⟨"203", 103, 103, "00:03:01,600", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=181"⟩, "不是两天就能走一来回吗"⟩,
+    ⟨⟨"203", 106, 106, "00:03:06,800", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=186"⟩, "这又传一次信就过了数月了"⟩]⟩
+
+def theory_Timelines_assumedYears : Theory :=
+  ⟨"刘备入川两年或在打张鲁", ``Zhebang.Timelines.zhang, ``Zhebang.Timelines.assumedYears,
+   [⟨⟨"201", 224, 224, "00:08:42,000", "https://www.bilibili.com/video/BV1nLU1BSEc2/?t=522"⟩, "刘备率军入川已经两年了吗"⟩,
+    ⟨⟨"201", 226, 226, "00:08:47,200", "https://www.bilibili.com/video/BV1nLU1BSEc2/?t=527"⟩, "硬要说的话，可能是刘备打张鲁打了两年吧"⟩]⟩
+
+def theory_Timelines_possibleYears : Theory :=
+  ⟨"刘备入吴几天诸葛亮老了五六年", ``Zhebang.Timelines.ageing, ``Zhebang.Timelines.possibleYears,
+   [⟨⟨"244", 226, 226, "00:07:27,400", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=447"⟩, "这刘备伐吴才过去几天呐"⟩,
+    ⟨⟨"244", 232, 232, "00:07:35,600", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=455"⟩, "诸葛亮这边已经两 斑白了"⟩,
+    ⟨⟨"244", 233, 233, "00:07:38,000", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=458"⟩, "这是又过去了五六年吗？"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -1329,7 +1418,20 @@ def allTheories : List Theory := [
   theory_Marches_aboveFourHundred,
   theory_Marches_sameNightRange,
   theory_Marches_shortOfTwoHundred,
-  theory_Marches_valleyRoundTrip]
+  theory_Marches_valleyRoundTrip,
+  theory_Echoes_calibration,
+  theory_Scenes_jump,
+  theory_Timelines_wolongGap,
+  theory_Timelines_northGap,
+  theory_Timelines_serviceGap,
+  theory_Timelines_deadlineContext,
+  theory_Timelines_withinMonth,
+  theory_Timelines_returnAndBattle,
+  theory_Timelines_equalLegs,
+  theory_Timelines_revisedAtLeastMonth,
+  theory_Timelines_mailLegs,
+  theory_Timelines_assumedYears,
+  theory_Timelines_possibleYears]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -2785,7 +2887,7 @@ def obs_151_163 : Observation :=
    ⟨.dialogue, .character ⟨"关羽", "报时", "取长沙已十九天"⟩⟩,
    [⟨.dialogue, .time ⟨"受命取长沙", "称已经十九天", .before, some ⟨⟨.exact, 19⟩, .day⟩⟩⟩,
     ⟨.commentary, .time ⟨"折棒从关羽到长沙开始数", "第二次交战", .before, some ⟨⟨.exact, 2⟩, .day⟩⟩⟩],
-   [theory_Locations_faster]⟩
+   [theory_Locations_faster, theory_Timelines_deadlineContext]⟩
 
 def obs_079_95 : Observation :=
   ⟨"obs-079-95", ⟨"079", 95, 102, "00:02:47,400", "https://www.bilibili.com/video/BV1cMotYhETx/?t=167"⟩, .visualReport,
@@ -3212,7 +3314,7 @@ def obs_203_101 : Observation :=
    "折棒比较首轮信使两天来回与再次传信已过数月。",
    ⟨.commentary, .time ⟨"首次传信往返", "再次传信", .comparison, none⟩⟩,
    [],
-   [theory_LocalTime_moreOutside]⟩
+   [theory_LocalTime_moreOutside, theory_Timelines_mailLegs]⟩
 
 def obs_211_191 : Observation :=
   ⟨"obs-211-191", ⟨"211", 191, 196, "00:06:30,200", "https://www.bilibili.com/video/BV1yPmqBwEDG/?t=390"⟩, .visualReport,
@@ -3381,6 +3483,111 @@ def obs_220_54 : Observation :=
    ⟨.dialogue, .march ⟨"关羽", .reported, some "麦城", none, some ⟨.under, 200⟩, none, none, none⟩⟩,
    [],
    [theory_Marches_shortOfTwoHundred]⟩
+
+def obs_110_136 : Observation :=
+  ⟨"obs-110-136", ⟨"110", 136, 143, "00:06:15,400", "https://www.bilibili.com/video/BV1a1jSzXEag/?t=375"⟩, .commentary,
+   "孙坚中箭身亡被说成多年前，折棒回看首播版听到十年前。",
+   ⟨.commentary, .time ⟨"孙坚身亡", "荆州追述", .before, some ⟨⟨.exact, 10⟩, .year⟩⟩⟩,
+   [],
+   [theory_Echoes_calibration]⟩
+
+def obs_156_96 : Observation :=
+  ⟨"obs-156-96", ⟨"156", 96, 102, "00:02:57,400", "https://www.bilibili.com/video/BV1LtvPzVEwY/?t=177"⟩, .commentary,
+   "孙权之妹刚及笄，折棒对照孙坚已死十八年。",
+   ⟨.commentary, .time ⟨"孙坚身亡", "议婚", .before, some ⟨⟨.exact, 18⟩, .year⟩⟩⟩,
+   [],
+   [theory_Echoes_calibration]⟩
+
+def obs_255_458 : Observation :=
+  ⟨"obs-255-458", ⟨"255", 458, 476, "00:18:47,400", "https://www.bilibili.com/video/BV16jcyz5EnL/?t=1127"⟩, .commentary,
+   "曹丕败后悔未听劝，折棒指出其随即下线，中间没有演七擒孟获。",
+   ⟨.commentary, .time ⟨"伐吴失败", "曹丕下线", .before, none⟩⟩,
+   [],
+   [theory_Scenes_jump]⟩
+
+def obs_251_345 : Observation :=
+  ⟨"obs-251-345", ⟨"251", 345, 359, "00:13:11,200", "https://www.bilibili.com/video/BV17XPiztEgH/?t=791"⟩, .dialogue,
+   "刘备重提安天下的期限，说已过去二十几年。",
+   ⟨.dialogue, .time ⟨"隆中对", "夷陵之战", .before, some ⟨⟨.over, 20⟩, .year⟩⟩⟩,
+   [],
+   [theory_Timelines_wolongGap]⟩
+
+def obs_279_140 : Observation :=
+  ⟨"obs-279-140", ⟨"279", 140, 148, "00:04:38,600", "https://www.bilibili.com/video/BV1gw9xBxEWd/?t=278"⟩, .dialogue,
+   "刘禅叮嘱诸葛亮保重身体，提到这十年下来。",
+   ⟨.dialogue, .time ⟨"北伐开始", "刘禅叮嘱", .before, some ⟨⟨.exact, 10⟩, .year⟩⟩⟩,
+   [],
+   [theory_Timelines_northGap]⟩
+
+def obs_285_79 : Observation :=
+  ⟨"obs-285-79", ⟨"285", 79, 81, "00:02:46,800", "https://www.bilibili.com/video/BV1CY5t6sENm/?t=166"⟩, .dialogue,
+   "诸葛亮自述北伐十年。",
+   ⟨.dialogue, .time ⟨"北伐开始", "诸葛亮回顾", .before, some ⟨⟨.exact, 10⟩, .year⟩⟩⟩,
+   [],
+   [theory_Timelines_northGap]⟩
+
+def obs_232_218 : Observation :=
+  ⟨"obs-232-218", ⟨"232", 218, 221, "00:07:56,600", "https://www.bilibili.com/video/BV17vztB6EAF/?t=476"⟩, .dialogue,
+   "孙乾自称从中平三年起追随刘备，算来二十三年。",
+   ⟨.dialogue, .time ⟨"追随刘备", "孙乾回顾", .before, some ⟨⟨.exact, 23⟩, .year⟩⟩⟩,
+   [],
+   [theory_Timelines_serviceGap]⟩
+
+def obs_154_354 : Observation :=
+  ⟨"obs-154-354", ⟨"154", 354, 364, "00:13:37,800", "https://www.bilibili.com/video/BV1CxebzoEtQ/?t=817"⟩, .commentary,
+   "折棒按半年、一个月、三个月合计，赤壁到刘琦去世还不足一年。",
+   ⟨.commentary, .time ⟨"赤壁之战", "刘琦去世", .before, some ⟨⟨.under, 1⟩, .year⟩⟩⟩,
+   [],
+   [theory_Timelines_deadlineContext]⟩
+
+def obs_026_182 : Observation :=
+  ⟨"obs-026-182", ⟨"026", 182, 186, "00:06:08,000", "https://www.bilibili.com/video/BV1WHqNY9EWp/?t=368"⟩, .dialogue,
+   "陈宫自述寻主数月无果，又回到长安。",
+   ⟨.dialogue, .time ⟨"离开曹操", "回到长安", .before, none⟩⟩,
+   [],
+   [theory_Timelines_withinMonth]⟩
+
+def obs_035_201 : Observation :=
+  ⟨"obs-035-201", ⟨"035", 201, 203, "00:07:01,400", "https://www.bilibili.com/video/BV1mFCsYwEif/?t=421"⟩, .dialogue,
+   "曹操自述数月来在兖州和徐州两地苦战。",
+   ⟨.dialogue, .time ⟨"远征", "回顾苦战", .before, none⟩⟩,
+   [],
+   [theory_Timelines_returnAndBattle]⟩
+
+def obs_035_206 : Observation :=
+  ⟨"obs-035-206", ⟨"035", 206, 208, "00:07:13,200", "https://www.bilibili.com/video/BV1mFCsYwEif/?t=433"⟩, .commentary,
+   "折棒说赶到徐州不到三天，返兖州是瞬移，另用半天击败吕布。",
+   ⟨.commentary, .march ⟨"曹操", .reported, none, some "徐州", none, some ⟨⟨.under, 3⟩, .day⟩, none, none⟩⟩,
+   [],
+   [theory_Timelines_returnAndBattle]⟩
+
+def obs_045_72 : Observation :=
+  ⟨"obs-045-72", ⟨"045", 72, 73, "00:02:28,000", "https://www.bilibili.com/video/BV1h1w5exEST/?t=148"⟩, .dialogue,
+   "袁术说庐江距此八百多里，来回至少要二十天。里程为单程。",
+   ⟨.dialogue, .march ⟨"孙策", .expected, none, some "庐江", some ⟨.over, 800⟩, none, none, none⟩⟩,
+   [],
+   [theory_Timelines_equalLegs]⟩
+
+def obs_189_353 : Observation :=
+  ⟨"obs-189-353", ⟨"189", 353, 356, "00:13:49,600", "https://www.bilibili.com/video/BV1M81uB9EGA/?t=829"⟩, .dialogue,
+   "来人预告次日出川，月余后到许昌。",
+   ⟨.dialogue, .march ⟨"出川者", .expected, some "西川", some "许昌", none, some ⟨⟨.over, 1⟩, .month⟩, none, none⟩⟩,
+   [],
+   [theory_Timelines_revisedAtLeastMonth]⟩
+
+def obs_201_219 : Observation :=
+  ⟨"obs-201-219", ⟨"201", 219, 221, "00:08:34,200", "https://www.bilibili.com/video/BV1nLU1BSEc2/?t=514"⟩, .dialogue,
+   "刘璋回忆两年前请刘备入川抗击张鲁。",
+   ⟨.dialogue, .time ⟨"邀刘备入川", "刘璋回顾", .before, some ⟨⟨.exact, 2⟩, .year⟩⟩⟩,
+   [],
+   [theory_Timelines_assumedYears]⟩
+
+def obs_244_224 : Observation :=
+  ⟨"obs-244-224", ⟨"244", 224, 233, "00:07:23,800", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=443"⟩, .visualReport,
+   "折棒对比刘备出发前和进入江东几天后的镜头，诸葛亮两鬓已斑白。",
+   ⟨.visualReport, .time ⟨"刘备出发", "诸葛亮两鬓斑白", .before, none⟩⟩,
+   [],
+   [theory_Timelines_possibleYears]⟩
 
 def all : List Observation := [
   obs_043_190,
@@ -3672,6 +3879,21 @@ def all : List Observation := [
   obs_200_479,
   obs_248_289,
   obs_248_298,
-  obs_220_54]
+  obs_220_54,
+  obs_110_136,
+  obs_156_96,
+  obs_255_458,
+  obs_251_345,
+  obs_279_140,
+  obs_285_79,
+  obs_232_218,
+  obs_154_354,
+  obs_026_182,
+  obs_035_201,
+  obs_035_206,
+  obs_045_72,
+  obs_189_353,
+  obs_201_219,
+  obs_244_224]
 
 end Zhebang.Observations

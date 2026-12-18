@@ -351,3 +351,14 @@ open Zhebang
 #print axioms Marches.sameNightRange
 #print axioms Marches.shortOfTwoHundred
 #print axioms Marches.valleyRoundTrip
+#print axioms Timelines.wolongGap
+#print axioms Timelines.northGap
+#print axioms Timelines.serviceGap
+#print axioms Timelines.deadlineContext
+#print axioms Timelines.withinMonth
+#print axioms Timelines.returnAndBattle
+#print axioms Timelines.equalLegs
+#print axioms Timelines.revisedAtLeastMonth
+#print axioms Timelines.mailLegs
+#print axioms Timelines.assumedYears
+#print axioms Timelines.possibleYears

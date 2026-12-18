@@ -161,12 +161,24 @@ def category_page(content):
     return '\n'.join(out)
 
 
+def model_page():
+    text = (OUT / 'model.md').read_text()
+    details = rows(OUT / 'details.tsv')
+    for category in SCHEMA:
+        ids = [r[0] for r in details if r[1] == category]
+        text, count = re.subn(rf'^\| {category} \| [0-9]+ \| [0-9]+ \|',
+                              f'| {category} | {len(set(ids))} | {len(ids)} |', text, flags=re.M)
+        if count != 1:
+            raise ValueError(category)
+    return text
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
     content = generate()
-    for dest, text in [(DEST, content), (OUT / 'categories.md', category_page(content))]:
+    for dest, text in [(DEST, content), (OUT / 'model.md', model_page()), (OUT / 'categories.md', category_page(content))]:
         if args.check:
             if dest.read_text() != text:
                 raise SystemExit(f'请刷新 {dest}')

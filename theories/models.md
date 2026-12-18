@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-171 条原理论 · 602 条蓝字摘录
+184 条原理论 · 651 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -211,3 +211,16 @@
 | [赵云援军星夜步骑同速](README.md#赵云援军星夜步骑同速) | [`Marches.nightParity`](../Zhebang/Marches.lean#L101) | [`Marches.sameNightRange`](../Zhebang/Marches.lean#L103) | 仅按折棒反问假设赵云带来的步骑夜间同速。后续驰援猇亭的命令只点战骑。 |
 | [关羽出麦城星夜近二百里](README.md#关羽出麦城星夜近二百里) | [`Marches.maicheng`](../Zhebang/Marches.lean#L107) | [`Marches.shortOfTwoHundred`](../Zhebang/Marches.lean#L109) | 保留“快二百里”的上界，折棒口头取整为二百里。未给出整夜或整日的持续时间。 |
 | [祁山大营至上方谷往返四个时辰](README.md#祁山大营至上方谷往返四个时辰) | [`Marches.roundHours`](../Zhebang/Marches.lean#L112) | [`Marches.valleyRoundTrip`](../Zhebang/Marches.lean#L114) | 仅按折棒的条件句计算，若单程两个时辰，往返不计停留为八小时。原片说两个时辰内到不了。 |
+| [江东时间线整体后移](README.md#江东时间线整体后移) | [`Echoes.early`](../Zhebang/Echoes.lean#L6) | [`Echoes.calibration`](../Zhebang/Echoes.lean#L10) | 八九年、十年、七八年分期登记。以208年约当200年校准，取八年符合两组区间。 |
+| [天意截断时间长河](README.md#天意截断时间长河) | [`Scenes.sourceTime`](../Zhebang/Scenes.lean#L61) | [`Scenes.jump`](../Zhebang/Scenes.lean#L62) | 折棒用裁掉七擒孟获所在的几年解释伐吴失败后曹丕下线。没有指定删去多少年。 |
+| [卧龙出山到夷陵蜀汉正好二十年](README.md#卧龙出山到夷陵蜀汉正好二十年) | [`Timelines.wolong`](../Zhebang/Timelines.lean#L6) | [`Timelines.wolongGap`](../Zhebang/Timelines.lean#L7) | 原片说二十几年，折棒取正好二十年，与他按208至222年算的十四年对照。 |
+| [按成都时间北伐十年](README.md#按成都时间北伐十年) | [`Timelines.north`](../Zhebang/Timelines.lean#L12) | [`Timelines.northGap`](../Zhebang/Timelines.lean#L13) | 十年按成都时间结算，六年是折棒从228年算至诸葛亮去世的上限。 |
+| [孙乾追随二十三年与三十五年](README.md#孙乾追随二十三年与三十五年) | [`Timelines.service`](../Zhebang/Timelines.lean#L18) | [`Timelines.serviceGap`](../Zhebang/Timelines.lean#L19) | 仅采用孙乾自报的中平三年起点，折棒将差额归于流速。 |
+| [长沙多耽误一天就到三十日之限](README.md#长沙多耽误一天就到三十日之限) | [`Timelines.changsha`](../Zhebang/Timelines.lean#L25) | [`Timelines.deadlineContext`](../Zhebang/Timelines.lean#L27) | 期限将尽和几天跨年的猜想分开记录，不能据此断言一天等于三十天。 |
+| [陈宫浪迹四方至多一个月](README.md#陈宫浪迹四方至多一个月) | [`Timelines.wander`](../Zhebang/Timelines.lean#L32) | [`Timelines.withinMonth`](../Zhebang/Timelines.lean#L33) | 陈宫自称数月，折棒按剧情先后给出一个月的上限。 |
+| [曹操不到三天抵徐州瞬移回兖州](README.md#曹操不到三天抵徐州瞬移回兖州) | [`Timelines.xuzhou`](../Zhebang/Timelines.lean#L36) | [`Timelines.returnAndBattle`](../Zhebang/Timelines.lean#L37) | 只记录去程、回程及半日击败吕布，不合计未交代的停留时间。 |
+| [袁术估庐江八百里往返至少二十天](README.md#袁术估庐江八百里往返至少二十天) | [`Timelines.lujiang`](../Zhebang/Timelines.lean#L42) | [`Timelines.equalLegs`](../Zhebang/Timelines.lean#L43) | 往返下界来自袁术，折棒按等时单程折算十天。 |
+| [西川至许昌十日与月余两版](README.md#西川至许昌十日与月余两版) | [`Timelines.xuchang`](../Zhebang/Timelines.lean#L48) | [`Timelines.revisedAtLeastMonth`](../Zhebang/Timelines.lean#L49) | 十日来自折棒复看首播版，月余来自现版台词。两者都是预估。 |
+| [葭萌关到汉中首次传信两天往返](README.md#葭萌关到汉中首次传信两天往返) | [`Timelines.dispatch`](../Zhebang/Timelines.lean#L52) | [`Timelines.mailLegs`](../Zhebang/Timelines.lean#L53) | 首次通信给的是来回总时间，单程一天须另假定两段等时。 |
+| [刘备入川两年或在打张鲁](README.md#刘备入川两年或在打张鲁) | [`Timelines.zhang`](../Zhebang/Timelines.lean#L58) | [`Timelines.assumedYears`](../Zhebang/Timelines.lean#L59) | 受邀入川已有两年是台词，整段都在打张鲁仅为猜测。 |
+| [刘备入吴几天诸葛亮老了五六年](README.md#刘备入吴几天诸葛亮老了五六年) | [`Timelines.ageing`](../Zhebang/Timelines.lean#L62) | [`Timelines.possibleYears`](../Zhebang/Timelines.lean#L63) | 五六年是折棒看两鬓变化提出的疑问，不能认作确切年龄。 |

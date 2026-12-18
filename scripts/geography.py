@@ -22,13 +22,13 @@ def read(path):
         yield from csv.reader(f, delimiter='\t')
 
 
-def render():
+def render(rules=RULES):
     scenes, theories = defaultdict(set), defaultdict(set)
     for ep, line, *_, oid, titles, url in list(read('observations/sources.tsv'))[1:]:
         scenes[ep, line].add(oid)
     for _, title, ep, stamp, text in list(read('theories/originals.tsv'))[1:]:
         theories[ep, stamp, text].add(title)
-    patterns = [(k, re.compile(v)) for k, v in RULES.items()]
+    patterns = [(k, re.compile(v)) for k, v in rules.items()]
     buf = io.StringIO()
     out = csv.writer(buf, delimiter='\t', lineterminator='\n')
     out.writerow('期号 行号 时间 轨道 线索 原文 所在观测 原话登记 视频'.split())

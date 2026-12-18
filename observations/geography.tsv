@@ -357,9 +357,9 @@
 034	493	00:16:27,400	折棒	归属	不是，跟你说兖州呢			https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=987
 035	10	00:00:05,800	折棒	距离	来到了时间流速		徐州城内慢几百倍	https://www.bilibili.com/video/BV1mFCsYwEif/?t=5
 035	131	00:04:31,000	折棒	空间	他传送回徐州之后半日就大破吕布			https://www.bilibili.com/video/BV1mFCsYwEif/?t=271
-035	202	00:07:06,000	原片	归属	在兖州和徐州两地浴血苦战			https://www.bilibili.com/video/BV1mFCsYwEif/?t=426
+035	202	00:07:06,000	原片	归属	在兖州和徐州两地浴血苦战	obs-035-201		https://www.bilibili.com/video/BV1mFCsYwEif/?t=426
 035	205	00:07:10,200	折棒	距离	徐州的时间流速是真有问题吧			https://www.bilibili.com/video/BV1mFCsYwEif/?t=430
-035	207	00:07:15,800	折棒	归属|空间	从徐州赶回兖州是瞬移回去的			https://www.bilibili.com/video/BV1mFCsYwEif/?t=435
+035	207	00:07:15,800	折棒	归属|空间	从徐州赶回兖州是瞬移回去的	obs-035-206	曹操不到三天抵徐州瞬移回兖州	https://www.bilibili.com/video/BV1mFCsYwEif/?t=435
 035	211	00:07:24,200	折棒	归属|空间	这个时候吕布也从兖州瞬移到了徐州			https://www.bilibili.com/video/BV1mFCsYwEif/?t=444
 035	213	00:07:28,800	折棒	归属	刘备接管徐州这事儿知道得一清三楚			https://www.bilibili.com/video/BV1mFCsYwEif/?t=448
 035	216	00:07:35,000	原片	归属	在兖州和徐州两地浴血苦战			https://www.bilibili.com/video/BV1mFCsYwEif/?t=455
@@ -582,8 +582,8 @@
 044	523	00:19:29,600	折棒	归属	刘备前脚到小沛，纪灵瞬间就来了			https://www.bilibili.com/video/BV1dBche3Eur/?t=1169
 045	64	00:02:06,800	折棒	距离	可以很轻松地探知几百里外的消息			https://www.bilibili.com/video/BV1h1w5exEST/?t=126
 045	81	00:02:42,600	折棒	距离	哎呀，难得新三国里面还有个会正常算路程的			https://www.bilibili.com/video/BV1h1w5exEST/?t=162
-045	84	00:02:49,600	折棒	距离	800里路程至少需要两位数的人			https://www.bilibili.com/video/BV1h1w5exEST/?t=169
-045	86	00:02:54,200	折棒	距离	十天奔袭800里			https://www.bilibili.com/video/BV1h1w5exEST/?t=174
+045	84	00:02:49,600	折棒	距离	800里路程至少需要两位数的人		袁术估庐江八百里往返至少二十天	https://www.bilibili.com/video/BV1h1w5exEST/?t=169
+045	86	00:02:54,200	折棒	距离	十天奔袭800里		袁术估庐江八百里往返至少二十天	https://www.bilibili.com/video/BV1h1w5exEST/?t=174
 045	87	00:02:55,800	折棒	空间	但比起曹操瞬移到徐州已经正常太多了			https://www.bilibili.com/video/BV1h1w5exEST/?t=175
 045	95	00:03:10,400	折棒	距离	那再加上路程貌似就很正常了			https://www.bilibili.com/video/BV1h1w5exEST/?t=190
 045	103	00:03:29,400	原片	归属|舆图	庐江两郡四县五座城池	obs-045-101		https://www.bilibili.com/video/BV1h1w5exEST/?t=209
@@ -1905,7 +1905,7 @@
 151	151	00:06:21,600	折棒	归属|舆图	你们荆南四郡的城池是复制粘贴的呀			https://www.bilibili.com/video/BV1xNYvzkE7j/?t=381
 151	171	00:07:03,200	折棒	距离	长沙的这个时间流速这么快的吗	obs-151-163	长沙高速时区	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=423
 151	172	00:07:06,200	折棒	空间	在新三国所有时区里面	obs-151-163		https://www.bilibili.com/video/BV1xNYvzkE7j/?t=426
-151	229	00:09:20,800	折棒	距离	按照长沙郡这边的时间流速			https://www.bilibili.com/video/BV1xNYvzkE7j/?t=560
+151	229	00:09:20,800	折棒	距离	按照长沙郡这边的时间流速		长沙多耽误一天就到三十日之限	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=560
 151	240	00:09:46,600	折棒	归属	之前曹操入主冀州，夸什么冀州府雄伟就罢了			https://www.bilibili.com/video/BV1xNYvzkE7j/?t=586
 151	257	00:10:28,000	原片	归属	便难得长沙一郡的民心哪			https://www.bilibili.com/video/BV1xNYvzkE7j/?t=628
 151	338	00:14:23,400	折棒	距离	这么看起来，关系忽近忽远的好像只有张飞			https://www.bilibili.com/video/BV1xNYvzkE7j/?t=863
@@ -1926,9 +1926,9 @@
 153	67	00:02:11,600	折棒	空间	不然，哪有诸葛亮耍威风的空间呢			https://www.bilibili.com/video/BV1NVeVzDEd7/?t=131
 153	369	00:14:23,400	原片	归属	刘备刚刚取下长沙四郡			https://www.bilibili.com/video/BV1NVeVzDEd7/?t=863
 154	13	00:00:11,400	原片	归属	刘备连得四郡			https://www.bilibili.com/video/BV1CxebzoEtQ/?t=11
-154	358	00:13:45,200	折棒	归属	刘备开始打荆南四郡			https://www.bilibili.com/video/BV1CxebzoEtQ/?t=825
-154	359	00:13:47,200	折棒	归属	荆南四郡打了三个月			https://www.bilibili.com/video/BV1CxebzoEtQ/?t=827
-154	362	00:13:52,600	折棒	距离	可能是长沙那边时间流速实在太快了			https://www.bilibili.com/video/BV1CxebzoEtQ/?t=832
+154	358	00:13:45,200	折棒	归属	刘备开始打荆南四郡	obs-154-354		https://www.bilibili.com/video/BV1CxebzoEtQ/?t=825
+154	359	00:13:47,200	折棒	归属	荆南四郡打了三个月	obs-154-354		https://www.bilibili.com/video/BV1CxebzoEtQ/?t=827
+154	362	00:13:52,600	折棒	距离	可能是长沙那边时间流速实在太快了	obs-154-354	长沙多耽误一天就到三十日之限	https://www.bilibili.com/video/BV1CxebzoEtQ/?t=832
 154	398	00:15:12,600	原片	距离	三万步军 五万水军东进			https://www.bilibili.com/video/BV1CxebzoEtQ/?t=912
 154	402	00:15:20,000	原片	距离	三万步军 五万水军东进			https://www.bilibili.com/video/BV1CxebzoEtQ/?t=920
 154	419	00:15:54,200	原片	归属	又令步军和水军原地驻扎待命			https://www.bilibili.com/video/BV1CxebzoEtQ/?t=954
@@ -2619,7 +2619,7 @@
 232	30	00:00:26,200	折棒	距离	自己距离天子境也只剩一步之遥了			https://www.bilibili.com/video/BV17vztB6EAF/?t=26
 232	68	00:01:43,000	折棒	距离	就这半分钟不到的路程			https://www.bilibili.com/video/BV17vztB6EAF/?t=103
 232	105	00:03:21,400	折棒	距离	能隔着几百里听兵马厮杀声			https://www.bilibili.com/video/BV17vztB6EAF/?t=201
-232	230	00:08:26,600	折棒	距离	别问，问就是时间流速不同			https://www.bilibili.com/video/BV17vztB6EAF/?t=506
+232	230	00:08:26,600	折棒	距离	别问，问就是时间流速不同		孙乾追随二十三年与三十五年	https://www.bilibili.com/video/BV17vztB6EAF/?t=506
 233	289	00:12:07,000	原片	舆图	中原根据』攻守之便皆在孙权			https://www.bilibili.com/video/BV1DS6VBoEmd/?t=727
 233	290	00:12:10,000	折棒	舆图	还在中原根据			https://www.bilibili.com/video/BV1DS6VBoEmd/?t=730
 233	292	00:12:12,800	折棒	舆图	现在的中原第一雄关是不是已经转移到荆州了			https://www.bilibili.com/video/BV1DS6VBoEmd/?t=732
@@ -2738,7 +2738,7 @@
 244	200	00:06:25,200	折棒	归属	你要是灭了曹魏，说要迁都			https://www.bilibili.com/video/BV1siZ9B6EbM/?t=385
 244	218	00:07:10,400	原片	归属	现在就想到迁都了			https://www.bilibili.com/video/BV1siZ9B6EbM/?t=430
 244	219	00:07:13,000	原片	距离	远隔两千里			https://www.bilibili.com/video/BV1siZ9B6EbM/?t=433
-244	224	00:07:23,800	折棒	距离	我在想，江东那边的时间流速			https://www.bilibili.com/video/BV1siZ9B6EbM/?t=443
+244	224	00:07:23,800	折棒	距离	我在想，江东那边的时间流速	obs-244-224		https://www.bilibili.com/video/BV1siZ9B6EbM/?t=443
 244	247	00:08:02,000	折棒	距离	你们五天撤50里			https://www.bilibili.com/video/BV1siZ9B6EbM/?t=482
 244	250	00:08:08,600	折棒	空间	那这夷陵山脉的内部结界比我想的还大呀			https://www.bilibili.com/video/BV1siZ9B6EbM/?t=488
 244	251	00:08:12,000	折棒	距离	得有将近2000里吧			https://www.bilibili.com/video/BV1siZ9B6EbM/?t=492
@@ -2797,7 +2797,7 @@
 249	523	00:20:13,600	原片	归属	关闭所有城门			https://www.bilibili.com/video/BV1kxAYzsE7D/?t=1213
 250	40	00:00:49,400	原片	归属	关闭所有城门			https://www.bilibili.com/video/BV1BFPnzmEu9/?t=49
 251	92	00:02:49,200	原片	方位	并向东吴许以重利			https://www.bilibili.com/video/BV17XPiztEgH/?t=169
-251	351	00:13:19,600	折棒	距离	蜀汉阵营的时间流速			https://www.bilibili.com/video/BV17XPiztEgH/?t=799
+251	351	00:13:19,600	折棒	距离	蜀汉阵营的时间流速	obs-251-345	卧龙出山到夷陵蜀汉正好二十年	https://www.bilibili.com/video/BV17XPiztEgH/?t=799
 252	246	00:10:19,800	折棒	方位|空间	这地界真就是江东指定坟场是吧		江东墓地随版本刷新	https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=619
 252	444	00:19:03,200	折棒	方位	都是老罗地理错误的一个集大成者			https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=1143
 252	453	00:19:24,400	折棒	距离	跨越7000里			https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=1164
@@ -3116,7 +3116,7 @@
 279	436	00:16:49,400	折棒	空间	他是怕诸葛亮开传送门瞬移到他们后方吗？			https://www.bilibili.com/video/BV1gw9xBxEWd/?t=1009
 279	445	00:17:08,800	原片	舆图	到那时 中原就可不战而定			https://www.bilibili.com/video/BV1gw9xBxEWd/?t=1028
 279	526	00:19:56,000	原片	距离	北原距此近二百里			https://www.bilibili.com/video/BV1gw9xBxEWd/?t=1196
-280	13	00:00:10,600	折棒	距离	由于时间流速不同			https://www.bilibili.com/video/BV1tDR3BJEWz/?t=10
+280	13	00:00:10,600	折棒	距离	由于时间流速不同		按成都时间北伐十年	https://www.bilibili.com/video/BV1tDR3BJEWz/?t=10
 280	49	00:01:10,200	原片	归属	魏延前往北原必经紫石谷			https://www.bilibili.com/video/BV1tDR3BJEWz/?t=70
 280	51	00:01:14,600	原片	归属	魏延前往北原必经紫石谷			https://www.bilibili.com/video/BV1tDR3BJEWz/?t=74
 280	57	00:01:27,000	折棒	归属	既然前往北原必经紫石谷			https://www.bilibili.com/video/BV1tDR3BJEWz/?t=87
@@ -3156,7 +3156,7 @@
 284	318	00:11:49,200	折棒	空间	只要这层结界还维持着		上方谷天意结界	https://www.bilibili.com/video/BV14gRRBiETx/?t=709
 284	359	00:13:26,600	折棒	距离	看来百里眼可能是蜀军这边的标配			https://www.bilibili.com/video/BV14gRRBiETx/?t=806
 284	380	00:14:34,600	原片	舆图	中原可以平定了			https://www.bilibili.com/video/BV14gRRBiETx/?t=874
-285	81	00:02:53,400	折棒	距离	时间流速不同导致的			https://www.bilibili.com/video/BV1CY5t6sENm/?t=173
+285	81	00:02:53,400	折棒	距离	时间流速不同导致的	obs-285-79	按成都时间北伐十年	https://www.bilibili.com/video/BV1CY5t6sENm/?t=173
 285	116	00:04:27,800	原片	方位	你看西南夜空			https://www.bilibili.com/video/BV1CY5t6sENm/?t=267
 285	208	00:08:41,200	折棒	归属	难道说，这个挑衅本来就是天意侵蚀的一部分？			https://www.bilibili.com/video/BV1CY5t6sENm/?t=521
 285	247	00:10:30,600	折棒	方位	其实这里还有个地理问题			https://www.bilibili.com/video/BV1CY5t6sENm/?t=630

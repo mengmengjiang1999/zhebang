@@ -17,6 +17,8 @@ sunQuestion	Ensemble	018	00:06:27,400	折棒	是不是孙坚不光是傻子	http
 sunAura	Ensemble,Traits	018	00:06:29,000	折棒	他还自带降智光环啊	https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=389
 nearby	Ensemble,Traits	018	00:06:30,800	折棒	周身一定范围内所有人跟他一块儿变傻子	https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=390
 caiElo	Abilities	020	00:00:03,600	折棒	上集说到，蔡瑁借三国ELO机制击杀孙坚	https://www.bilibili.com/video/BV1teBdYrERB/?t=3
+chenLimit	Timelines	026	00:06:26,400	折棒	按新三时间线最多最多一个月	https://www.bilibili.com/video/BV1WHqNY9EWp/?t=386
+chenWander	Timelines	026	00:06:29,000	折棒	就这么短的时间内，他就能浪迹四方	https://www.bilibili.com/video/BV1WHqNY9EWp/?t=389
 meiLink	Portals	028	00:08:31,200	折棒	长安和堳坞之间有传送门	https://www.bilibili.com/video/BV1XpBgYHE1i/?t=511
 eastSea	DragonKing	029	00:02:12,800	折棒	那徐州的东边它不是海吗	https://www.bilibili.com/video/BV1QsqfYHE8G/?t=132
 dragonKing	DragonKing	029	00:02:15,200	折棒	昨的，袁术是东海龙王啊！	https://www.bilibili.com/video/BV1QsqfYHE8G/?t=135
@@ -66,6 +68,9 @@ talkBrief	LocalTime	034	00:10:18,600	折棒	刘备和关羽张飞聊了几句	ht
 waitHours	LocalTime	034	00:10:20,600	折棒	外边儿就过去了四个小时	https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=620
 xuRecap	LocalTime	035	00:00:05,800	折棒	来到了时间流速	https://www.bilibili.com/video/BV1mFCsYwEif/?t=5
 xuSlower	LocalTime	035	00:00:07,000	折棒	慢世界其他地方几百倍的徐州城下	https://www.bilibili.com/video/BV1mFCsYwEif/?t=7
+marchThere	Timelines	035	00:07:13,200	折棒	曹操赶到徐州花了不到三天	https://www.bilibili.com/video/BV1mFCsYwEif/?t=433
+instantReturn	Timelines	035	00:07:15,800	折棒	从徐州赶回兖州是瞬移回去的	https://www.bilibili.com/video/BV1mFCsYwEif/?t=435
+halfDayWin	Timelines	035	00:07:18,200	折棒	然后半天击败了吕布	https://www.bilibili.com/video/BV1mFCsYwEif/?t=438
 mangRoute	Mangdang	036	00:07:06,200	折棒	从长安到洛阳必须经过芒砀山一带	https://www.bilibili.com/video/BV1qT6aYfEio/?t=426
 rebel	Conversion,Ensemble	037	00:00:06,200	折棒	曹操和荀彧这一对反贼开始兴高采烈的谋划	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=6
 fastScout	Marches	037	00:01:57,400	折棒	在你们奔袭500里的同时	https://www.bilibili.com/video/BV1bK6HYSEH4/?t=117
@@ -92,6 +97,9 @@ pePlace	Districts	044	00:01:14,000	折棒	取決于这个小沛现在运动到�
 peOld	Districts	044	00:01:17,000	折棒	这会儿估计是正好运动到了历史上的小沛所在处	https://www.bilibili.com/video/BV1dBche3Eur/?t=77
 peOutside	Districts	044	00:01:20,200	折棒	所以就不算徐州了	https://www.bilibili.com/video/BV1dBche3Eur/?t=80
 xuShield	Districts	044	00:01:29,400	折棒	他说小沛是徐州城的屏障	https://www.bilibili.com/video/BV1dBche3Eur/?t=89
+yuanEstimate	Timelines	045	00:02:47,000	折棒	袁术是目前为止唯一一个明确说出	https://www.bilibili.com/video/BV1h1w5exEST/?t=167
+doubleDigits	Timelines	045	00:02:49,600	折棒	800里路程至少需要两位数的人	https://www.bilibili.com/video/BV1h1w5exEST/?t=169
+tenDays	Timelines	045	00:02:54,200	折棒	十天奔袭800里	https://www.bilibili.com/video/BV1h1w5exEST/?t=174
 mixKinds	Geography	045	00:03:48,800	折棒	州、郡、县、城、关这些玩意儿是可以混着用的	https://www.bilibili.com/video/BV1h1w5exEST/?t=228
 sameName	Geography	045	00:03:53,200	折棒	一个地名既可以是州	https://www.bilibili.com/video/BV1h1w5exEST/?t=233
 asCity	Geography	045	00:03:55,000	折棒	也可以是城	https://www.bilibili.com/video/BV1h1w5exEST/?t=235
@@ -369,6 +377,9 @@ ha	Characters,Ensemble	151	00:05:59,000	折棒	不得不说，哈哈确实是黄
 changshaClock	Locations	151	00:07:03,200	折棒	长沙的这个时间流速这么快的吗	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=423
 fastZone	Locations	151	00:07:08,400	折棒	也是流速最靠前的那一档啊	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=428
 twoDays	Locations	151	00:07:10,400	折棒	关羽来长沙不就一共过去了两天时间吗	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=430
+oneMore	Timelines	151	00:09:19,000	折棒	哪怕多耽误一天	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=559
+changshaRate	Timelines	151	00:09:20,800	折棒	按照长沙郡这边的时间流速	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=560
+deadline	Timelines	151	00:09:23,000	折棒	30天就过去了	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=563
 changshaCopies	Counties	152	00:08:33,600	折棒	哦，敢情其他三个郡是长沙的分身是吧	https://www.bilibili.com/video/BV1wZYxzLEkK/?t=513
 sameFour	Counties	152	00:08:37,200	折棒	所以四个郡都长一样	https://www.bilibili.com/video/BV1wZYxzLEkK/?t=517
 hasName	Casting	153	00:05:54,800	折棒	也是当上有名有姓的人物了	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=354
@@ -376,6 +387,9 @@ liuXian	Casting	153	00:05:57,000	折棒	而且龙套哥出场演的是刘贤	htt
 jiangQin	Casting	153	00:05:59,800	折棒	唐小虎演的是蒋钦	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=359
 starlight	Network,Pace	153	00:21:20,000	折棒	星夜赶路是有加成的	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1280
 daylight	Network,Pace	153	00:21:22,200	折棒	而相对应的白天行动可能会有诸多限制	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1282
+changshaGuess	Timelines	154	00:13:52,600	折棒	可能是长沙那边时间流速实在太快了	https://www.bilibili.com/video/BV1CxebzoEtQ/?t=832
+fewDays	Timelines	154	00:13:55,800	折棒	刘备呆了几天	https://www.bilibili.com/video/BV1CxebzoEtQ/?t=835
+yearGone	Timelines	154	00:13:57,000	折棒	直接又一年过去了	https://www.bilibili.com/video/BV1CxebzoEtQ/?t=837
 pair	Discoveries,Readings	155	00:19:22,200	折棒	凡两人密谈则必被窃听	https://www.bilibili.com/video/BV1EPeHzfE3E/?t=1162
 lag	Echoes	156	00:03:15,400	折棒	他们的时间线和世界其他地方要差了七八年	https://www.bilibili.com/video/BV1LtvPzVEwY/?t=195
 earlyLink	Providence	157	00:00:46,000	折棒	然后触发灵魂锁链带死关张	https://www.bilibili.com/video/BV1duh2zDEwM/?t=46
@@ -441,6 +455,8 @@ maAgain	Itineraries	187	00:03:22,600	折棒	马超不知道为什么就跑到了
 waitRiver	Itineraries	187	00:03:25,800	折棒	然后在那边等着曹操过河	https://www.bilibili.com/video/BV1cGsSzdEfi/?t=205
 caoCross	Itineraries	187	00:03:28,000	折棒	曹操来到北岸之后	https://www.bilibili.com/video/BV1cGsSzdEfi/?t=208
 maChao	Abilities	188	00:08:24,000	折棒	马超的神智就被天意侵蚀了	https://www.bilibili.com/video/BV1AfypBEEpR/?t=504
+firstEdition	Timelines	189	00:13:57,400	折棒	老规矩，继续首播版	https://www.bilibili.com/video/BV1M81uB9EGA/?t=837
+tenToXu	Timelines	189	00:14:21,200	折棒	10日从西川到许昌算啥呀	https://www.bilibili.com/video/BV1M81uB9EGA/?t=861
 point	Atlas,Network	191	00:07:14,200	折棒	因为新三国国道本身就是传送点	https://www.bilibili.com/video/BV13s1nBdEgJ/?t=434
 bug	Network	191	00:07:17,200	折棒	所以小小的卡一个 bug	https://www.bilibili.com/video/BV13s1nBdEgJ/?t=437
 many	Network	191	00:07:19,200	折棒	就可以在这儿把己方很多人都当成窃听角色刷新	https://www.bilibili.com/video/BV13s1nBdEgJ/?t=439
@@ -464,9 +480,15 @@ liu	Cycles	200	00:16:54,000	折棒	刘备必成哀兵	https://www.bilibili.com/v
 victory	Cycles	200	00:16:55,800	折棒	西川一定会被拿下	https://www.bilibili.com/video/BV144UxB6E13/?t=1015
 slope	Cycles,Return	200	00:17:35,400	折棒	因为天意规定了庞统必须死在落凤坡呀	https://www.bilibili.com/video/BV144UxB6E13/?t=1055
 guanExpress	Marches	200	00:20:15,200	折棒	两日间奔驰800多里吗	https://www.bilibili.com/video/BV144UxB6E13/?t=1215
+yizhouYears	Timelines	201	00:08:42,000	折棒	刘备率军入川已经两年了吗	https://www.bilibili.com/video/BV1nLU1BSEc2/?t=522
+zhangGuess	Timelines	201	00:08:47,200	折棒	硬要说的话，可能是刘备打张鲁打了两年吧	https://www.bilibili.com/video/BV1nLU1BSEc2/?t=527
 gateFast	LocalTime	203	00:02:51,200	折棒	应该是葭萌关这一块儿的时间流速比较快	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=171
 gateDay	LocalTime	203	00:02:54,800	折棒	葭萌关的一天	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=174
 gateMonth	LocalTime	203	00:02:55,800	折棒	可能就是其他地方的一个月	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=175
+mailRoute	Timelines	203	00:02:57,800	折棒	你着，第一次从葭萌关到汉中	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=177
+mailFast	Timelines	203	00:03:00,200	折棒	传信速度很快呀	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=180
+mailRound	Timelines	203	00:03:01,600	折棒	不是两天就能走一来回吗	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=181
+mailLater	Timelines	203	00:03:06,800	折棒	这又传一次信就过了数月了	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=186
 near	Fate	203	00:20:40,600	折棒	在一个人临死前	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=1240
 endRoad	Fate	203	00:20:42,200	折棒	或者他走到末路的时候	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=1242
 sense	Fate	203	00:20:44,200	折棒	他对于天意的感知力就会急剧上升	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=1244
@@ -594,6 +616,9 @@ bonus	Discoveries	231	00:09:49,800	折棒	就能给军队提供每日百里的�
 increment	Discoveries	231	00:09:53,200	折棒	这里的日行百里指的是提升幅度	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=593
 base	Discoveries,Pace	231	00:09:55,800	折棒	比如基础速度是日行300里	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=595
 boost	Discoveries,Pace	231	00:09:58,200	折棒	有了荆州就能日行400里	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=598
+sunYears	Timelines	232	00:08:21,800	折棒	那中平三年到现在是35年啊	https://www.bilibili.com/video/BV17vztB6EAF/?t=501
+sunSays	Timelines	232	00:08:24,800	折棒	也不是23年呢	https://www.bilibili.com/video/BV17vztB6EAF/?t=504
+sunClock	Timelines	232	00:08:26,600	折棒	别问，问就是时间流速不同	https://www.bilibili.com/video/BV17vztB6EAF/?t=506
 currency	Claims	232	00:14:47,200	折棒	那么，根据天子贬值论可知	https://www.bilibili.com/video/BV17vztB6EAF/?t=887
 value	Claims	232	00:14:49,800	折棒	称帝的人越多，天子越不值钱	https://www.bilibili.com/video/BV17vztB6EAF/?t=889
 inflation	Claims	232	00:15:01,000	折棒	这样才能天子超发，通货膨胀	https://www.bilibili.com/video/BV17vztB6EAF/?t=901
@@ -647,6 +672,9 @@ corrected	Echoes	243	00:00:08,800	折棒	亡灵骑土程普也被天意之箭修
 campSpell	Fields	244	00:01:26,800	折棒	还能用连营之术无限生成营寨	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=86
 nextCamp	Fields	244	00:01:44,000	折棒	我在50里外给你们生成了新营寨	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=104
 inherit	Regions	244	00:01:59,400	折棒	更别说陆逊还继承了周瑜的火无敌	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=119
+wuDays	Timelines	244	00:07:27,400	折棒	这刘备伐吴才过去几天呐	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=447
+hairWhite	Timelines	244	00:07:35,600	折棒	诸葛亮这边已经两 斑白了	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=455
+ageGuess	Timelines	244	00:07:38,000	折棒	这是又过去了五六年吗？	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=458
 quan	Characters	244	00:12:19,000	折棒	孙权并不会打仗，凡战必败	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=739
 boostLu	Characters	244	00:12:21,800	折棒	这样就能更好的帮陆逊叠 Buff了	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=741
 campCount	Fields	245	00:00:06,000	折棒	不但瞬息间筑起数百座坚固营寨	https://www.bilibili.com/video/BV1zCfGBmE7C/?t=6
@@ -662,6 +690,10 @@ fiveFirst	LocalTime	245	00:18:32,400	折棒	刘备变招前是强攻了五天	ht
 threeMore	LocalTime	245	00:18:35,400	折棒	之后呢，这又过去了三天	https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1115
 halfMonth	LocalTime	245	00:18:37,800	折棒	5+3怎么能得出来半个月？	https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1117
 campDifference	LocalTime	245	00:18:42,800	折棒	难道在内在外都有流速差	https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1122
+departure	Timelines	247	00:02:33,200	折棒	诸葛亮是公元208年出山	https://www.bilibili.com/video/BV1BDfUBUELC/?t=153
+clockyiling	Timelines	247	00:02:35,800	折棒	夷陵之战发生在公元222年	https://www.bilibili.com/video/BV1BDfUBUELC/?t=155
+clockfourteen	Timelines	247	00:02:38,800	折棒	其实也就14年	https://www.bilibili.com/video/BV1BDfUBUELC/?t=158
+extraYears	Timelines	247	00:02:49,400	折棒	至少过了六七年	https://www.bilibili.com/video/BV1BDfUBUELC/?t=169
 cushion	Doctrine	247	00:11:39,000	折棒	但曹操他就会用垫子战术	https://www.bilibili.com/video/BV1BDfUBUELC/?t=699
 smallLoss	Doctrine	247	00:11:41,200	折棒	先小败、再大胜	https://www.bilibili.com/video/BV1BDfUBUELC/?t=701
 luStack	Doctrine	247	00:11:43,000	折棒	而陆逊这边呢	https://www.bilibili.com/video/BV1BDfUBUELC/?t=703
@@ -682,6 +714,9 @@ aura	Regions	248	00:15:36,600	折棒	陆逊在这儿把火无敌给吴军一套	
 immuneFire	Regions	248	00:15:39,600	折棒	，吴军就能立马无视一切火伤	https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=939
 younger	Traits	249	00:05:48,800	折棒	咋的，又过去十多年还逆生长啊	https://www.bilibili.com/video/BV1kxAYzsE7D/?t=348
 dawnChoice	Network	249	00:14:25,400	折棒	这个时候你们咋又不吃星夜加成啊	https://www.bilibili.com/video/BV1kxAYzsE7D/?t=865
+shuClock	Timelines	251	00:13:19,600	折棒	蜀汉阵营的时间流速	https://www.bilibili.com/video/BV17XPiztEgH/?t=799
+shuStart	Timelines	251	00:13:21,600	折棒	从卧龙出山到夷陵之战	https://www.bilibili.com/video/BV17XPiztEgH/?t=801
+shuEnd	Timelines	251	00:13:23,400	折棒	正好过去20年	https://www.bilibili.com/video/BV17XPiztEgH/?t=803
 graveSite	Fields	252	00:10:19,800	折棒	这地界真就是江东指定坟场是吧	https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=619
 sameSite	Fields	252	00:10:25,200	折棒	关键是，这同一位置的墓	https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=625
 newTomb	Fields	252	00:10:27,400	折棒	居然还能次次都不相同	https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=627
@@ -776,7 +811,11 @@ chengduRoad	Itineraries	278	00:05:50,200	折棒	苟安回成都的这条粮道	h
 mustCross	Itineraries	278	00:05:52,400	折棒	应该是必须要经过新三国国道	https://www.bilibili.com/video/BV1L9o1BAEti/?t=352
 trunkLinks	Itineraries	278	00:05:55,400	折棒	而新三国国道四通八达	https://www.bilibili.com/video/BV1L9o1BAEti/?t=355
 envoy	Itineraries	278	00:05:57,800	折棒	在传送点门口抓个魏使也合情合理	https://www.bilibili.com/video/BV1L9o1BAEti/?t=357
+startCampaign	Timelines	279	00:04:58,600	折棒	首先，诸葛亮从公元228年开始北伐	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=298
+sixCampaigns	Timelines	279	00:05:01,600	折棒	他即便北伐到死，也就6年	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=301
 sharing	Abilities	279	00:07:51,800	折棒	刘禅和诸葛亮都得到了一丝天意感召	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=471
+capitalClock	Timelines	280	00:00:10,600	折棒	由于时间流速不同	https://www.bilibili.com/video/BV1tDR3BJEWz/?t=10
+tenCampaigns	Timelines	280	00:00:12,200	折棒	按成都时间，诸葛亮此时已北伐了10年	https://www.bilibili.com/video/BV1tDR3BJEWz/?t=12
 consume	Conversion	282	00:00:06,600	折棒	蜀军粮草消耗速度极快	https://www.bilibili.com/video/BV1LuRkBUEdA/?t=6
 ganDrink	Abilities	282	00:00:13,000	折棒	也和苟安一样运粮违限，不知所踪	https://www.bilibili.com/video/BV1LuRkBUEdA/?t=13
 unlimitedWei	Conversion	282	00:19:53,000	折棒	大魏的亡灵复活术虽然能复活无尽兵马	https://www.bilibili.com/video/BV1LuRkBUEdA/?t=1193
@@ -805,6 +844,8 @@ turn	Return,Signals	285	00:00:34,400	折棒	终于成功扭转天意	https://www
 storm	Return,Signals	285	00:00:36,200	折棒	召唤来了暴雨倾盆	https://www.bilibili.com/video/BV1CY5t6sENm/?t=36
 required	Signals	285	00:01:18,000	折棒	而是说，这就是天意仪式的必然要求	https://www.bilibili.com/video/BV1CY5t6sENm/?t=78
 continueRain	Signals	285	00:01:30,800	折棒	这个雨就不下了	https://www.bilibili.com/video/BV1CY5t6sENm/?t=90
+repeatTen	Timelines	285	00:02:50,800	折棒	北伐10年的问题之前说过了啊	https://www.bilibili.com/video/BV1CY5t6sENm/?t=170
+repeatClock	Timelines	285	00:02:53,400	折棒	时间流速不同导致的	https://www.bilibili.com/video/BV1CY5t6sENm/?t=173
 routeVia	Readings	285	00:10:41,000	折棒	所以行动路线应该是祁山，汉中，五丈原	https://www.bilibili.com/video/BV1CY5t6sENm/?t=641
 jumpThere	Readings	286	00:07:19,600	折棒	这啥时候瞬移到五丈原来了	https://www.bilibili.com/video/BV1Cs526kE6B/?t=439
 noDirect	Readings	286	00:07:25,600	折棒	但是祁山是不能直通五丈原的	https://www.bilibili.com/video/BV1Cs526kE6B/?t=445

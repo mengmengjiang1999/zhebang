@@ -1,6 +1,6 @@
 # 剧情观测库
 
-290 条观测 · 关联 171/171 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+305 条观测 · 关联 184/184 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -1215,3 +1215,85 @@
 [折棒原话](../theories/README.md#祁山大营至上方谷往返四个时辰) · [`Marches.roundHours`](../Zhebang/Marches.lean#L112)
 
 - [obs-284-178](scenes.md#obs-284-178)　说起祁山大营相距八十多里，折棒回放姜维说自己从寨楼上看见上方谷太平无事。
+
+### 江东时间线整体后移
+
+[折棒原话](../theories/README.md#江东时间线整体后移) · [`Echoes.early`](../Zhebang/Echoes.lean#L6)
+
+- [obs-110-136](scenes.md#obs-110-136)　孙坚中箭身亡被说成多年前，折棒回看首播版听到十年前。
+- [obs-156-96](scenes.md#obs-156-96)　孙权之妹刚及笄，折棒对照孙坚已死十八年。
+
+### 天意截断时间长河
+
+[折棒原话](../theories/README.md#天意截断时间长河) · [`Scenes.sourceTime`](../Zhebang/Scenes.lean#L61)
+
+- [obs-255-458](scenes.md#obs-255-458)　曹丕败后悔未听劝，折棒指出其随即下线，中间没有演七擒孟获。
+
+### 卧龙出山到夷陵蜀汉正好二十年
+
+[折棒原话](../theories/README.md#卧龙出山到夷陵蜀汉正好二十年) · [`Timelines.wolong`](../Zhebang/Timelines.lean#L6)
+
+- [obs-251-345](scenes.md#obs-251-345)　刘备重提安天下的期限，说已过去二十几年。
+
+### 按成都时间北伐十年
+
+[折棒原话](../theories/README.md#按成都时间北伐十年) · [`Timelines.north`](../Zhebang/Timelines.lean#L12)
+
+- [obs-279-140](scenes.md#obs-279-140)　刘禅叮嘱诸葛亮保重身体，提到这十年下来。
+- [obs-285-79](scenes.md#obs-285-79)　诸葛亮自述北伐十年。
+
+### 孙乾追随二十三年与三十五年
+
+[折棒原话](../theories/README.md#孙乾追随二十三年与三十五年) · [`Timelines.service`](../Zhebang/Timelines.lean#L18)
+
+- [obs-232-218](scenes.md#obs-232-218)　孙乾自称从中平三年起追随刘备，算来二十三年。
+
+### 长沙多耽误一天就到三十日之限
+
+[折棒原话](../theories/README.md#长沙多耽误一天就到三十日之限) · [`Timelines.changsha`](../Zhebang/Timelines.lean#L25)
+
+- [obs-151-163](scenes.md#obs-151-163)　关羽提到三十日取长沙的期限和已过十九天。折棒按抵达后与黄忠交手的日子数出两天。
+- [obs-154-354](scenes.md#obs-154-354)　折棒按半年、一个月、三个月合计，赤壁到刘琦去世还不足一年。
+
+### 陈宫浪迹四方至多一个月
+
+[折棒原话](../theories/README.md#陈宫浪迹四方至多一个月) · [`Timelines.wander`](../Zhebang/Timelines.lean#L32)
+
+- [obs-026-182](scenes.md#obs-026-182)　陈宫自述寻主数月无果，又回到长安。
+
+### 曹操不到三天抵徐州瞬移回兖州
+
+[折棒原话](../theories/README.md#曹操不到三天抵徐州瞬移回兖州) · [`Timelines.xuzhou`](../Zhebang/Timelines.lean#L36)
+
+- [obs-035-201](scenes.md#obs-035-201)　曹操自述数月来在兖州和徐州两地苦战。
+- [obs-035-206](scenes.md#obs-035-206)　折棒说赶到徐州不到三天，返兖州是瞬移，另用半天击败吕布。
+
+### 袁术估庐江八百里往返至少二十天
+
+[折棒原话](../theories/README.md#袁术估庐江八百里往返至少二十天) · [`Timelines.lujiang`](../Zhebang/Timelines.lean#L42)
+
+- [obs-045-72](scenes.md#obs-045-72)　袁术说庐江距此八百多里，来回至少要二十天。里程为单程。
+
+### 西川至许昌十日与月余两版
+
+[折棒原话](../theories/README.md#西川至许昌十日与月余两版) · [`Timelines.xuchang`](../Zhebang/Timelines.lean#L48)
+
+- [obs-189-353](scenes.md#obs-189-353)　来人预告次日出川，月余后到许昌。
+
+### 葭萌关到汉中首次传信两天往返
+
+[折棒原话](../theories/README.md#葭萌关到汉中首次传信两天往返) · [`Timelines.dispatch`](../Zhebang/Timelines.lean#L52)
+
+- [obs-203-101](scenes.md#obs-203-101)　折棒比较首轮信使两天来回与再次传信已过数月。
+
+### 刘备入川两年或在打张鲁
+
+[折棒原话](../theories/README.md#刘备入川两年或在打张鲁) · [`Timelines.zhang`](../Zhebang/Timelines.lean#L58)
+
+- [obs-201-219](scenes.md#obs-201-219)　刘璋回忆两年前请刘备入川抗击张鲁。
+
+### 刘备入吴几天诸葛亮老了五六年
+
+[折棒原话](../theories/README.md#刘备入吴几天诸葛亮老了五六年) · [`Timelines.ageing`](../Zhebang/Timelines.lean#L62)
+
+- [obs-244-224](scenes.md#obs-244-224)　折棒对比刘备出发前和进入江东几天后的镜头，诸葛亮两鬓已斑白。

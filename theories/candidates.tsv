@@ -229,6 +229,8 @@
 026	00:02:56,600			王允自己毫不知情也就罢了	就当吕布这企武力第一人，有点特异功能	怎么随便来个故作高深的谜语人	https://www.bilibili.com/video/BV1WHqNY9EWp/?t=176
 026	00:05:50,400	World,Network		往洛阳东边跑了吧	你又是走了哪个传送门	能瞬移到长安？	https://www.bilibili.com/video/BV1WHqNY9EWp/?t=350
 026	00:05:52,200	Network		你又是走了哪个传送门	能瞬移到长安？	这陈是神行太保是吧	https://www.bilibili.com/video/BV1WHqNY9EWp/?t=352
+026	00:06:26,400		chenLimit	从他离开曹操到现在才过去多久啊	按新三时间线最多最多一个月	就这么短的时间内，他就能浪迹四方	https://www.bilibili.com/video/BV1WHqNY9EWp/?t=386
+026	00:06:29,000		chenWander	按新三时间线最多最多一个月	就这么短的时间内，他就能浪迹四方	话又说回来	https://www.bilibili.com/video/BV1WHqNY9EWp/?t=389
 026	00:06:41,600	World,Network		还是再跑远点，跑交州去	新三的传送门旅游业务挺发达呀	好家伙，你在酒馆里听人议论	https://www.bilibili.com/video/BV1WHqNY9EWp/?t=401
 026	00:07:32,400	Fate		就哪怕早一点俩小时传遍全城	这都不是世界公告了	这是全民直播吧	https://www.bilibili.com/video/BV1WHqNY9EWp/?t=452
 027	00:00:11,200	Signals		到家了才发现	为了追寻珍稀蛐蛐而混进长安的陈宫	已经在他家吃开了自助餐	https://www.bilibili.com/video/BV1GSqDYAEBL/?t=11
@@ -336,7 +338,9 @@
 035	00:00:07,000		xuSlower	来到了时间流速	慢世界其他地方几百倍的徐州城下	宴席之上，吕布只把濮阳做荥阳	https://www.bilibili.com/video/BV1mFCsYwEif/?t=7
 035	00:04:31,000	Network		曹操一天到晚就吕布匹夫匹夫的挂在嘴边	他传送回徐州之后半日就大破吕布	他凭什么惧怕吕布啊？	https://www.bilibili.com/video/BV1mFCsYwEif/?t=271
 035	00:07:10,200	SpaceTime		数月来	徐州的时间流速是真有问题吧	曹操赶到徐州花了不到三天	https://www.bilibili.com/video/BV1mFCsYwEif/?t=430
-035	00:07:15,800	Network		曹操赶到徐州花了不到三天	从徐州赶回兖州是瞬移回去的	然后半天击败了吕布	https://www.bilibili.com/video/BV1mFCsYwEif/?t=435
+035	00:07:13,200		marchThere	徐州的时间流速是真有问题吧	曹操赶到徐州花了不到三天	从徐州赶回兖州是瞬移回去的	https://www.bilibili.com/video/BV1mFCsYwEif/?t=433
+035	00:07:15,800	Network	instantReturn	曹操赶到徐州花了不到三天	从徐州赶回兖州是瞬移回去的	然后半天击败了吕布	https://www.bilibili.com/video/BV1mFCsYwEif/?t=435
+035	00:07:18,200		halfDayWin	从徐州赶回兖州是瞬移回去的	然后半天击败了吕布	然后陶谦前脚刚死	https://www.bilibili.com/video/BV1mFCsYwEif/?t=438
 035	00:07:24,200	Network		刘备第二天给他办葬礼	这个时候吕布也从兖州瞬移到了徐州	甚至对于陶谦病死	https://www.bilibili.com/video/BV1mFCsYwEif/?t=444
 035	00:16:11,800			刘备今年四岁是吧	在新三国的设定里	诸侯会盟之前，刘关张只是三个草民	https://www.bilibili.com/video/BV1mFCsYwEif/?t=971
 035	00:17:43,800			你在当阳就是那么骂的	现在这版本不是刷新了吗	多了一个王允之后	https://www.bilibili.com/video/BV1mFCsYwEif/?t=1063
@@ -433,6 +437,9 @@
 044	00:15:35,000	Cycles		吕布的辕门设计虽然射偏了	但世界意志强行推进成了命中的关键节点	自作轻薄是什么词语	https://www.bilibili.com/video/BV1dBche3Eur/?t=935
 044	00:18:29,800	Fate		孙坚死后	孙策就是下一任的江东之主	这证据要多少有多少吧	https://www.bilibili.com/video/BV1dBche3Eur/?t=1109
 045	00:00:12,200	Cycles		最后只能射中画戟之小穗	世界意志发力	太家装作没看见	https://www.bilibili.com/video/BV1h1w5exEST/?t=12
+045	00:02:47,000		yuanEstimate	如果我没记错的话	袁术是目前为止唯一一个明确说出	800里路程至少需要两位数的人	https://www.bilibili.com/video/BV1h1w5exEST/?t=167
+045	00:02:49,600		doubleDigits	袁术是目前为止唯一一个明确说出	800里路程至少需要两位数的人	虽然这个速度还是有点夸张	https://www.bilibili.com/video/BV1h1w5exEST/?t=169
+045	00:02:54,200		tenDays	虽然这个速度还是有点夸张	十天奔袭800里	但比起曹操瞬移到徐州已经正常太多了	https://www.bilibili.com/video/BV1h1w5exEST/?t=174
 045	00:02:55,800	Network		十天奔袭800里	但比起曹操瞬移到徐州已经正常太多了	当然理论上来说呢	https://www.bilibili.com/video/BV1h1w5exEST/?t=175
 045	00:02:59,000			但比起曹操瞬移到徐州已经正常太多了	当然理论上来说呢	给30天时间是不可能的	https://www.bilibili.com/video/BV1h1w5exEST/?t=179
 045	00:03:48,800		mixKinds	这是新三国最严重的毛病之一	州、郡、县、城、关这些玩意儿是可以混着用的	一个地名既可以是州	https://www.bilibili.com/video/BV1h1w5exEST/?t=228
@@ -1477,7 +1484,9 @@
 151	00:07:08,400		fastZone	在新三国所有时区里面	也是流速最靠前的那一档啊	关羽来长沙不就一共过去了两天时间吗	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=428
 151	00:07:10,400		twoDays	也是流速最靠前的那一档啊	关羽来长沙不就一共过去了两天时间吗	第一天跟黄忠打了一架	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=430
 151	00:08:07,600	Fate		你就起身，起身去哪里呀？	天意告诉你长沙已得吗	这就不得不说回原著	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=487
-151	00:09:20,800	SpaceTime		哪怕多耽误一天	按照长沙郡这边的时间流速	30天就过去了	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=560
+151	00:09:19,000		oneMore	韩玄如果不是非要斩黄忠	哪怕多耽误一天	按照长沙郡这边的时间流速	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=559
+151	00:09:20,800	SpaceTime	changshaRate	哪怕多耽误一天	按照长沙郡这边的时间流速	30天就过去了	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=560
+151	00:09:23,000		deadline	按照长沙郡这边的时间流速	30天就过去了	关键这关羽就跟听不懂话一样	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=563
 151	00:10:06,200	Characters		它有啥区别呢	原著不分胜负，新三不是被你义绝了吗	新三经典的无情铁手式射箭法	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=606
 151	00:11:32,400	Fate		这黄忠射箭就是冲着射死刘备去的	结果天意发力，把他弓给掰折了	我感觉这个出山相助是字面意思上的出山啊	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=692
 151	00:16:45,800	Fate		刘备老毛病又犯了	又开始魂游物外，窥探天意	眼前发生的一切	https://www.bilibili.com/video/BV1xNYvzkE7j/?t=1005
@@ -1505,7 +1514,9 @@
 153	00:21:20,000	Pace,Network	starlight	在新三国里面	星夜赶路是有加成的	而相对应的白天行动可能会有诸多限制	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1280
 153	00:21:22,200		daylight	星夜赶路是有加成的	而相对应的白天行动可能会有诸多限制	有各种减益效果	https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1282
 154	00:05:25,000			理直气壮、咄咄逼人	这其实是新三诸葛亮谈判的一大特点	火药味儿特别足	https://www.bilibili.com/video/BV1CxebzoEtQ/?t=325
-154	00:13:52,600	SpaceTime		这加起来也不到一年的时间呢	可能是长沙那边时间流速实在太快了	刘备呆了几天	https://www.bilibili.com/video/BV1CxebzoEtQ/?t=832
+154	00:13:52,600	SpaceTime	changshaGuess	这加起来也不到一年的时间呢	可能是长沙那边时间流速实在太快了	刘备呆了几天	https://www.bilibili.com/video/BV1CxebzoEtQ/?t=832
+154	00:13:55,800		fewDays	可能是长沙那边时间流速实在太快了	刘备呆了几天	直接又一年过去了	https://www.bilibili.com/video/BV1CxebzoEtQ/?t=835
+154	00:13:57,000		yearGone	刘备呆了几天	直接又一年过去了	原著是这样	https://www.bilibili.com/video/BV1CxebzoEtQ/?t=837
 154	00:20:27,400			给人的感觉是，大家都知道他的本事	我只要说到就能做到	我说拿走八十一州就拿走少十一州	https://www.bilibili.com/video/BV1CxebzoEtQ/?t=1227
 155	00:03:05,800	Fate		说赢了诸葛亮换来的这个文书	荆州是天意的关键节点	不可能让东吴直接讨得回来	https://www.bilibili.com/video/BV1EPeHzfE3E/?t=185
 155	00:03:39,200	Narrative		太经典了	又触发关键词了这是	周瑜和鲁肃的关系现在都烂成这样了	https://www.bilibili.com/video/BV1EPeHzfE3E/?t=219
@@ -1884,7 +1895,9 @@
 189	00:06:39,200			新三国里徐晃	不是先莫名其妙刷新到了马超	后面打完一仗之后又刷新到了河西吗	https://www.bilibili.com/video/BV1M81uB9EGA/?t=399
 189	00:06:41,600			不是先莫名其妙刷新到了马超	后面打完一仗之后又刷新到了河西吗	你不用离间计马超也投了	https://www.bilibili.com/video/BV1M81uB9EGA/?t=401
 189	00:06:51,000	Fate,Providence		这也配叫离间计？	我看叫天意侵蚀之计还差不多	再说，你管他马超有多勇猛	https://www.bilibili.com/video/BV1M81uB9EGA/?t=411
+189	00:13:57,400		firstEdition	又来一处变声期	老规矩，继续首播版	就这种小问题吧	https://www.bilibili.com/video/BV1M81uB9EGA/?t=837
 189	00:14:18,600	World,Network		西涼那帮人更是想去哪儿就去哪儿	直接走传送门，方便快捷	10日从西川到许昌算啥呀	https://www.bilibili.com/video/BV1M81uB9EGA/?t=858
+189	00:14:21,200		tenToXu	直接走传送门，方便快捷	10日从西川到许昌算啥呀	不是，你逗我呢	https://www.bilibili.com/video/BV1M81uB9EGA/?t=861
 189	00:15:24,000			咋没见你提有这方面的损耗呢	我发现新三国有一个很神奇的特点	就是有的时候吧	https://www.bilibili.com/video/BV1M81uB9EGA/?t=924
 190	00:07:12,600	Narrative		就能看出来他的来意吗	龙套哥闪亮登场	这一亮相，表情、动作就有够丰富的	https://www.bilibili.com/video/BV1Np1cB4E3B/?t=432
 190	00:08:59,200	Narrative		还是有心了呢	龙套哥以前当背景板的时候	没看出来他戏这么多	https://www.bilibili.com/video/BV1Np1cB4E3B/?t=539
@@ -2025,6 +2038,8 @@
 201	00:00:18,600	Discoveries		在临死前为刘备献生了：最后一条无上妙计	助刘备哀兵必胜	在看了上期视频的评论之后	https://www.bilibili.com/video/BV1nLU1BSEc2/?t=18
 201	00:02:40,800	Relics		关羽也没了，荆州也没了	诸葛亮都有点不想交割印绶了	奈何他刚才的话已经说出口了	https://www.bilibili.com/video/BV1nLU1BSEc2/?t=160
 201	00:08:38,600	SpaceTime		两年前	也不知道益州这边过的又是什么时间流速	刘备率军入川已经两年了吗	https://www.bilibili.com/video/BV1nLU1BSEc2/?t=518
+201	00:08:42,000		yizhouYears	也不知道益州这边过的又是什么时间流速	刘备率军入川已经两年了吗	感觉仿佛是昨天发生的事情	https://www.bilibili.com/video/BV1nLU1BSEc2/?t=522
+201	00:08:47,200		zhangGuess	感觉仿佛是昨天发生的事情	硬要说的话，可能是刘备打张鲁打了两年吧	驱虎吞虎对吧	https://www.bilibili.com/video/BV1nLU1BSEc2/?t=527
 201	00:12:01,000			之前如果不请刘备入川，抵御张鲁	那按照新三设定	张舍的威胁也是极大的	https://www.bilibili.com/video/BV1nLU1BSEc2/?t=721
 201	00:12:04,200			张舍的威胁也是极大的	按你黄权这个理论	你对邀请刘备极力地持反对意见	https://www.bilibili.com/video/BV1nLU1BSEc2/?t=724
 201	00:16:24,800	Narrative		而且就这俩镜头	马超这一队，队尾是龙套哥	队首是胡兄	https://www.bilibili.com/video/BV1nLU1BSEc2/?t=984
@@ -2052,6 +2067,10 @@
 203	00:02:51,200	SpaceTime	gateFast	那结合前两集的剧情推算	应该是葭萌关这一块儿的时间流速比较快	葭萌关的一天	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=171
 203	00:02:54,800		gateDay	应该是葭萌关这一块儿的时间流速比较快	葭萌关的一天	可能就是其他地方的一个月	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=174
 203	00:02:55,800		gateMonth	葭萌关的一天	可能就是其他地方的一个月	你着，第一次从葭萌关到汉中	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=175
+203	00:02:57,800		mailRoute	可能就是其他地方的一个月	你着，第一次从葭萌关到汉中	传信速度很快呀	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=177
+203	00:03:00,200		mailFast	你着，第一次从葭萌关到汉中	传信速度很快呀	不是两天就能走一来回吗	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=180
+203	00:03:01,600		mailRound	传信速度很快呀	不是两天就能走一来回吗	杨松挑拨离间的时候	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=181
+203	00:03:06,800		mailLater	那会儿马超才刚打几天	这又传一次信就过了数月了	难怪马超没信心：	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=186
 203	00:05:29,200			原著是有一个循序渐进的过程的	杨松每次都是派人散布流言	让流言传到张鲁耳朵里	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=329
 203	00:06:12,000	SpaceTime		还咋能让他不进入啊	借助时间流速差穿越回去啊	又是非常眼熟的一个地方啊	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=372
 203	00:18:42,800	Fate,Cycles		咋的，在这个关键节点	他被天意修正了吗	修正回原本的历史线	https://www.bilibili.com/video/BV1dMSnB3E5d/?t=1122
@@ -2525,7 +2544,9 @@
 231	00:20:16,200	Narrative		那刘备他是口是心非	他也不是锁定技，必须说反话吧	你硬要说主公生气了	https://www.bilibili.com/video/BV1LNzuBEE1z/?t=1216
 232	00:00:09,000			由于荆州丢失	刘备阵营的一系列增幅机制也随之中断	刘备从天下第一雄主的位置上跌落	https://www.bilibili.com/video/BV17vztB6EAF/?t=9
 232	00:00:15,200	Discoveries		刘备从天下第一雄主的位置上跌落	诸葛亮也再无法利用无尽资源点炼制百万雄兵	就在此时	https://www.bilibili.com/video/BV17vztB6EAF/?t=15
-232	00:08:26,600	SpaceTime		也不是23年呢	别问，问就是时间流速不同	多谢了	https://www.bilibili.com/video/BV17vztB6EAF/?t=506
+232	00:08:21,800		sunYears	其次，就算孙乾真是中平三年追随	那中平三年到现在是35年啊	也不是23年呢	https://www.bilibili.com/video/BV17vztB6EAF/?t=501
+232	00:08:24,800		sunSays	那中平三年到现在是35年啊	也不是23年呢	别问，问就是时间流速不同	https://www.bilibili.com/video/BV17vztB6EAF/?t=504
+232	00:08:26,600	SpaceTime	sunClock	也不是23年呢	别问，问就是时间流速不同	多谢了	https://www.bilibili.com/video/BV17vztB6EAF/?t=506
 232	00:09:21,800	Discoveries		或者说，刘备其实就等着	这么一个二人密谋的机会	这样可以顺理成章的把心里话说给大家听	https://www.bilibili.com/video/BV17vztB6EAF/?t=561
 232	00:12:28,200			什么流氓逻辑啊这是	再度刷新了我对诸葛亮辩论水平的认知	完全就是在强加因果呀	https://www.bilibili.com/video/BV17vztB6EAF/?t=748
 232	00:13:11,400	Narrative		是时势所逼所迫	我们三体人交流就是爽快是吧	这话能说吗？	https://www.bilibili.com/video/BV17vztB6EAF/?t=791
@@ -2748,6 +2769,9 @@
 244	00:05:59,600	Fate		当然，这也可能和东吴的成才环境有关	本事太弱的人当不了江东之主	斟酌迁都何处	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=359
 244	00:07:00,000	Fate		看不懂小抄就直说嘛	亏得天意一天到晚就给你发放作弊小纸条	结果还是啥都解读不出来	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=420
 244	00:07:23,800	Echoes,SpaceTime		难道就想不明白吗	我在想，江东那边的时间流速	到底能慢成什么样啊	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=443
+244	00:07:27,400		wuDays	到底能慢成什么样啊	这刘备伐吴才过去几天呐	刘备临走前	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=447
+244	00:07:35,600		hairWhite	进入江东势力范围之后待了几天	诸葛亮这边已经两 斑白了	这是又过去了五六年吗？	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=455
+244	00:07:38,000		ageGuess	诸葛亮这边已经两 斑白了	这是又过去了五六年吗？	你们五天撤50里	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=458
 244	00:11:52,000	Settlement		但放在新三国里就很合理嘛	陆逊搁这儿叠 Buff呢	越败越哀呀	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=712
 244	00:12:19,000		quan	孙权一去就会触发被动	孙权并不会打仗，凡战必败	这样就能更好的帮陆逊叠 Buff了	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=739
 244	00:12:21,800	Settlement	boostLu	孙权并不会打仗，凡战必败	这样就能更好的帮陆逊叠 Buff了	又是群英荟萃的一天	https://www.bilibili.com/video/BV1siZ9B6EbM/?t=741
@@ -2789,7 +2813,11 @@
 246	00:21:59,600	Echoes		那吃好了睡不好怎么办？？	如果你也经常晚上动不动就靠褪黑素续命	真的可以试试这个	https://www.bilibili.com/video/BV14DfwBAEck/?t=1319
 247	00:00:12,600	Fate		给刚刚到来的孙权一个下马威	面对现任江东之主的暗示	孙权敢怒不敢言	https://www.bilibili.com/video/BV1BDfUBUELC/?t=12
 247	00:01:26,200	Echoes,SpaceTime		话说，诸葛亮研究了见个月的作弊小纸条	嗯，在考虑到江东的时间流速问题	可能是研究了.好几年	https://www.bilibili.com/video/BV1BDfUBUELC/?t=86
+247	00:02:33,200		departure	没有20多年	诸葛亮是公元208年出山	夷陵之战发生在公元222年	https://www.bilibili.com/video/BV1BDfUBUELC/?t=153
+247	00:02:35,800		clockyiling	诸葛亮是公元208年出山	夷陵之战发生在公元222年	其实也就14年	https://www.bilibili.com/video/BV1BDfUBUELC/?t=155
+247	00:02:38,800		clockfourteen	夷陵之战发生在公元222年	其实也就14年	不过咱们前面也推测过了	https://www.bilibili.com/video/BV1BDfUBUELC/?t=158
 247	00:02:42,800	Echoes,SpaceTime		不过咱们前面也推测过了	由于江东时间流速不同	诸葛亮在这边是双过了很多年	https://www.bilibili.com/video/BV1BDfUBUELC/?t=162
+247	00:02:49,400		extraYears	现在看来这就是证据	至少过了六七年	你这安排的就很有意思	https://www.bilibili.com/video/BV1BDfUBUELC/?t=169
 247	00:04:08,200	Fate		你还是别问了	总之就是天意告诉我到时候会有10万伏兵	那我只能信了	https://www.bilibili.com/video/BV1BDfUBUELC/?t=248
 247	00:05:36,800	Fate		刘备这个蜀国是经过多方认证的	不光天意爷说过	刘备自己也承认过	https://www.bilibili.com/video/BV1BDfUBUELC/?t=336
 247	00:07:47,400	Discoveries		这都不用我多说了对吧	多么典型的二人密谋环境	司马懿都提前作內窃听角色刷新出来了	https://www.bilibili.com/video/BV1BDfUBUELC/?t=467
@@ -2857,7 +2885,9 @@
 250	00:14:50,600	Fate		不过嘛，我只能说	天意爷的思路	岂是一般观众所能理解	https://www.bilibili.com/video/BV1BFPnzmEu9/?t=890
 251	00:00:04,800	Discoveries		上回说到	诸葛两兄弟提前在家族群内密谋串通	借诸葛瑾出使的机会	https://www.bilibili.com/video/BV17XPiztEgH/?t=4
 251	00:13:06,800	Fate		这个大家都知道	因为天意早就告诉他们	那个时候他们会丢掉荆州了	https://www.bilibili.com/video/BV17XPiztEgH/?t=786
-251	00:13:19,600	SpaceTime		巧的是，在新三国里面	蜀汉阵营的时间流速	从卧龙出山到夷陵之战	https://www.bilibili.com/video/BV17XPiztEgH/?t=799
+251	00:13:19,600	SpaceTime	shuClock	巧的是，在新三国里面	蜀汉阵营的时间流速	从卧龙出山到夷陵之战	https://www.bilibili.com/video/BV17XPiztEgH/?t=799
+251	00:13:21,600		shuStart	蜀汉阵营的时间流速	从卧龙出山到夷陵之战	正好过去20年	https://www.bilibili.com/video/BV17XPiztEgH/?t=801
+251	00:13:23,400		shuEnd	从卧龙出山到夷陵之战	正好过去20年	这么看来	https://www.bilibili.com/video/BV17XPiztEgH/?t=803
 252	00:07:07,600			新三刘禅第一次出场就是在为高祖本纪	新三刘禅的智商永远背不会高祖本纪	所以刘备就一遍遍的打	https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=427
 252	00:08:26,000	Fate		送上前线烧成灰了	天意爷再次发话	看来是该修正的修正了	https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=506
 252	00:10:19,800		graveSite	他已经成为真正的川獨之主	这地界真就是江东指定坟场是吧	孙权来这儿跟逛后花园似的	https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=619
@@ -3260,6 +3290,8 @@
 278	00:18:33,800	Cycles		天意又在我不知道的时候修正了吗	怎么突然就变回演义原著的世界线了	这和刚才演的是一个剧情吗？	https://www.bilibili.com/video/BV1L9o1BAEti/?t=1113
 279	00:02:29,000	Fate		新三李严根跟诸葛亮争权	指不定是全程被天意操控	所以杀青之后就一身轻快了	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=149
 279	00:02:59,000	Narrative		幸好也快上到染了	左后面这个龙套哥略微扎眼	是啊，这肯定不是诸葛亮府上啊	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=179
+279	00:04:58,600		startCampaign	已经五出祁山了	首先，诸葛亮从公元228年开始北伐	他即便北伐到死，也就6年	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=298
+279	00:05:01,600		sixCampaigns	首先，诸葛亮从公元228年开始北伐	他即便北伐到死，也就6年	根本没有可能北伐10年	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=301
 279	00:05:07,800	SpaceTime		只能说，又不知道	按哪个地方的时间流速来结算了	其次，新三国里的诸葛亮哪里五出祁山	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=307
 279	00:05:40,200	SpaceTime		那你说有没有一种可能	其实这一个转场又时间跳跃	省略了一两次北伐的过程呢？	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=340
 279	00:07:51,800	Fate	sharing	同时诸葛亮还是刘禅的必多	刘禅和诸葛亮都得到了一丝天意感召	知道这将是诸葛亮最后一次离开成都	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=471
@@ -3271,7 +3303,8 @@
 279	00:19:06,000	Casting		唐小虎，王双，胡兄，刘封	刚才一直充当魏延副将的唐小虎姑且不提	胡兄果然是光速复活	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=1146
 279	00:19:29,000			你看就在这一集之内	马岱和杨仪全刷新出来了	本来第一次北伐就该有他们	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=1169
 279	00:21:35,600	Fate,Narrative		诸葛亮自己也在梦中	好吧，那么随着诸葛亮接收到新的天意小纸条.	本期内容差不多就到这里了	https://www.bilibili.com/video/BV1gw9xBxEWd/?t=1295
-280	00:00:10,600	SpaceTime		开始最后一次北伐	由于时间流速不同	按成都时间，诸葛亮此时已北伐了10年	https://www.bilibili.com/video/BV1tDR3BJEWz/?t=10
+280	00:00:10,600	SpaceTime	capitalClock	开始最后一次北伐	由于时间流速不同	按成都时间，诸葛亮此时已北伐了10年	https://www.bilibili.com/video/BV1tDR3BJEWz/?t=10
+280	00:00:12,200		tenCampaigns	由于时间流速不同	按成都时间，诸葛亮此时已北伐了10年	与此同时，郑文施展诈降之计	https://www.bilibili.com/video/BV1tDR3BJEWz/?t=12
 280	00:00:31,000	Fate,Narrative		诸葛亮回到前线后	日常接收到天意小纸条	成功看破真相	https://www.bilibili.com/video/BV1tDR3BJEWz/?t=31
 280	00:01:17,200	Fate		紫石谷不知道是个什么地方	毕竟这一段儿都是天意扭曲之后的新剧情	但郑文骗魏延的时候说	https://www.bilibili.com/video/BV1tDR3BJEWz/?t=77
 280	00:01:59,400	Network,Regions		姜维王平怎么移动到伏兵后面呀	是传统的光学隐身，还是瞬间移动？	哦，原来这个地方就是紫石谷吗	https://www.bilibili.com/video/BV1tDR3BJEWz/?t=119
@@ -3355,7 +3388,8 @@
 285	00:01:24,200	Signals		这个召唤天意爷降下无边大水的仪式	在执行完大魏合唱团的部分后	就要求司马懿必须保持自刎归天	https://www.bilibili.com/video/BV1CY5t6sENm/?t=84
 285	00:01:30,800		continueRain	只要他把剑放下来	这个雨就不下了	这话听起来有一点别扭	https://www.bilibili.com/video/BV1CY5t6sENm/?t=90
 285	00:02:36,200	Fate		另外这诸葛亮还好意思说呢	本来天意爷是帮你的	谁叫你大言不惭的非得说	https://www.bilibili.com/video/BV1CY5t6sENm/?t=156
-285	00:02:53,400	SpaceTime		北伐10年的问题之前说过了啊	时间流速不同导致的	六出祁山，好像又多了一次	https://www.bilibili.com/video/BV1CY5t6sENm/?t=173
+285	00:02:50,800		repeatTen	就让你着一看到底能救不能救	北伐10年的问题之前说过了啊	时间流速不同导致的	https://www.bilibili.com/video/BV1CY5t6sENm/?t=170
+285	00:02:53,400	SpaceTime	repeatClock	北伐10年的问题之前说过了啊	时间流速不同导致的	六出祁山，好像又多了一次	https://www.bilibili.com/video/BV1CY5t6sENm/?t=173
 285	00:04:17,600	Fate		司马懿自打出场以来	就对天意笃信不疑	着有天意加持死不了	https://www.bilibili.com/video/BV1CY5t6sENm/?t=257
 285	00:04:19,200	Fate		就对天意笃信不疑	着有天意加持死不了	狂的都没边儿了	https://www.bilibili.com/video/BV1CY5t6sENm/?t=259
 285	00:05:58,600	Fate,Providence		重要人物下线之前	会因天意侵蚀而急剧衰老	通常表现一夜白头	https://www.bilibili.com/video/BV1CY5t6sENm/?t=358

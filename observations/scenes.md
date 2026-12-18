@@ -82,6 +82,14 @@
 
 关联理论　[孙坚的降智光环](README.md#孙坚的降智光环)
 
+### obs-026-182
+
+[026 · 00:06:08](https://www.bilibili.com/video/BV1WHqNY9EWp/?t=368) · [双轨字幕 L182–186](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/026/context.tsv?plain=1#L182-L186) · 台词
+
+陈宫自述寻主数月无果，又回到长安。
+
+关联理论　[陈宫浪迹四方至多一个月](README.md#陈宫浪迹四方至多一个月)
+
 ### obs-028-218
 
 [028 · 00:08:04](https://www.bilibili.com/video/BV1XpBgYHE1i/?t=484) · [双轨字幕 L218–220](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/028/context.tsv?plain=1#L218-L220) · 台词
@@ -169,6 +177,22 @@
 折棒对照徐州城内半日与曹操从徐州回兖州击败吕布的经过。
 
 关联理论　[徐州城内慢几百倍](README.md#徐州城内慢几百倍)
+
+### obs-035-201
+
+[035 · 00:07:01](https://www.bilibili.com/video/BV1mFCsYwEif/?t=421) · [双轨字幕 L201–203](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/035/context.tsv?plain=1#L201-L203) · 台词
+
+曹操自述数月来在兖州和徐州两地苦战。
+
+关联理论　[曹操不到三天抵徐州瞬移回兖州](README.md#曹操不到三天抵徐州瞬移回兖州)
+
+### obs-035-206
+
+[035 · 00:07:13](https://www.bilibili.com/video/BV1mFCsYwEif/?t=433) · [双轨字幕 L206–208](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/035/context.tsv?plain=1#L206-L208) · 转述
+
+折棒说赶到徐州不到三天，返兖州是瞬移，另用半天击败吕布。
+
+关联理论　[曹操不到三天抵徐州瞬移回兖州](README.md#曹操不到三天抵徐州瞬移回兖州)
 
 ### obs-036-220
 
@@ -281,6 +305,14 @@
 陈宫说小沛一旦失守，徐州城就失去屏障。
 
 关联理论　[徐州小沛双重罗生门](README.md#徐州小沛双重罗生门) · [袁术与曹操攻徐州的不同前置条件](README.md#袁术与曹操攻徐州的不同前置条件)
+
+### obs-045-72
+
+[045 · 00:02:28](https://www.bilibili.com/video/BV1h1w5exEST/?t=148) · [双轨字幕 L72–73](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/045/context.tsv?plain=1#L72-L73) · 台词
+
+袁术说庐江距此八百多里，来回至少要二十天。里程为单程。
+
+关联理论　[袁术估庐江八百里往返至少二十天](README.md#袁术估庐江八百里往返至少二十天)
 
 ### obs-045-101
 
@@ -922,6 +954,14 @@
 
 关联理论　[新三国道与传送门](README.md#新三国道与传送门) · [曹操普通部队日行五百里](README.md#曹操普通部队日行五百里) · [官渡之后曹军骑兵被削速](README.md#官渡之后曹军骑兵被削速)
 
+### obs-110-136
+
+[110 · 00:06:15](https://www.bilibili.com/video/BV1a1jSzXEag/?t=375) · [双轨字幕 L136–143](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/110/context.tsv?plain=1#L136-L143) · 转述
+
+孙坚中箭身亡被说成多年前，折棒回看首播版听到十年前。
+
+关联理论　[江东时间线整体后移](README.md#江东时间线整体后移)
+
 ### obs-111-210
 
 [111 · 00:07:30](https://www.bilibili.com/video/BV1ctjBziEV1/?t=450) · [双轨字幕 L210–215](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/111/context.tsv?plain=1#L210-L215) · 台词
@@ -1112,7 +1152,7 @@
 
 关羽提到三十日取长沙的期限和已过十九天。折棒按抵达后与黄忠交手的日子数出两天。
 
-关联理论　[长沙高速时区](README.md#长沙高速时区)
+关联理论　[长沙高速时区](README.md#长沙高速时区) · [长沙多耽误一天就到三十日之限](README.md#长沙多耽误一天就到三十日之限)
 
 ### obs-152-193
 
@@ -1138,6 +1178,14 @@
 
 关联理论　[星夜赶路加成](README.md#星夜赶路加成)
 
+### obs-154-354
+
+[154 · 00:13:37](https://www.bilibili.com/video/BV1CxebzoEtQ/?t=817) · [双轨字幕 L354–364](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/154/context.tsv?plain=1#L354-L364) · 转述
+
+折棒按半年、一个月、三个月合计，赤壁到刘琦去世还不足一年。
+
+关联理论　[长沙多耽误一天就到三十日之限](README.md#长沙多耽误一天就到三十日之限)
+
 ### obs-155-434
 
 [155 · 00:18:49](https://www.bilibili.com/video/BV1EPeHzfE3E/?t=1129) · [双轨字幕 L434–446](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/155/context.tsv?plain=1#L434-L446) · 台词
@@ -1145,6 +1193,14 @@
 吕先生向刘备提亲，席间插入一句茶烫。折棒指出诸葛亮此时正听着两人说话。
 
 关联理论　[二人密谋触发窃听](README.md#二人密谋触发窃听)
+
+### obs-156-96
+
+[156 · 00:02:57](https://www.bilibili.com/video/BV1LtvPzVEwY/?t=177) · [双轨字幕 L96–102](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/156/context.tsv?plain=1#L96-L102) · 转述
+
+孙权之妹刚及笄，折棒对照孙坚已死十八年。
+
+关联理论　[江东时间线整体后移](README.md#江东时间线整体后移)
 
 ### obs-158-207
 
@@ -1322,6 +1378,14 @@
 
 关联理论　[马超在渭水北岸等曹操](README.md#马超在渭水北岸等曹操)
 
+### obs-189-353
+
+[189 · 00:13:49](https://www.bilibili.com/video/BV1M81uB9EGA/?t=829) · [双轨字幕 L353–356](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/189/context.tsv?plain=1#L353-L356) · 台词
+
+来人预告次日出川，月余后到许昌。
+
+关联理论　[西川至许昌十日与月余两版](README.md#西川至许昌十日与月余两版)
+
 ### obs-191-202
 
 [191 · 00:06:46](https://www.bilibili.com/video/BV13s1nBdEgJ/?t=406) · [双轨字幕 L202–211](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/191/context.tsv?plain=1#L202-L211) · 画面
@@ -1386,6 +1450,14 @@
 
 关联理论　[关平星夜两日八百多里](README.md#关平星夜两日八百多里)
 
+### obs-201-219
+
+[201 · 00:08:34](https://www.bilibili.com/video/BV1nLU1BSEc2/?t=514) · [双轨字幕 L219–221](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/201/context.tsv?plain=1#L219-L221) · 台词
+
+刘璋回忆两年前请刘备入川抗击张鲁。
+
+关联理论　[刘备入川两年或在打张鲁](README.md#刘备入川两年或在打张鲁)
+
 ### obs-203-90
 
 [203 · 00:02:35](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=155) · [双轨字幕 L90–95](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/203/context.tsv?plain=1#L90-L95) · 台词
@@ -1400,7 +1472,7 @@
 
 折棒比较首轮信使两天来回与再次传信已过数月。
 
-关联理论　[葭萌关、西川与江东里面一天外界一月](README.md#葭萌关西川与江东里面一天外界一月)
+关联理论　[葭萌关、西川与江东里面一天外界一月](README.md#葭萌关西川与江东里面一天外界一月) · [葭萌关到汉中首次传信两天往返](README.md#葭萌关到汉中首次传信两天往返)
 
 ### obs-203-528
 
@@ -1690,6 +1762,14 @@
 
 关联理论　[新三国道与传送门](README.md#新三国道与传送门) · [荆州核心传送门](README.md#荆州核心传送门) · [日行三百里与荆州加成](README.md#日行三百里与荆州加成)
 
+### obs-232-218
+
+[232 · 00:07:56](https://www.bilibili.com/video/BV17vztB6EAF/?t=476) · [双轨字幕 L218–221](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/232/context.tsv?plain=1#L218-L221) · 台词
+
+孙乾自称从中平三年起追随刘备，算来二十三年。
+
+关联理论　[孙乾追随二十三年与三十五年](README.md#孙乾追随二十三年与三十五年)
+
 ### obs-233-298
 
 [233 · 00:12:33](https://www.bilibili.com/video/BV1DS6VBoEmd/?t=753) · [双轨字幕 L298–302](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/233/context.tsv?plain=1#L298-L302) · 台词
@@ -1761,6 +1841,14 @@
 守五天后可继续后撤，五十里外将备好第四道营寨。
 
 关联理论　[陆逊无限连营](README.md#陆逊无限连营) · [夷陵两千里空间结界](README.md#夷陵两千里空间结界)
+
+### obs-244-224
+
+[244 · 00:07:23](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=443) · [双轨字幕 L224–233](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/244/context.tsv?plain=1#L224-L233) · 画面
+
+折棒对比刘备出发前和进入江东几天后的镜头，诸葛亮两鬓已斑白。
+
+关联理论　[刘备入吴几天诸葛亮老了五六年](README.md#刘备入吴几天诸葛亮老了五六年)
 
 ### obs-245-16
 
@@ -1882,6 +1970,14 @@
 
 关联理论　[江东大都督的代价](README.md#江东大都督的代价)
 
+### obs-251-345
+
+[251 · 00:13:11](https://www.bilibili.com/video/BV17XPiztEgH/?t=791) · [双轨字幕 L345–359](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/251/context.tsv?plain=1#L345-L359) · 台词
+
+刘备重提安天下的期限，说已过去二十几年。
+
+关联理论　[卧龙出山到夷陵蜀汉正好二十年](README.md#卧龙出山到夷陵蜀汉正好二十年)
+
 ### obs-252-247
 
 [252 · 00:10:23](https://www.bilibili.com/video/BV1rMPbz5EnJ/?t=623) · [双轨字幕 L247–249](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/252/context.tsv?plain=1#L247-L249) · 画面
@@ -1905,6 +2001,14 @@
 臣子因伐蜀无功请罪，皇帝却说祸在孙权，让他不必自责。
 
 关联理论　[孙权锁定技祸首](README.md#孙权锁定技祸首)
+
+### obs-255-458
+
+[255 · 00:18:47](https://www.bilibili.com/video/BV16jcyz5EnL/?t=1127) · [双轨字幕 L458–476](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/255/context.tsv?plain=1#L458-L476) · 转述
+
+曹丕败后悔未听劝，折棒指出其随即下线，中间没有演七擒孟获。
+
+关联理论　[天意截断时间长河](README.md#天意截断时间长河)
 
 ### obs-256-9
 
@@ -2050,6 +2154,14 @@
 
 关联理论　[苟安返成都的粮道必经新三国道](README.md#苟安返成都的粮道必经新三国道)
 
+### obs-279-140
+
+[279 · 00:04:38](https://www.bilibili.com/video/BV1gw9xBxEWd/?t=278) · [双轨字幕 L140–148](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/279/context.tsv?plain=1#L140-L148) · 台词
+
+刘禅叮嘱诸葛亮保重身体，提到这十年下来。
+
+关联理论　[按成都时间北伐十年](README.md#按成都时间北伐十年)
+
 ### obs-283-254
 
 [283 · 00:08:05](https://www.bilibili.com/video/BV1nBdABJEvC/?t=485) · [双轨字幕 L254–257](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/283/context.tsv?plain=1#L254-L257) · 台词
@@ -2089,6 +2201,14 @@
 上方谷火起，魏军齐唱风萧萧兮易水寒，司马懿正要自刎时下起暴雨。三件事按解说顺序记录。
 
 关联理论　[天意降临与大魏合唱团](README.md#天意降临与大魏合唱团)
+
+### obs-285-79
+
+[285 · 00:02:46](https://www.bilibili.com/video/BV1CY5t6sENm/?t=166) · [双轨字幕 L79–81](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/285/context.tsv?plain=1#L79-L81) · 台词
+
+诸葛亮自述北伐十年。
+
+关联理论　[按成都时间北伐十年](README.md#按成都时间北伐十年)
 
 ### obs-287-74
 

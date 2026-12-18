@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 171 条说法 · 602 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 184 条说法 · 651 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -882,6 +882,120 @@
 - [284 · 05:44](https://www.bilibili.com/video/BV14gRRBiETx/?t=344)　如果祁山大营到上方谷需要两个时辰
 - [284 · 05:48](https://www.bilibili.com/video/BV14gRRBiETx/?t=348)　那请问你派个传令兵去探消息
 - [284 · 05:52](https://www.bilibili.com/video/BV14gRRBiETx/?t=352)　四个时辰，八个小时？
+
+### 江东时间线整体后移
+
+[关联剧情观测](../observations/README.md#江东时间线整体后移)
+
+- [110 · 06:48](https://www.bilibili.com/video/BV1a1jSzXEag/?t=408)　被整体向后移动了8到9年
+- [113 · 08:42](https://www.bilibili.com/video/BV1iG7rzTEF4/?t=522)　顺延了10年嘛
+- [129 · 08:55](https://www.bilibili.com/video/BV1vt3gzPEAv/?t=535)　江东的公元208年
+- [129 · 08:58](https://www.bilibili.com/video/BV1vt3gzPEAv/?t=538)　差不多相当于真实时间线的公元200年
+- [156 · 03:15](https://www.bilibili.com/video/BV1LtvPzVEwY/?t=195)　他们的时间线和世界其他地方要差了七八年
+
+### 天意截断时间长河
+
+[关联剧情观测](../observations/README.md#天意截断时间长河)
+
+- [255 · 19:19](https://www.bilibili.com/video/BV16jcyz5EnL/?t=1159)　奈何新三国没有七擒孟获
+- [255 · 19:24](https://www.bilibili.com/video/BV16jcyz5EnL/?t=1164)　直接抹除了中间这几年的历史
+- [255 · 19:30](https://www.bilibili.com/video/BV16jcyz5EnL/?t=1170)　然后把前一段和后一段无缝拼接
+
+### 卧龙出山到夷陵蜀汉正好二十年
+
+[关联剧情观测](../observations/README.md#卧龙出山到夷陵蜀汉正好二十年)
+
+- [251 · 13:19](https://www.bilibili.com/video/BV17XPiztEgH/?t=799)　蜀汉阵营的时间流速
+- [251 · 13:21](https://www.bilibili.com/video/BV17XPiztEgH/?t=801)　从卧龙出山到夷陵之战
+- [251 · 13:23](https://www.bilibili.com/video/BV17XPiztEgH/?t=803)　正好过去20年
+- [247 · 02:33](https://www.bilibili.com/video/BV1BDfUBUELC/?t=153)　诸葛亮是公元208年出山
+- [247 · 02:35](https://www.bilibili.com/video/BV1BDfUBUELC/?t=155)　夷陵之战发生在公元222年
+- [247 · 02:38](https://www.bilibili.com/video/BV1BDfUBUELC/?t=158)　其实也就14年
+- [247 · 02:49](https://www.bilibili.com/video/BV1BDfUBUELC/?t=169)　至少过了六七年
+
+### 按成都时间北伐十年
+
+[关联剧情观测](../observations/README.md#按成都时间北伐十年)
+
+- [280 · 00:10](https://www.bilibili.com/video/BV1tDR3BJEWz/?t=10)　由于时间流速不同
+- [280 · 00:12](https://www.bilibili.com/video/BV1tDR3BJEWz/?t=12)　按成都时间，诸葛亮此时已北伐了10年
+- [279 · 04:58](https://www.bilibili.com/video/BV1gw9xBxEWd/?t=298)　首先，诸葛亮从公元228年开始北伐
+- [279 · 05:01](https://www.bilibili.com/video/BV1gw9xBxEWd/?t=301)　他即便北伐到死，也就6年
+- [285 · 02:50](https://www.bilibili.com/video/BV1CY5t6sENm/?t=170)　北伐10年的问题之前说过了啊
+- [285 · 02:53](https://www.bilibili.com/video/BV1CY5t6sENm/?t=173)　时间流速不同导致的
+
+### 孙乾追随二十三年与三十五年
+
+[关联剧情观测](../observations/README.md#孙乾追随二十三年与三十五年)
+
+- [232 · 08:21](https://www.bilibili.com/video/BV17vztB6EAF/?t=501)　那中平三年到现在是35年啊
+- [232 · 08:24](https://www.bilibili.com/video/BV17vztB6EAF/?t=504)　也不是23年呢
+- [232 · 08:26](https://www.bilibili.com/video/BV17vztB6EAF/?t=506)　别问，问就是时间流速不同
+
+### 长沙多耽误一天就到三十日之限
+
+[关联剧情观测](../observations/README.md#长沙多耽误一天就到三十日之限)
+
+- [151 · 09:19](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=559)　哪怕多耽误一天
+- [151 · 09:20](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=560)　按照长沙郡这边的时间流速
+- [151 · 09:23](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=563)　30天就过去了
+- [154 · 13:52](https://www.bilibili.com/video/BV1CxebzoEtQ/?t=832)　可能是长沙那边时间流速实在太快了
+- [154 · 13:55](https://www.bilibili.com/video/BV1CxebzoEtQ/?t=835)　刘备呆了几天
+- [154 · 13:57](https://www.bilibili.com/video/BV1CxebzoEtQ/?t=837)　直接又一年过去了
+
+### 陈宫浪迹四方至多一个月
+
+[关联剧情观测](../observations/README.md#陈宫浪迹四方至多一个月)
+
+- [026 · 06:26](https://www.bilibili.com/video/BV1WHqNY9EWp/?t=386)　按新三时间线最多最多一个月
+- [026 · 06:29](https://www.bilibili.com/video/BV1WHqNY9EWp/?t=389)　就这么短的时间内，他就能浪迹四方
+
+### 曹操不到三天抵徐州瞬移回兖州
+
+[关联剧情观测](../observations/README.md#曹操不到三天抵徐州瞬移回兖州)
+
+- [035 · 07:13](https://www.bilibili.com/video/BV1mFCsYwEif/?t=433)　曹操赶到徐州花了不到三天
+- [035 · 07:15](https://www.bilibili.com/video/BV1mFCsYwEif/?t=435)　从徐州赶回兖州是瞬移回去的
+- [035 · 07:18](https://www.bilibili.com/video/BV1mFCsYwEif/?t=438)　然后半天击败了吕布
+
+### 袁术估庐江八百里往返至少二十天
+
+[关联剧情观测](../observations/README.md#袁术估庐江八百里往返至少二十天)
+
+- [045 · 02:47](https://www.bilibili.com/video/BV1h1w5exEST/?t=167)　袁术是目前为止唯一一个明确说出
+- [045 · 02:49](https://www.bilibili.com/video/BV1h1w5exEST/?t=169)　800里路程至少需要两位数的人
+- [045 · 02:54](https://www.bilibili.com/video/BV1h1w5exEST/?t=174)　十天奔袭800里
+
+### 西川至许昌十日与月余两版
+
+[关联剧情观测](../observations/README.md#西川至许昌十日与月余两版)
+
+- [189 · 13:57](https://www.bilibili.com/video/BV1M81uB9EGA/?t=837)　老规矩，继续首播版
+- [189 · 14:21](https://www.bilibili.com/video/BV1M81uB9EGA/?t=861)　10日从西川到许昌算啥呀
+
+### 葭萌关到汉中首次传信两天往返
+
+[关联剧情观测](../observations/README.md#葭萌关到汉中首次传信两天往返)
+
+- [203 · 02:57](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=177)　你着，第一次从葭萌关到汉中
+- [203 · 03:00](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=180)　传信速度很快呀
+- [203 · 03:01](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=181)　不是两天就能走一来回吗
+- [203 · 03:06](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=186)　这又传一次信就过了数月了
+
+### 刘备入川两年或在打张鲁
+
+[关联剧情观测](../observations/README.md#刘备入川两年或在打张鲁)
+
+- [201 · 08:42](https://www.bilibili.com/video/BV1nLU1BSEc2/?t=522)　刘备率军入川已经两年了吗
+- [201 · 08:47](https://www.bilibili.com/video/BV1nLU1BSEc2/?t=527)　硬要说的话，可能是刘备打张鲁打了两年吧
+
+### 刘备入吴几天诸葛亮老了五六年
+
+[关联剧情观测](../observations/README.md#刘备入吴几天诸葛亮老了五六年)
+
+- [244 · 07:27](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=447)　这刘备伐吴才过去几天呐
+- [244 · 07:35](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=455)　诸葛亮这边已经两 斑白了
+- [244 · 07:38](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=458)　这是又过去了五六年吗？
 
 ## 曹氏兵法与胜负
 
