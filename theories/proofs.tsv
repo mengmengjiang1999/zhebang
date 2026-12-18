@@ -183,6 +183,16 @@ Itineraries.oneDay	Itineraries.lean	94
 Itineraries.distinctVersions	Itineraries.lean	109
 Itineraries.exceptionInJing	Itineraries.lean	116
 Itineraries.differentReadings	Itineraries.lean	122
+LocalTime.slowerInside	LocalTime.lean	9
+LocalTime.sameMagnitude	LocalTime.lean	20
+LocalTime.noAgeChange	LocalTime.lean	25
+LocalTime.peaches	LocalTime.lean	33
+LocalTime.moreOutside	LocalTime.lean	43
+LocalTime.contrast	LocalTime.lean	52
+LocalTime.differentScales	LocalTime.lean	60
+LocalTime.siegeRatio	LocalTime.lean	68
+LocalTime.missingDays	LocalTime.lean	74
+LocalTime.distinctSeasons	LocalTime.lean	84
 Locations.moves	Locations.lean	12
 Locations.faster	Locations.lean	20
 Locations.notGuaranteed	Locations.lean	28

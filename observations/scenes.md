@@ -106,6 +106,22 @@
 
 关联理论　[马的光合作用](README.md#马的光合作用)
 
+### obs-034-282
+
+[034 · 00:09:45](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=585) · [双轨字幕 L282–290](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/034/context.tsv?plain=1#L282-L290) · 台词
+
+刘备等人在商议吕布来投，外头的人说已等两个时辰。
+
+关联理论　[徐州城内慢几百倍](README.md#徐州城内慢几百倍) · [时间流速不同](README.md#时间流速不同)
+
+### obs-034-294
+
+[034 · 00:10:14](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=614) · [双轨字幕 L294–295](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/034/context.tsv?plain=1#L294-L295) · 转述
+
+折棒对照徐州城内半日与曹操从徐州回兖州击败吕布的经过。
+
+关联理论　[徐州城内慢几百倍](README.md#徐州城内慢几百倍)
+
 ### obs-036-220
 
 [036 · 00:07:00](https://www.bilibili.com/video/BV1qT6aYfEio/?t=420) · [双轨字幕 L220–222](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/036/context.tsv?plain=1#L220-L222) · 台词
@@ -226,6 +242,22 @@
 
 关联理论　[时间流速不同](README.md#时间流速不同)
 
+### obs-047-60
+
+[047 · 00:01:59](https://www.bilibili.com/video/BV1C7wWeiEAy/?t=119) · [双轨字幕 L60–62](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/047/context.tsv?plain=1#L60-L62) · 台词
+
+袁术自称年过花甲，折棒拿他与四十出头的年龄估算比较。
+
+关联理论　[时间长河异变与二袁衰老](README.md#时间长河异变与二袁衰老)
+
+### obs-048-13
+
+[048 · 00:00:12](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=12) · [双轨字幕 L13–15](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/048/context.tsv?plain=1#L13-L15) · 画面
+
+据折棒回顾，袁绍一夜白头。
+
+关联理论　[时间长河异变与二袁衰老](README.md#时间长河异变与二袁衰老)
+
 ### obs-048-284
 
 [048 · 00:10:32](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=632) · [双轨字幕 L284–291](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/048/context.tsv?plain=1#L284-L291) · 台词
@@ -249,6 +281,14 @@
 台词称吕布不知道兖州是座空城。
 
 关联理论　[每州都有同名城，攻下一城全州投降](README.md#每州都有同名城攻下一城全州投降)
+
+### obs-049-235
+
+[049 · 00:09:14](https://www.bilibili.com/video/BV1ybfpYbEqo/?t=554) · [双轨字幕 L235–238](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/049/context.tsv?plain=1#L235-L238) · 画面
+
+折棒称情节紧接辕门射戟，吕布却已长出胡子。
+
+关联理论　[时间长河异变与二袁衰老](README.md#时间长河异变与二袁衰老)
 
 ### obs-049-473
 
@@ -658,6 +698,14 @@
 
 关联理论　[冀州府的三种含义](README.md#冀州府的三种含义) · [每州都有同名城，攻下一城全州投降](README.md#每州都有同名城攻下一城全州投降)
 
+### obs-093-352
+
+[093 · 00:15:20](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=920) · [双轨字幕 L352–360](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/093/context.tsv?plain=1#L352-L360) · 转述
+
+刘表自称六十四岁，折棒回顾刘备投奔时蔡夫人也说刘表六十四岁。
+
+关联理论　[荆州使用徐州时间与刘表六十四岁](README.md#荆州使用徐州时间与刘表六十四岁)
+
 ### obs-094-368
 
 [094 · 00:12:14](https://www.bilibili.com/video/BV1mjL3zNEkL/?t=734) · [双轨字幕 L368–373](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/094/context.tsv?plain=1#L368-L373) · 画面
@@ -824,7 +872,7 @@
 
 折棒把江东的春水泛滥与曹操一侧的十一月隆冬并列。
 
-关联理论　[隔江两岸的时间流速](README.md#隔江两岸的时间流速)
+关联理论　[隔江两岸的时间流速](README.md#隔江两岸的时间流速) · [天意把曹操的十一月同步给江东](README.md#天意把曹操的十一月同步给江东)
 
 ### obs-123-235
 
@@ -832,7 +880,7 @@
 
 折棒回述周瑜吐血倒地，醒后感叹人算不如天算。两岸时间被同步是他对这段反应的解释。
 
-关联理论　[隔江两岸的时间流速](README.md#隔江两岸的时间流速)
+关联理论　[隔江两岸的时间流速](README.md#隔江两岸的时间流速) · [天意把曹操的十一月同步给江东](README.md#天意把曹操的十一月同步给江东)
 
 ### obs-127-186
 
@@ -889,6 +937,14 @@
 曹操头两天都没回来，剧中据此判断第三天该回来，折棒质疑这个推法。
 
 关联理论　[事不过三](README.md#事不过三)
+
+### obs-139-185
+
+[139 · 00:05:34](https://www.bilibili.com/video/BV1D58PzWEwf/?t=334) · [双轨字幕 L185–194](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/139/context.tsv?plain=1#L185-L194) · 转述
+
+对白称水蜜桃刚成熟，折棒按张飞三个月没打仗反推故事时间。
+
+关联理论　[天意把曹操的十一月同步给江东](README.md#天意把曹操的十一月同步给江东)
 
 ### obs-140-421
 
@@ -1210,6 +1266,22 @@
 
 关联理论　[异次元空间与不可选中](README.md#异次元空间与不可选中) · [庞统的落凤坡节点](README.md#庞统的落凤坡节点)
 
+### obs-203-90
+
+[203 · 00:02:35](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=155) · [双轨字幕 L90–95](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/203/context.tsv?plain=1#L90-L95) · 台词
+
+使者说已经过了数月，马超仍止步关前，奉命班师。
+
+关联理论　[葭萌关、西川与江东里面一天外界一月](README.md#葭萌关西川与江东里面一天外界一月)
+
+### obs-203-101
+
+[203 · 00:02:57](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=177) · [双轨字幕 L101–106](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/203/context.tsv?plain=1#L101-L106) · 转述
+
+折棒比较首轮信使两天来回与再次传信已过数月。
+
+关联理论　[葭萌关、西川与江东里面一天外界一月](README.md#葭萌关西川与江东里面一天外界一月)
+
 ### obs-203-528
 
 [203 · 00:20:04](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=1204) · [双轨字幕 L528–537](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/203/context.tsv?plain=1#L528-L537) · 台词
@@ -1274,6 +1346,14 @@
 
 关联理论　[荀彧忠臣反贼横跳](README.md#荀彧忠臣反贼横跳)
 
+### obs-210-463
+
+[210 · 00:18:44](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1124) · [双轨字幕 L463–465](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/210/context.tsv?plain=1#L463-L465) · 台词
+
+台词称刘备取川蜀不到一年就要攻取汉中。
+
+关联理论　[刘备取川不到一年按蜀中时间算](README.md#刘备取川不到一年按蜀中时间算)
+
 ### obs-210-470
 
 [210 · 00:19:03](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1143) · [双轨字幕 L470–474](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/210/context.tsv?plain=1#L470-L474) · 台词
@@ -1297,6 +1377,14 @@
 司马懿建议联合孙权攻荆襄、事后平分。折棒指出汉中之战尚未开打，曹营已经在考虑联吴。
 
 关联理论　[诸葛亮的人体炼成术](README.md#诸葛亮的人体炼成术)
+
+### obs-211-191
+
+[211 · 00:06:30](https://www.bilibili.com/video/BV1yPmqBwEDG/?t=390) · [双轨字幕 L191–196](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/211/context.tsv?plain=1#L191-L196) · 画面
+
+折棒对比两边人物容貌，称刘备略添白须，诸葛亮等三人几乎未变。
+
+关联理论　[曹魏飞速衰老与刘备阵营容貌不变](README.md#曹魏飞速衰老与刘备阵营容貌不变) · [葭萌关、西川与江东里面一天外界一月](README.md#葭萌关西川与江东里面一天外界一月)
 
 ### obs-212-256
 
@@ -1345,6 +1433,14 @@
 军报称关羽攻下中原重镇襄阳。
 
 关联理论　[全天下都在中原](README.md#全天下都在中原)
+
+### obs-218-36
+
+[218 · 00:00:56](https://www.bilibili.com/video/BV1T3vyB4EZR/?t=56) · [双轨字幕 L36–41](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/218/context.tsv?plain=1#L36-L41) · 台词
+
+突围者说樊城被围两个月，城中老鼠已被吃光。
+
+关联理论　[樊城城外两个月城内两年](README.md#樊城城外两个月城内两年)
 
 ### obs-218-224
 
@@ -1562,6 +1658,22 @@
 
 关联理论　[夷陵关隘投影拼接](README.md#夷陵关隘投影拼接)
 
+### obs-245-450
+
+[245 · 00:18:24](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1104) · [双轨字幕 L450–454](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/245/context.tsv?plain=1#L450-L454) · 台词
+
+军中台词称蜀军浴血半月不能前进寸步。
+
+关联理论　[夷陵营寨内外五加三等于半月](README.md#夷陵营寨内外五加三等于半月)
+
+### obs-245-455
+
+[245 · 00:18:32](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1112) · [双轨字幕 L455–456](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/245/context.tsv?plain=1#L455-L456) · 转述
+
+折棒按变招前五天和之后三天分段计时。
+
+关联理论　[夷陵营寨内外五加三等于半月](README.md#夷陵营寨内外五加三等于半月)
+
 ### obs-247-290
 
 [247 · 00:11:06](https://www.bilibili.com/video/BV1BDfUBUELC/?t=666) · [双轨字幕 L290–298](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/247/context.tsv?plain=1#L290-L298) · 台词
@@ -1601,6 +1713,14 @@
 司马懿明确告诉静姝，今后自己和昭儿说话时她不必回避。
 
 关联理论　[三人会谈规避窃听](README.md#三人会谈规避窃听)
+
+### obs-248-37
+
+[248 · 00:00:42](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=42) · [双轨字幕 L37–47](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/248/context.tsv?plain=1#L37-L47) · 转述
+
+司马昭说开春连月降雨冲坏祭道，折棒同时提到夷陵酷暑。
+
+关联理论　[曹魏开春与夷陵酷暑](README.md#曹魏开春与夷陵酷暑)
 
 ### obs-248-355
 

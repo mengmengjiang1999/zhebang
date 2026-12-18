@@ -326,3 +326,13 @@ open Zhebang
 #print axioms Itineraries.distinctVersions
 #print axioms Itineraries.exceptionInJing
 #print axioms Itineraries.differentReadings
+#print axioms LocalTime.slowerInside
+#print axioms LocalTime.sameMagnitude
+#print axioms LocalTime.noAgeChange
+#print axioms LocalTime.peaches
+#print axioms LocalTime.moreOutside
+#print axioms LocalTime.contrast
+#print axioms LocalTime.differentScales
+#print axioms LocalTime.siegeRatio
+#print axioms LocalTime.missingDays
+#print axioms LocalTime.distinctSeasons

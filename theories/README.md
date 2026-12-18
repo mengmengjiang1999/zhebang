@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 146 条说法 · 496 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 156 条说法 · 545 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -651,6 +651,105 @@
 - [096 · 10:45](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=645)　刘备在新野待了一年
 - [096 · 10:53](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=653)　这现在还是64岁
 - [096 · 10:56](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=656)　新野和荆州府的时间流速也不同呗
+
+### 徐州城内慢几百倍
+
+[关联剧情观测](../observations/README.md#徐州城内慢几百倍)
+
+- [034 · 10:10](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=610)　徐州城内的流速
+- [034 · 10:11](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=611)　是不是比世界其他地方慢几百倍呀
+- [034 · 10:18](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=618)　刘备和关羽张飞聊了几句
+- [034 · 10:20](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=620)　外边儿就过去了四个小时
+- [035 · 00:05](https://www.bilibili.com/video/BV1mFCsYwEif/?t=5)　来到了时间流速
+- [035 · 00:07](https://www.bilibili.com/video/BV1mFCsYwEif/?t=7)　慢世界其他地方几百倍的徐州城下
+
+### 时间长河异变与二袁衰老
+
+[关联剧情观测](../observations/README.md#时间长河异变与二袁衰老)
+
+- [047 · 02:29](https://www.bilibili.com/video/BV1C7wWeiEAy/?t=149)　难道各地的时间流速真的就有这么不同步吗
+- [047 · 02:33](https://www.bilibili.com/video/BV1C7wWeiEAy/?t=153)　袁术这边已经过去20年了
+- [049 · 09:23](https://www.bilibili.com/video/BV1ybfpYbEqo/?t=563)　这时间长河异变波及的范围挺大呀
+- [048 · 00:12](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=12)　同时时间长河出现异变
+- [048 · 00:14](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=14)　袁绍一夜白头，突然就老了20岁
+
+### 荆州使用徐州时间与刘表六十四岁
+
+[关联剧情观测](../observations/README.md#荆州使用徐州时间与刘表六十四岁)
+
+- [093 · 15:37](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=937)　6年时间过去了
+- [093 · 15:41](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=941)　刘表还是六十有四
+- [093 · 15:57](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=957)　那荆州这边的时间是静止的吗
+- [093 · 16:05](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=965)　他们现在这边用的是徐州时间
+
+### 天意把曹操的十一月同步给江东
+
+[关联剧情观测](../observations/README.md#天意把曹操的十一月同步给江东)
+
+- [123 · 12:31](https://www.bilibili.com/video/BV1CxNmzBEkA/?t=751)　把曹操的11月份同步到了江东
+- [124 · 00:06](https://www.bilibili.com/video/BV1HVKezPEdx/?t=6)　将原本时间流速不同的长江两岸季节同步
+- [124 · 00:10](https://www.bilibili.com/video/BV1HVKezPEdx/?t=10)　曹操一方的隆冬严寒
+- [124 · 00:11](https://www.bilibili.com/video/BV1HVKezPEdx/?t=11)　被同步给了原本已经春暖花开的周瑜一方
+- [139 · 05:56](https://www.bilibili.com/video/BV1D58PzWEwf/?t=356)　天意已经把时间同步到了农历11月
+- [139 · 06:01](https://www.bilibili.com/video/BV1D58PzWEwf/?t=361)　现在应该是农历2月份
+- [123 · 12:28](https://www.bilibili.com/video/BV1CxNmzBEkA/?t=748)　天意动用权限将两边的变化同步
+
+### 葭萌关、西川与江东里面一天外界一月
+
+[关联剧情观测](../observations/README.md#葭萌关西川与江东里面一天外界一月)
+
+- [203 · 02:51](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=171)　应该是葭萌关这一块儿的时间流速比较快
+- [203 · 02:54](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=174)　葭萌关的一天
+- [203 · 02:55](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=175)　可能就是其他地方的一个月
+- [204 · 00:06](https://www.bilibili.com/video/BV1fqSzBPEj1/?t=6)　马超从时间流速极快的葭萌关撤离
+- [207 · 13:16](https://www.bilibili.com/video/BV1Ef29BvExh/?t=796)　那时间流速就没正常过
+- [207 · 13:22](https://www.bilibili.com/video/BV1Ef29BvExh/?t=802)　西川的时间流速也是异常的
+- [207 · 13:24](https://www.bilibili.com/video/BV1Ef29BvExh/?t=804)　这俩地方都是里面一天外界一个月
+
+### 曹魏飞速衰老与刘备阵营容貌不变
+
+[关联剧情观测](../observations/README.md#曹魏飞速衰老与刘备阵营容貌不变)
+
+- [207 · 13:29](https://www.bilibili.com/video/BV1Ef29BvExh/?t=809)　只有曹操这边的人在飞速衰老
+- [208 · 00:31](https://www.bilibili.com/video/BV1U222B8Egs/?t=31)　曹操阵营的人飞速衰老
+- [218 · 09:46](https://www.bilibili.com/video/BV1T3vyB4EZR/?t=586)　尤其是曹魏这边时间流速快
+- [211 · 06:31](https://www.bilibili.com/video/BV1yPmqBwEDG/?t=391)　这荀或、程昱、曹操个个老了二三十岁的样子
+- [211 · 06:36](https://www.bilibili.com/video/BV1yPmqBwEDG/?t=396)　像诸葛亮、张飞、魏延
+- [211 · 06:38](https://www.bilibili.com/video/BV1yPmqBwEDG/?t=398)　他们容貌没有丝毫变化
+- [211 · 06:43](https://www.bilibili.com/video/BV1yPmqBwEDG/?t=403)　这内外的时间流速差真的太恐怖了
+
+### 刘备取川不到一年按蜀中时间算
+
+[关联剧情观测](../observations/README.md#刘备取川不到一年按蜀中时间算)
+
+- [210 · 18:53](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1133)　应该是按刘备那边的时间流速算的
+- [210 · 18:56](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1136)　刘备取下川蜀的时候是公元214年
+- [210 · 18:59](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1139)　耿纪这边死都公元218年了
+
+### 樊城城外两个月城内两年
+
+[关联剧情观测](../observations/README.md#樊城城外两个月城内两年)
+
+- [218 · 01:14](https://www.bilibili.com/video/BV1T3vyB4EZR/?t=74)　被围两个月就断粮
+- [218 · 01:16](https://www.bilibili.com/video/BV1T3vyB4EZR/?t=76)　怎么，樊城城内外时间流速也不一样吗
+- [218 · 01:19](https://www.bilibili.com/video/BV1T3vyB4EZR/?t=79)　里面已经过去两年了
+
+### 夷陵营寨内外五加三等于半月
+
+[关联剧情观测](../observations/README.md#夷陵营寨内外五加三等于半月)
+
+- [245 · 18:32](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1112)　刘备变招前是强攻了五天
+- [245 · 18:35](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1115)　之后呢，这又过去了三天
+- [245 · 18:37](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1117)　5+3怎么能得出来半个月？
+- [245 · 18:42](https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1122)　难道在内在外都有流速差
+
+### 曹魏开春与夷陵酷暑
+
+[关联剧情观测](../observations/README.md#曹魏开春与夷陵酷暑)
+
+- [248 · 00:54](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=54)　首先曹魏那边跟夷陵肯定不是一个时间流速
+- [248 · 00:57](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=57)　夷陵都已经酷暑难耐了
+- [248 · 01:00](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=60)　司马昭才刚开始汇报开春连夜降雨的问题
 
 ## 曹氏兵法与胜负
 

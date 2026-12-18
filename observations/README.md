@@ -1,6 +1,6 @@
 # 剧情观测库
 
-257 条观测 · 关联 146/146 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+272 条观测 · 关联 156/156 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -26,6 +26,7 @@
 - [obs-046-75](scenes.md#obs-046-75)　孙策对周瑜说这是十年来最高兴的一天。把十年从孙坚之死算起是折棒的读法。
 - [obs-171-153](scenes.md#obs-171-153)　鲁肃说借地之约在两年前，折棒按甘夫人去世、赴吴娶亲的顺序回顾，称刘备在东吴只待了半年。
 - [obs-059-406](scenes.md#obs-059-406)　徐州百姓回忆刘备担任徐州牧的九个月最太平，折棒对照陶谦死后的剧情，追问九个月从哪里算起。
+- [obs-034-282](scenes.md#obs-034-282)　刘备等人在商议吕布来投，外头的人说已等两个时辰。
 
 ### 隔江两岸的时间流速
 
@@ -1046,3 +1047,71 @@
 [折棒原话](../theories/README.md#新野与荆州府的时间流速不同) · [`Itineraries.clocks`](../Zhebang/Itineraries.lean#L120)
 
 - [obs-096-251](scenes.md#obs-096-251)　徐庶说刘备驻新野刚刚一年。
+
+### 徐州城内慢几百倍
+
+[折棒原话](../theories/README.md#徐州城内慢几百倍) · [`LocalTime.slowXu`](../Zhebang/LocalTime.lean#L6)
+
+- [obs-034-282](scenes.md#obs-034-282)　刘备等人在商议吕布来投，外头的人说已等两个时辰。
+- [obs-034-294](scenes.md#obs-034-294)　折棒对照徐州城内半日与曹操从徐州回兖州击败吕布的经过。
+
+### 时间长河异变与二袁衰老
+
+[折棒原话](../theories/README.md#时间长河异变与二袁衰老) · [`LocalTime.ageJump`](../Zhebang/LocalTime.lean#L18)
+
+- [obs-047-60](scenes.md#obs-047-60)　袁术自称年过花甲，折棒拿他与四十出头的年龄估算比较。
+- [obs-048-13](scenes.md#obs-048-13)　据折棒回顾，袁绍一夜白头。
+- [obs-049-235](scenes.md#obs-049-235)　折棒称情节紧接辕门射戟，吕布却已长出胡子。
+
+### 荆州使用徐州时间与刘表六十四岁
+
+[折棒原话](../theories/README.md#荆州使用徐州时间与刘表六十四岁) · [`LocalTime.liuBiao`](../Zhebang/LocalTime.lean#L23)
+
+- [obs-093-352](scenes.md#obs-093-352)　刘表自称六十四岁，折棒回顾刘备投奔时蔡夫人也说刘表六十四岁。
+
+### 天意把曹操的十一月同步给江东
+
+[折棒原话](../theories/README.md#天意把曹操的十一月同步给江东) · [`LocalTime.afterMonths`](../Zhebang/LocalTime.lean#L31)
+
+- [obs-123-222](scenes.md#obs-123-222)　折棒把江东的春水泛滥与曹操一侧的十一月隆冬并列。
+- [obs-123-235](scenes.md#obs-123-235)　折棒回述周瑜吐血倒地，醒后感叹人算不如天算。两岸时间被同步是他对这段反应的解释。
+- [obs-139-185](scenes.md#obs-139-185)　对白称水蜜桃刚成熟，折棒按张飞三个月没打仗反推故事时间。
+
+### 葭萌关、西川与江东里面一天外界一月
+
+[折棒原话](../theories/README.md#葭萌关西川与江东里面一天外界一月) · [`LocalTime.dayForMonth`](../Zhebang/LocalTime.lean#L40)
+
+- [obs-203-90](scenes.md#obs-203-90)　使者说已经过了数月，马超仍止步关前，奉命班师。
+- [obs-203-101](scenes.md#obs-203-101)　折棒比较首轮信使两天来回与再次传信已过数月。
+- [obs-211-191](scenes.md#obs-211-191)　折棒对比两边人物容貌，称刘备略添白须，诸葛亮等三人几乎未变。
+
+### 曹魏飞速衰老与刘备阵营容貌不变
+
+[折棒原话](../theories/README.md#曹魏飞速衰老与刘备阵营容貌不变) · [`LocalTime.ageing`](../Zhebang/LocalTime.lean#L49)
+
+- [obs-211-191](scenes.md#obs-211-191)　折棒对比两边人物容貌，称刘备略添白须，诸葛亮等三人几乎未变。
+
+### 刘备取川不到一年按蜀中时间算
+
+[折棒原话](../theories/README.md#刘备取川不到一年按蜀中时间算) · [`LocalTime.conquest`](../Zhebang/LocalTime.lean#L57)
+
+- [obs-210-463](scenes.md#obs-210-463)　台词称刘备取川蜀不到一年就要攻取汉中。
+
+### 樊城城外两个月城内两年
+
+[折棒原话](../theories/README.md#樊城城外两个月城内两年) · [`LocalTime.fancheng`](../Zhebang/LocalTime.lean#L65)
+
+- [obs-218-36](scenes.md#obs-218-36)　突围者说樊城被围两个月，城中老鼠已被吃光。
+
+### 夷陵营寨内外五加三等于半月
+
+[折棒原话](../theories/README.md#夷陵营寨内外五加三等于半月) · [`LocalTime.yiling`](../Zhebang/LocalTime.lean#L72)
+
+- [obs-245-450](scenes.md#obs-245-450)　军中台词称蜀军浴血半月不能前进寸步。
+- [obs-245-455](scenes.md#obs-245-455)　折棒按变招前五天和之后三天分段计时。
+
+### 曹魏开春与夷陵酷暑
+
+[折棒原话](../theories/README.md#曹魏开春与夷陵酷暑) · [`LocalTime.seasonGap`](../Zhebang/LocalTime.lean#L82)
+
+- [obs-248-37](scenes.md#obs-248-37)　司马昭说开春连月降雨冲坏祭道，折棒同时提到夷陵酷暑。

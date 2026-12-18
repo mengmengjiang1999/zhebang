@@ -19,6 +19,7 @@ import Zhebang.Fate
 import Zhebang.Fields
 import Zhebang.Geography
 import Zhebang.Itineraries
+import Zhebang.LocalTime
 import Zhebang.Locations
 import Zhebang.Mangdang
 import Zhebang.Narrative
@@ -974,6 +975,85 @@ def theory_Itineraries_differentReadings : Theory :=
     ⟨⟨"096", 262, 262, "00:10:53,800", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=653"⟩, "这现在还是64岁"⟩,
     ⟨⟨"096", 263, 263, "00:10:56,000", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=656"⟩, "新野和荆州府的时间流速也不同呗"⟩]⟩
 
+def theory_LocalTime_slowerInside : Theory :=
+  ⟨"徐州城内慢几百倍", ``Zhebang.LocalTime.slowXu, ``Zhebang.LocalTime.slowerInside,
+   [⟨⟨"034", 292, 292, "00:10:10,800", "https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=610"⟩, "徐州城内的流速"⟩,
+    ⟨⟨"034", 293, 293, "00:10:11,800", "https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=611"⟩, "是不是比世界其他地方慢几百倍呀"⟩,
+    ⟨⟨"034", 296, 296, "00:10:18,600", "https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=618"⟩, "刘备和关羽张飞聊了几句"⟩,
+    ⟨⟨"034", 297, 297, "00:10:20,600", "https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=620"⟩, "外边儿就过去了四个小时"⟩,
+    ⟨⟨"035", 10, 10, "00:00:05,800", "https://www.bilibili.com/video/BV1mFCsYwEif/?t=5"⟩, "来到了时间流速"⟩,
+    ⟨⟨"035", 11, 11, "00:00:07,000", "https://www.bilibili.com/video/BV1mFCsYwEif/?t=7"⟩, "慢世界其他地方几百倍的徐州城下"⟩]⟩
+
+def theory_LocalTime_sameMagnitude : Theory :=
+  ⟨"时间长河异变与二袁衰老", ``Zhebang.LocalTime.ageJump, ``Zhebang.LocalTime.sameMagnitude,
+   [⟨⟨"047", 73, 73, "00:02:29,600", "https://www.bilibili.com/video/BV1C7wWeiEAy/?t=149"⟩, "难道各地的时间流速真的就有这么不同步吗"⟩,
+    ⟨⟨"047", 74, 74, "00:02:33,000", "https://www.bilibili.com/video/BV1C7wWeiEAy/?t=153"⟩, "袁术这边已经过去20年了"⟩,
+    ⟨⟨"049", 239, 239, "00:09:23,000", "https://www.bilibili.com/video/BV1ybfpYbEqo/?t=563"⟩, "这时间长河异变波及的范围挺大呀"⟩,
+    ⟨⟨"048", 13, 13, "00:00:12,000", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=12"⟩, "同时时间长河出现异变"⟩,
+    ⟨⟨"048", 15, 15, "00:00:14,400", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=14"⟩, "袁绍一夜白头，突然就老了20岁"⟩]⟩
+
+def theory_LocalTime_noAgeChange : Theory :=
+  ⟨"荆州使用徐州时间与刘表六十四岁", ``Zhebang.LocalTime.liuBiao, ``Zhebang.LocalTime.noAgeChange,
+   [⟨⟨"093", 358, 358, "00:15:37,000", "https://www.bilibili.com/video/BV1Um5dzZEEd/?t=937"⟩, "6年时间过去了"⟩,
+    ⟨⟨"093", 360, 360, "00:15:41,000", "https://www.bilibili.com/video/BV1Um5dzZEEd/?t=941"⟩, "刘表还是六十有四"⟩,
+    ⟨⟨"093", 367, 367, "00:15:57,000", "https://www.bilibili.com/video/BV1Um5dzZEEd/?t=957"⟩, "那荆州这边的时间是静止的吗"⟩,
+    ⟨⟨"093", 371, 371, "00:16:05,800", "https://www.bilibili.com/video/BV1Um5dzZEEd/?t=965"⟩, "他们现在这边用的是徐州时间"⟩]⟩
+
+def theory_LocalTime_peaches : Theory :=
+  ⟨"天意把曹操的十一月同步给江东", ``Zhebang.LocalTime.afterMonths, ``Zhebang.LocalTime.peaches,
+   [⟨⟨"123", 234, 234, "00:12:31,400", "https://www.bilibili.com/video/BV1CxNmzBEkA/?t=751"⟩, "把曹操的11月份同步到了江东"⟩,
+    ⟨⟨"124", 10, 10, "00:00:06,200", "https://www.bilibili.com/video/BV1HVKezPEdx/?t=6"⟩, "将原本时间流速不同的长江两岸季节同步"⟩,
+    ⟨⟨"124", 11, 11, "00:00:10,400", "https://www.bilibili.com/video/BV1HVKezPEdx/?t=10"⟩, "曹操一方的隆冬严寒"⟩,
+    ⟨⟨"124", 12, 12, "00:00:11,800", "https://www.bilibili.com/video/BV1HVKezPEdx/?t=11"⟩, "被同步给了原本已经春暖花开的周瑜一方"⟩,
+    ⟨⟨"139", 197, 197, "00:05:56,400", "https://www.bilibili.com/video/BV1D58PzWEwf/?t=356"⟩, "天意已经把时间同步到了农历11月"⟩,
+    ⟨⟨"139", 199, 199, "00:06:01,200", "https://www.bilibili.com/video/BV1D58PzWEwf/?t=361"⟩, "现在应该是农历2月份"⟩,
+    ⟨⟨"123", 233, 233, "00:12:28,000", "https://www.bilibili.com/video/BV1CxNmzBEkA/?t=748"⟩, "天意动用权限将两边的变化同步"⟩]⟩
+
+def theory_LocalTime_moreOutside : Theory :=
+  ⟨"葭萌关、西川与江东里面一天外界一月", ``Zhebang.LocalTime.dayForMonth, ``Zhebang.LocalTime.moreOutside,
+   [⟨⟨"203", 98, 98, "00:02:51,200", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=171"⟩, "应该是葭萌关这一块儿的时间流速比较快"⟩,
+    ⟨⟨"203", 99, 99, "00:02:54,800", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=174"⟩, "葭萌关的一天"⟩,
+    ⟨⟨"203", 100, 100, "00:02:55,800", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=175"⟩, "可能就是其他地方的一个月"⟩,
+    ⟨⟨"204", 10, 10, "00:00:06,400", "https://www.bilibili.com/video/BV1fqSzBPEj1/?t=6"⟩, "马超从时间流速极快的葭萌关撤离"⟩,
+    ⟨⟨"207", 269, 269, "00:13:16,400", "https://www.bilibili.com/video/BV1Ef29BvExh/?t=796"⟩, "那时间流速就没正常过"⟩,
+    ⟨⟨"207", 272, 272, "00:13:22,000", "https://www.bilibili.com/video/BV1Ef29BvExh/?t=802"⟩, "西川的时间流速也是异常的"⟩,
+    ⟨⟨"207", 273, 273, "00:13:24,200", "https://www.bilibili.com/video/BV1Ef29BvExh/?t=804"⟩, "这俩地方都是里面一天外界一个月"⟩]⟩
+
+def theory_LocalTime_contrast : Theory :=
+  ⟨"曹魏飞速衰老与刘备阵营容貌不变", ``Zhebang.LocalTime.ageing, ``Zhebang.LocalTime.contrast,
+   [⟨⟨"207", 275, 275, "00:13:29,800", "https://www.bilibili.com/video/BV1Ef29BvExh/?t=809"⟩, "只有曹操这边的人在飞速衰老"⟩,
+    ⟨⟨"208", 26, 26, "00:00:31,600", "https://www.bilibili.com/video/BV1U222B8Egs/?t=31"⟩, "曹操阵营的人飞速衰老"⟩,
+    ⟨⟨"218", 244, 244, "00:09:46,000", "https://www.bilibili.com/video/BV1T3vyB4EZR/?t=586"⟩, "尤其是曹魏这边时间流速快"⟩,
+    ⟨⟨"211", 192, 192, "00:06:31,600", "https://www.bilibili.com/video/BV1yPmqBwEDG/?t=391"⟩, "这荀或、程昱、曹操个个老了二三十岁的样子"⟩,
+    ⟨⟨"211", 194, 194, "00:06:36,800", "https://www.bilibili.com/video/BV1yPmqBwEDG/?t=396"⟩, "像诸葛亮、张飞、魏延"⟩,
+    ⟨⟨"211", 195, 195, "00:06:38,800", "https://www.bilibili.com/video/BV1yPmqBwEDG/?t=398"⟩, "他们容貌没有丝毫变化"⟩,
+    ⟨⟨"211", 197, 197, "00:06:43,800", "https://www.bilibili.com/video/BV1yPmqBwEDG/?t=403"⟩, "这内外的时间流速差真的太恐怖了"⟩]⟩
+
+def theory_LocalTime_differentScales : Theory :=
+  ⟨"刘备取川不到一年按蜀中时间算", ``Zhebang.LocalTime.conquest, ``Zhebang.LocalTime.differentScales,
+   [⟨⟨"210", 467, 467, "00:18:53,800", "https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1133"⟩, "应该是按刘备那边的时间流速算的"⟩,
+    ⟨⟨"210", 468, 468, "00:18:56,200", "https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1136"⟩, "刘备取下川蜀的时候是公元214年"⟩,
+    ⟨⟨"210", 469, 469, "00:18:59,600", "https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1139"⟩, "耿纪这边死都公元218年了"⟩]⟩
+
+def theory_LocalTime_siegeRatio : Theory :=
+  ⟨"樊城城外两个月城内两年", ``Zhebang.LocalTime.fancheng, ``Zhebang.LocalTime.siegeRatio,
+   [⟨⟨"218", 46, 46, "00:01:14,800", "https://www.bilibili.com/video/BV1T3vyB4EZR/?t=74"⟩, "被围两个月就断粮"⟩,
+    ⟨⟨"218", 47, 47, "00:01:16,800", "https://www.bilibili.com/video/BV1T3vyB4EZR/?t=76"⟩, "怎么，樊城城内外时间流速也不一样吗"⟩,
+    ⟨⟨"218", 48, 48, "00:01:19,800", "https://www.bilibili.com/video/BV1T3vyB4EZR/?t=79"⟩, "里面已经过去两年了"⟩]⟩
+
+def theory_LocalTime_missingDays : Theory :=
+  ⟨"夷陵营寨内外五加三等于半月", ``Zhebang.LocalTime.yiling, ``Zhebang.LocalTime.missingDays,
+   [⟨⟨"245", 455, 455, "00:18:32,400", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1112"⟩, "刘备变招前是强攻了五天"⟩,
+    ⟨⟨"245", 456, 456, "00:18:35,400", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1115"⟩, "之后呢，这又过去了三天"⟩,
+    ⟨⟨"245", 457, 457, "00:18:37,800", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1117"⟩, "5+3怎么能得出来半个月？"⟩,
+    ⟨⟨"245", 459, 459, "00:18:42,800", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1122"⟩, "难道在内在外都有流速差"⟩]⟩
+
+def theory_LocalTime_distinctSeasons : Theory :=
+  ⟨"曹魏开春与夷陵酷暑", ``Zhebang.LocalTime.seasonGap, ``Zhebang.LocalTime.distinctSeasons,
+   [⟨⟨"248", 45, 45, "00:00:54,400", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=54"⟩, "首先曹魏那边跟夷陵肯定不是一个时间流速"⟩,
+    ⟨⟨"248", 46, 46, "00:00:57,600", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=57"⟩, "夷陵都已经酷暑难耐了"⟩,
+    ⟨⟨"248", 47, 47, "00:01:00,000", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=60"⟩, "司马昭才刚开始汇报开春连夜降雨的问题"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -1121,7 +1201,17 @@ def allTheories : List Theory := [
   theory_Itineraries_oneDay,
   theory_Itineraries_distinctVersions,
   theory_Itineraries_exceptionInJing,
-  theory_Itineraries_differentReadings]
+  theory_Itineraries_differentReadings,
+  theory_LocalTime_slowerInside,
+  theory_LocalTime_sameMagnitude,
+  theory_LocalTime_noAgeChange,
+  theory_LocalTime_peaches,
+  theory_LocalTime_moreOutside,
+  theory_LocalTime_contrast,
+  theory_LocalTime_differentScales,
+  theory_LocalTime_siegeRatio,
+  theory_LocalTime_missingDays,
+  theory_LocalTime_distinctSeasons]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -1166,7 +1256,7 @@ def obs_123_222 : Observation :=
    "折棒把江东的春水泛滥与曹操一侧的十一月隆冬并列。",
    ⟨.commentary, .time ⟨"江东已是春暖时", "对岸曹军仍过十一月", .comparison, none⟩⟩,
    [⟨.commentary, .geography ⟨"江东", "隔江相对", "曹营", none, none⟩⟩],
-   [theory_Atlas_driftApart]⟩
+   [theory_Atlas_driftApart, theory_LocalTime_peaches]⟩
 
 def obs_127_186 : Observation :=
   ⟨"obs-127-186", ⟨"127", 186, 191, "00:06:33,200", "https://www.bilibili.com/video/BV18P3AzqEVP/?t=393"⟩, .visualReport,
@@ -1961,7 +2051,7 @@ def obs_123_235 : Observation :=
    "折棒回述周瑜吐血倒地，醒后感叹人算不如天算。两岸时间被同步是他对这段反应的解释。",
    ⟨.commentary, .character ⟨"周瑜", "吐血后醒来", "感叹人算不如天算"⟩⟩,
    [⟨.commentary, .time ⟨"吐血倒地", "醒后感慨", .before, none⟩⟩],
-   [theory_Atlas_driftApart]⟩
+   [theory_Atlas_driftApart, theory_LocalTime_peaches]⟩
 
 def obs_033_427 : Observation :=
   ⟨"obs-033-427", ⟨"033", 427, 436, "00:15:18,200", "https://www.bilibili.com/video/BV16FCjYFESW/?t=918"⟩, .dialogue,
@@ -2943,6 +3033,111 @@ def obs_096_251 : Observation :=
    [],
    [theory_Itineraries_differentReadings]⟩
 
+def obs_034_282 : Observation :=
+  ⟨"obs-034-282", ⟨"034", 282, 290, "00:09:45,200", "https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=585"⟩, .dialogue,
+   "刘备等人在商议吕布来投，外头的人说已等两个时辰。",
+   ⟨.dialogue, .time ⟨"吕布等候", "自述已等两个时辰", .before, some ⟨⟨.exact, 2⟩, .shichen⟩⟩⟩,
+   [],
+   [theory_LocalTime_slowerInside, theory_Atlas_changing]⟩
+
+def obs_034_294 : Observation :=
+  ⟨"obs-034-294", ⟨"034", 294, 295, "00:10:14,400", "https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=614"⟩, .commentary,
+   "折棒对照徐州城内半日与曹操从徐州回兖州击败吕布的经过。",
+   ⟨.commentary, .time ⟨"徐州城内计时", "曹操回兖州击败吕布", .comparison, some ⟨⟨.exact, 1⟩, .halfDay⟩⟩⟩,
+   [],
+   [theory_LocalTime_slowerInside]⟩
+
+def obs_047_60 : Observation :=
+  ⟨"obs-047-60", ⟨"047", 60, 62, "00:01:59,800", "https://www.bilibili.com/video/BV1C7wWeiEAy/?t=119"⟩, .dialogue,
+   "袁术自称年过花甲，折棒拿他与四十出头的年龄估算比较。",
+   ⟨.dialogue, .time ⟨"折棒估计年龄", "袁术自述年过花甲", .comparison, none⟩⟩,
+   [],
+   [theory_LocalTime_sameMagnitude]⟩
+
+def obs_048_13 : Observation :=
+  ⟨"obs-048-13", ⟨"048", 13, 15, "00:00:12,000", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=12"⟩, .visualReport,
+   "据折棒回顾，袁绍一夜白头。",
+   ⟨.visualReport, .time ⟨"袁绍原先造型", "头发变白", .before, some ⟨⟨.exact, 1⟩, .night⟩⟩⟩,
+   [],
+   [theory_LocalTime_sameMagnitude]⟩
+
+def obs_049_235 : Observation :=
+  ⟨"obs-049-235", ⟨"049", 235, 238, "00:09:14,800", "https://www.bilibili.com/video/BV1ybfpYbEqo/?t=554"⟩, .visualReport,
+   "折棒称情节紧接辕门射戟，吕布却已长出胡子。",
+   ⟨.visualReport, .time ⟨"辕门射戟", "吕布出现胡须", .before, none⟩⟩,
+   [],
+   [theory_LocalTime_sameMagnitude]⟩
+
+def obs_093_352 : Observation :=
+  ⟨"obs-093-352", ⟨"093", 352, 360, "00:15:20,600", "https://www.bilibili.com/video/BV1Um5dzZEEd/?t=920"⟩, .commentary,
+   "刘表自称六十四岁，折棒回顾刘备投奔时蔡夫人也说刘表六十四岁。",
+   ⟨.commentary, .time ⟨"刘备投荆州时所称年龄", "刘表自报年龄", .comparison, none⟩⟩,
+   [],
+   [theory_LocalTime_noAgeChange]⟩
+
+def obs_139_185 : Observation :=
+  ⟨"obs-139-185", ⟨"139", 185, 194, "00:05:34,000", "https://www.bilibili.com/video/BV1D58PzWEwf/?t=334"⟩, .commentary,
+   "对白称水蜜桃刚成熟，折棒按张飞三个月没打仗反推故事时间。",
+   ⟨.commentary, .time ⟨"赤壁战后", "赠送水蜜桃", .before, some ⟨⟨.exact, 3⟩, .month⟩⟩⟩,
+   [],
+   [theory_LocalTime_peaches]⟩
+
+def obs_203_90 : Observation :=
+  ⟨"obs-203-90", ⟨"203", 90, 95, "00:02:35,000", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=155"⟩, .dialogue,
+   "使者说已经过了数月，马超仍止步关前，奉命班师。",
+   ⟨.dialogue, .time ⟨"马超出兵", "被召回汉中", .before, none⟩⟩,
+   [],
+   [theory_LocalTime_moreOutside]⟩
+
+def obs_203_101 : Observation :=
+  ⟨"obs-203-101", ⟨"203", 101, 106, "00:02:57,800", "https://www.bilibili.com/video/BV1dMSnB3E5d/?t=177"⟩, .commentary,
+   "折棒比较首轮信使两天来回与再次传信已过数月。",
+   ⟨.commentary, .time ⟨"首次传信往返", "再次传信", .comparison, none⟩⟩,
+   [],
+   [theory_LocalTime_moreOutside]⟩
+
+def obs_211_191 : Observation :=
+  ⟨"obs-211-191", ⟨"211", 191, 196, "00:06:30,200", "https://www.bilibili.com/video/BV1yPmqBwEDG/?t=390"⟩, .visualReport,
+   "折棒对比两边人物容貌，称刘备略添白须，诸葛亮等三人几乎未变。",
+   ⟨.visualReport, .time ⟨"曹操一方造型", "刘备一方造型", .comparison, none⟩⟩,
+   [],
+   [theory_LocalTime_contrast, theory_LocalTime_moreOutside]⟩
+
+def obs_210_463 : Observation :=
+  ⟨"obs-210-463", ⟨"210", 463, 465, "00:18:44,400", "https://www.bilibili.com/video/BV1YgmSB2EkN/?t=1124"⟩, .dialogue,
+   "台词称刘备取川蜀不到一年就要攻取汉中。",
+   ⟨.dialogue, .time ⟨"取川蜀", "准备取汉中", .before, some ⟨⟨.under, 1⟩, .year⟩⟩⟩,
+   [],
+   [theory_LocalTime_differentScales]⟩
+
+def obs_218_36 : Observation :=
+  ⟨"obs-218-36", ⟨"218", 36, 41, "00:00:56,400", "https://www.bilibili.com/video/BV1T3vyB4EZR/?t=56"⟩, .dialogue,
+   "突围者说樊城被围两个月，城中老鼠已被吃光。",
+   ⟨.dialogue, .time ⟨"樊城被围", "突围报信", .before, some ⟨⟨.exact, 2⟩, .month⟩⟩⟩,
+   [],
+   [theory_LocalTime_siegeRatio]⟩
+
+def obs_245_450 : Observation :=
+  ⟨"obs-245-450", ⟨"245", 450, 454, "00:18:24,000", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1104"⟩, .dialogue,
+   "军中台词称蜀军浴血半月不能前进寸步。",
+   ⟨.dialogue, .time ⟨"蜀军强攻", "军中称已过半月", .before, none⟩⟩,
+   [],
+   [theory_LocalTime_missingDays]⟩
+
+def obs_245_455 : Observation :=
+  ⟨"obs-245-455", ⟨"245", 455, 456, "00:18:32,400", "https://www.bilibili.com/video/BV1zCfGBmE7C/?t=1112"⟩, .commentary,
+   "折棒按变招前五天和之后三天分段计时。",
+   ⟨.commentary, .time ⟨"变招前五日", "变招后三日", .before, none⟩⟩,
+   [],
+   [theory_LocalTime_missingDays]⟩
+
+def obs_248_37 : Observation :=
+  ⟨"obs-248-37", ⟨"248", 37, 47, "00:00:42,800", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=42"⟩, .commentary,
+   "司马昭说开春连月降雨冲坏祭道，折棒同时提到夷陵酷暑。",
+   ⟨.commentary, .time ⟨"司马昭回报春雨", "夷陵战场暑热", .comparison, none⟩⟩,
+   [],
+   [theory_LocalTime_distinctSeasons]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -3200,6 +3395,21 @@ def all : List Observation := [
   obs_185_384,
   obs_095_169,
   obs_222_29,
-  obs_096_251]
+  obs_096_251,
+  obs_034_282,
+  obs_034_294,
+  obs_047_60,
+  obs_048_13,
+  obs_049_235,
+  obs_093_352,
+  obs_139_185,
+  obs_203_90,
+  obs_203_101,
+  obs_211_191,
+  obs_210_463,
+  obs_218_36,
+  obs_245_450,
+  obs_245_455,
+  obs_248_37]
 
 end Zhebang.Observations

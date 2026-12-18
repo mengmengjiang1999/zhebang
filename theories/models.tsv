@@ -145,3 +145,13 @@
 西凉到许昌的三种耗时	Itineraries.west	Itineraries.distinctVersions	折棒转述首播版至少二十天，当前版本至少好几天，开传送门则猜测用不了一天。
 荆襄天上人间克制天下无敌	Itineraries.jing	Itineraries.exceptionInJing	按折棒的文字游戏，关羽虽号称天下无敌，在天上人间荆襄却失去这项保护。
 新野与荆州府的时间流速不同	Itineraries.clocks	Itineraries.differentReadings	对照徐庶说的一年与刘表年龄未变，记录两种读数，不把年龄读数直接换成当地真实时长。
+徐州城内慢几百倍	LocalTime.slowXu	LocalTime.slowerInside	034 先反问、035 回顾沿用。只取至少百倍的弱读法，不给聊天强设时长。046 另说徐州一天等于外界一年。
+时间长河异变与二袁衰老	LocalTime.ageJump	LocalTime.sameMagnitude	折棒以二十年形容袁术年龄读数和袁绍一夜白头，另提吕布长须。只比较前两项的数字，未认定三人同步。
+荆州使用徐州时间与刘表六十四岁	LocalTime.liuBiao	LocalTime.noAgeChange	采用折棒提出的外界过去六年这一分支，只核对两次同为六十四岁的读数，未断言荆州永久停时。
+天意把曹操的十一月同步给江东	LocalTime.afterMonths	LocalTime.peaches	天意将曹操一侧的冬季同步到江东。按折棒的三个月推算，无闰月时从农历十一月到次年二月，未假定永久同速。
+葭萌关、西川与江东里面一天外界一月	LocalTime.dayForMonth	LocalTime.moreOutside	203 说葭萌关流速快，给出的换算却是当地一天对应外界一月。207 把这组数字用于西川和江东。保留原话方向，月长未定。
+曹魏飞速衰老与刘备阵营容貌不变	LocalTime.ageing	LocalTime.contrast	比较荀彧、程昱、曹操看起来老了二三十岁与诸葛亮、张飞、魏延容貌未改。刘备白须另计，不据妆容断定实际年数。
+刘备取川不到一年按蜀中时间算	LocalTime.conquest	LocalTime.differentScales	剧中“不到一年”按刘备一侧读，另列折棒用来对照的 214、218 两个年份。只比较年号差。
+樊城城外两个月城内两年	LocalTime.fancheng	LocalTime.siegeRatio	报信者说围城两个月。城内两年是折棒的反问，按一年十二个月可读作这一段的十二倍，未推广至其他场次。
+夷陵营寨内外五加三等于半月	LocalTime.yiling	LocalTime.missingDays	折棒合计强攻五天和随后三天，对照台词的半月。按十五天比较相差七天，营内外流速差是猜想。
+曹魏开春与夷陵酷暑	LocalTime.seasonGap	LocalTime.distinctSeasons	将曹魏家书所报春雨和夷陵战场暑热分开。只核对季节标签，来信可能延迟。

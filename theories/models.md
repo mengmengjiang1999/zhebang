@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-146 条原理论 · 496 条蓝字摘录
+156 条原理论 · 545 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -186,3 +186,13 @@
 | [西凉到许昌的三种耗时](README.md#西凉到许昌的三种耗时) | [`Itineraries.west`](../Zhebang/Itineraries.lean#L104) | [`Itineraries.distinctVersions`](../Zhebang/Itineraries.lean#L109) | 折棒转述首播版至少二十天，当前版本至少好几天，开传送门则猜测用不了一天。 |
 | [荆襄天上人间克制天下无敌](README.md#荆襄天上人间克制天下无敌) | [`Itineraries.jing`](../Zhebang/Itineraries.lean#L114) | [`Itineraries.exceptionInJing`](../Zhebang/Itineraries.lean#L116) | 按折棒的文字游戏，关羽虽号称天下无敌，在天上人间荆襄却失去这项保护。 |
 | [新野与荆州府的时间流速不同](README.md#新野与荆州府的时间流速不同) | [`Itineraries.clocks`](../Zhebang/Itineraries.lean#L120) | [`Itineraries.differentReadings`](../Zhebang/Itineraries.lean#L122) | 对照徐庶说的一年与刘表年龄未变，记录两种读数，不把年龄读数直接换成当地真实时长。 |
+| [徐州城内慢几百倍](README.md#徐州城内慢几百倍) | [`LocalTime.slowXu`](../Zhebang/LocalTime.lean#L6) | [`LocalTime.slowerInside`](../Zhebang/LocalTime.lean#L9) | 034 先反问、035 回顾沿用。只取至少百倍的弱读法，不给聊天强设时长。046 另说徐州一天等于外界一年。 |
+| [时间长河异变与二袁衰老](README.md#时间长河异变与二袁衰老) | [`LocalTime.ageJump`](../Zhebang/LocalTime.lean#L18) | [`LocalTime.sameMagnitude`](../Zhebang/LocalTime.lean#L20) | 折棒以二十年形容袁术年龄读数和袁绍一夜白头，另提吕布长须。只比较前两项的数字，未认定三人同步。 |
+| [荆州使用徐州时间与刘表六十四岁](README.md#荆州使用徐州时间与刘表六十四岁) | [`LocalTime.liuBiao`](../Zhebang/LocalTime.lean#L23) | [`LocalTime.noAgeChange`](../Zhebang/LocalTime.lean#L25) | 采用折棒提出的外界过去六年这一分支，只核对两次同为六十四岁的读数，未断言荆州永久停时。 |
+| [天意把曹操的十一月同步给江东](README.md#天意把曹操的十一月同步给江东) | [`LocalTime.afterMonths`](../Zhebang/LocalTime.lean#L31) | [`LocalTime.peaches`](../Zhebang/LocalTime.lean#L33) | 天意将曹操一侧的冬季同步到江东。按折棒的三个月推算，无闰月时从农历十一月到次年二月，未假定永久同速。 |
+| [葭萌关、西川与江东里面一天外界一月](README.md#葭萌关西川与江东里面一天外界一月) | [`LocalTime.dayForMonth`](../Zhebang/LocalTime.lean#L40) | [`LocalTime.moreOutside`](../Zhebang/LocalTime.lean#L43) | 203 说葭萌关流速快，给出的换算却是当地一天对应外界一月。207 把这组数字用于西川和江东。保留原话方向，月长未定。 |
+| [曹魏飞速衰老与刘备阵营容貌不变](README.md#曹魏飞速衰老与刘备阵营容貌不变) | [`LocalTime.ageing`](../Zhebang/LocalTime.lean#L49) | [`LocalTime.contrast`](../Zhebang/LocalTime.lean#L52) | 比较荀彧、程昱、曹操看起来老了二三十岁与诸葛亮、张飞、魏延容貌未改。刘备白须另计，不据妆容断定实际年数。 |
+| [刘备取川不到一年按蜀中时间算](README.md#刘备取川不到一年按蜀中时间算) | [`LocalTime.conquest`](../Zhebang/LocalTime.lean#L57) | [`LocalTime.differentScales`](../Zhebang/LocalTime.lean#L60) | 剧中“不到一年”按刘备一侧读，另列折棒用来对照的 214、218 两个年份。只比较年号差。 |
+| [樊城城外两个月城内两年](README.md#樊城城外两个月城内两年) | [`LocalTime.fancheng`](../Zhebang/LocalTime.lean#L65) | [`LocalTime.siegeRatio`](../Zhebang/LocalTime.lean#L68) | 报信者说围城两个月。城内两年是折棒的反问，按一年十二个月可读作这一段的十二倍，未推广至其他场次。 |
+| [夷陵营寨内外五加三等于半月](README.md#夷陵营寨内外五加三等于半月) | [`LocalTime.yiling`](../Zhebang/LocalTime.lean#L72) | [`LocalTime.missingDays`](../Zhebang/LocalTime.lean#L74) | 折棒合计强攻五天和随后三天，对照台词的半月。按十五天比较相差七天，营内外流速差是猜想。 |
+| [曹魏开春与夷陵酷暑](README.md#曹魏开春与夷陵酷暑) | [`LocalTime.seasonGap`](../Zhebang/LocalTime.lean#L82) | [`LocalTime.distinctSeasons`](../Zhebang/LocalTime.lean#L84) | 将曹魏家书所报春雨和夷陵战场暑热分开。只核对季节标签，来信可能延迟。 |
