@@ -22,6 +22,7 @@ import Zhebang.Itineraries
 import Zhebang.LocalTime
 import Zhebang.Locations
 import Zhebang.Mangdang
+import Zhebang.Marches
 import Zhebang.Narrative
 import Zhebang.Network
 import Zhebang.Pace
@@ -1054,6 +1055,108 @@ def theory_LocalTime_distinctSeasons : Theory :=
     ⟨⟨"248", 46, 46, "00:00:57,600", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=57"⟩, "夷陵都已经酷暑难耐了"⟩,
     ⟨⟨"248", 47, 47, "00:01:00,000", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=60"⟩, "司马昭才刚开始汇报开春连夜降雨的问题"⟩]⟩
 
+def theory_Marches_rocket : Theory :=
+  ⟨"十八路诸侯不到半个时辰行军六百里", ``Zhebang.Marches.coalition, ``Zhebang.Marches.rocket,
+   [⟨⟨"016", 158, 158, "00:05:33,600", "https://www.bilibili.com/video/BV1c6ScYuEZM/?t=333"⟩, "他们不是在600里外喝酒吗"⟩,
+    ⟨⟨"016", 159, 159, "00:05:35,800", "https://www.bilibili.com/video/BV1c6ScYuEZM/?t=335"⟩, "不到半个时辰，行军600里"⟩]⟩
+
+def theory_Marches_revisions : Theory :=
+  ⟨"神行太保陶商三日四千里到五千里", ``Zhebang.Marches.tao, ``Zhebang.Marches.revisions,
+   [⟨⟨"032", 7, 7, "00:00:03,200", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=3"⟩, "上回说到，神行太保陶商3日奔驰4000里"⟩,
+    ⟨⟨"032", 9, 9, "00:00:07,000", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=7"⟩, "为了求援，将袁绍袁术公孙瓒的地盘跑了个遍"⟩,
+    ⟨⟨"032", 134, 134, "00:04:32,800", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=272"⟩, "也就是说，陶商不光找了袁绍袁术公孙瓒"⟩,
+    ⟨⟨"032", 135, 135, "00:04:36,200", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=276"⟩, "也顺便去找了趟刘表是吧"⟩,
+    ⟨⟨"032", 136, 136, "00:04:38,400", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=278"⟩, "这下三天5000里了"⟩,
+    ⟨⟨"032", 370, 370, "00:14:01,800", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=841"⟩, "我又小看他了，三天5000里也不够啊"⟩,
+    ⟨⟨"032", 374, 374, "00:14:12,000", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=852"⟩, "没想到他比刘备先回徐州"⟩,
+    ⟨⟨"032", 376, 376, "00:14:16,200", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=856"⟩, "这是刚从公孙瓒那离开就瞬移回来了是吧"⟩,
+    ⟨⟨"039", 367, 367, "00:13:53,400", "https://www.bilibili.com/video/BV1KmrWYsEVS/?t=833"⟩, "陶商可以三天奔驰5000里"⟩]⟩
+
+def theory_Marches_scoutComparison : Theory :=
+  ⟨"冀州哨骑日行千里", ``Zhebang.Marches.scout, ``Zhebang.Marches.scoutComparison,
+   [⟨⟨"037", 68, 68, "00:01:57,400", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=117"⟩, "在你们奔袭500里的同时"⟩,
+    ⟨⟨"037", 69, 69, "00:01:59,600", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=119"⟩, "你们这个冀州的哨骑"⟩,
+    ⟨⟨"037", 70, 70, "00:02:01,200", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=121"⟩, "还能在冀州探完消息之后追上你们回信"⟩,
+    ⟨⟨"037", 71, 71, "00:02:04,400", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=124"⟩, "日行千里呗"⟩,
+    ⟨⟨"039", 368, 368, "00:13:55,600", "https://www.bilibili.com/video/BV1KmrWYsEVS/?t=835"⟩, "但是一天奔驰1000里也是绰绰有余的"⟩]⟩
+
+def theory_Marches_sunTotal : Theory :=
+  ⟨"孙策三天纵横八百里后立即攻城", ``Zhebang.Marches.sunCe, ``Zhebang.Marches.sunTotal,
+   [⟨⟨"045", 142, 142, "00:04:50,600", "https://www.bilibili.com/video/BV1h1w5exEST/?t=290"⟩, "后有孙策三天奔袭800里"⟩,
+    ⟨⟨"045", 147, 147, "00:05:02,400", "https://www.bilibili.com/video/BV1h1w5exEST/?t=302"⟩, "纵横完之后他还攻城"⟩,
+    ⟨⟨"045", 166, 166, "00:05:38,600", "https://www.bilibili.com/video/BV1h1w5exEST/?t=338"⟩, "到了地儿之后立刻攻城"⟩,
+    ⟨⟨"046", 89, 89, "00:03:14,200", "https://www.bilibili.com/video/BV1TJwTecEpi/?t=194"⟩, "孙策这边的时间流速则是比世界正常流速要快"⟩,
+    ⟨⟨"046", 90, 90, "00:03:17,600", "https://www.bilibili.com/video/BV1TJwTecEpi/?t=197"⟩, "那么孙策三天奔驰800里我就不是不能理解了"⟩,
+    ⟨⟨"046", 91, 91, "00:03:21,000", "https://www.bilibili.com/video/BV1TJwTecEpi/?t=201"⟩, "估计是参考了其他地方的流速"⟩]⟩
+
+def theory_Marches_notSustained : Theory :=
+  ⟨"单日极限不能连续外推", ``Zhebang.Marches.burst, ``Zhebang.Marches.notSustained,
+   [⟨⟨"045", 152, 152, "00:05:12,400", "https://www.bilibili.com/video/BV1h1w5exEST/?t=312"⟩, "并且这个速度到此为止"⟩,
+    ⟨⟨"045", 153, 153, "00:05:14,200", "https://www.bilibili.com/video/BV1h1w5exEST/?t=314"⟩, "你不能由他一天奔袭300里"⟩,
+    ⟨⟨"045", 154, 154, "00:05:16,800", "https://www.bilibili.com/video/BV1h1w5exEST/?t=316"⟩, "继续往下推测说他能两天奔袭600里"⟩,
+    ⟨⟨"045", 155, 155, "00:05:19,800", "https://www.bilibili.com/video/BV1h1w5exEST/?t=319"⟩, "三天奔袭900里"⟩]⟩
+
+def theory_Marches_horseLoss : Theory :=
+  ⟨"孙策奔袭不耗马，战马自己攻城", ``Zhebang.Marches.losses, ``Zhebang.Marches.horseLoss,
+   [⟨⟨"045", 191, 191, "00:06:24,000", "https://www.bilibili.com/video/BV1h1w5exEST/?t=384"⟩, "给我的感觉更像是孙策这个奔袭法本身不耗马"⟩,
+    ⟨⟨"045", 192, 192, "00:06:27,600", "https://www.bilibili.com/video/BV1h1w5exEST/?t=387"⟩, "但是之后他命令战马攻城"⟩,
+    ⟨⟨"045", 193, 193, "00:06:29,800", "https://www.bilibili.com/video/BV1h1w5exEST/?t=389"⟩, "战马在攻城战中损失400余匹"⟩,
+    ⟨⟨"045", 195, 195, "00:06:36,000", "https://www.bilibili.com/video/BV1h1w5exEST/?t=396"⟩, "感情在新三国里面战马是可以自己攻城的"⟩,
+    ⟨⟨"046", 11, 11, "00:00:06,600", "https://www.bilibili.com/video/BV1TJwTecEpi/?t=6"⟩, "以人员零损耗"⟩]⟩
+
+def theory_Marches_freshAtHundred : Theory :=
+  ⟨"吴军奔袭百里只算热身", ``Zhebang.Marches.warmup, ``Zhebang.Marches.freshAtHundred,
+   [⟨⟨"140", 344, 344, "00:13:24,400", "https://www.bilibili.com/video/BV1BsbdzyEWT/?t=804"⟩, "奔袭百里还毫无倦意"⟩,
+    ⟨⟨"140", 347, 347, "00:13:30,400", "https://www.bilibili.com/video/BV1BsbdzyEWT/?t=810"⟩, "还能强攻下庐江呢"⟩,
+    ⟨⟨"140", 348, 348, "00:13:32,000", "https://www.bilibili.com/video/BV1BsbdzyEWT/?t=812"⟩, "奔袭百里充其量也就是热热身的程度"⟩]⟩
+
+def theory_Marches_halfBase : Theory :=
+  ⟨"日行一百五十里是龟速", ``Zhebang.Marches.orderedLi, ``Zhebang.Marches.halfBase,
+   [⟨⟨"064", 407, 407, "00:15:26,200", "https://www.bilibili.com/video/BV12KADeQEhN/?t=926"⟩, "哎呦，每关才行军150里啊"⟩,
+    ⟨⟨"064", 410, 410, "00:15:32,000", "https://www.bilibili.com/video/BV12KADeQEhN/?t=932"⟩, "这个就是龟速啊"⟩]⟩
+
+def theory_Marches_roundedRate : Theory :=
+  ⟨"袁绍大军两个时辰行军百里", ``Zhebang.Marches.column, ``Zhebang.Marches.roundedRate,
+   [⟨⟨"083", 258, 258, "00:10:40,400", "https://www.bilibili.com/video/BV1eqfNYFE9D/?t=640"⟩, "再说，你前军辰时出发"⟩,
+    ⟨⟨"083", 259, 259, "00:10:42,800", "https://www.bilibili.com/video/BV1eqfNYFE9D/?t=642"⟩, "现在午时就能和后军相差近百里"⟩,
+    ⟨⟨"083", 260, 260, "00:10:46,600", "https://www.bilibili.com/video/BV1eqfNYFE9D/?t=646"⟩, "两个时辰行军百里是吧"⟩,
+    ⟨⟨"083", 261, 261, "00:10:49,400", "https://www.bilibili.com/video/BV1eqfNYFE9D/?t=649"⟩, "这就是新三国的平均行军速度吗"⟩]⟩
+
+def theory_Marches_belowEarly : Theory :=
+  ⟨"官渡之后曹军骑兵被削速", ``Zhebang.Marches.laterCavalry, ``Zhebang.Marches.belowEarly,
+   [⟨⟨"108", 53, 53, "00:01:20,200", "https://www.bilibili.com/video/BV1WkJWz6ENa/?t=80"⟩, "天意应该是对曹操军进行了一个平衡性调整"⟩,
+    ⟨⟨"108", 61, 61, "00:01:39,400", "https://www.bilibili.com/video/BV1WkJWz6ENa/?t=99"⟩, "曹操骑兵的速度基本上被削没了"⟩,
+    ⟨⟨"108", 63, 63, "00:01:44,200", "https://www.bilibili.com/video/BV1WkJWz6ENa/?t=104"⟩, "365里都得跑三四天"⟩,
+    ⟨⟨"108", 55, 55, "00:01:26,400", "https://www.bilibili.com/video/BV1WkJWz6ENa/?t=86"⟩, "这曹操可以做到一日行军500里"⟩]⟩
+
+def theory_Marches_redFurther : Theory :=
+  ⟨"西凉汗血马日行八百与赤兔日行千里", ``Zhebang.Marches.rangeLi, ``Zhebang.Marches.redFurther,
+   [⟨⟨"002", 225, 225, "00:07:49,200", "https://www.bilibili.com/video/BV1Y1yjYpE7L/?t=469"⟩, "顺便领了那匹日行八百里的西凉汗血马"⟩,
+    ⟨⟨"074", 428, 428, "00:15:34,600", "https://www.bilibili.com/video/BV1YyQDYiETC/?t=934"⟩, "可见这赤兔马一日千里不是吹嘘啊"⟩,
+    ⟨⟨"074", 429, 429, "00:15:37,400", "https://www.bilibili.com/video/BV1YyQDYiETC/?t=937"⟩, "这显然是拥有传送之能"⟩,
+    ⟨⟨"074", 430, 430, "00:15:39,600", "https://www.bilibili.com/video/BV1YyQDYiETC/?t=939"⟩, "随便撒腿一跑就能跑到国道传送点"⟩,
+    ⟨⟨"109", 387, 387, "00:21:21,000", "https://www.bilibili.com/video/BV1RWj8zKEbG/?t=1281"⟩, "回来带着刘琦也能目行千里？"⟩]⟩
+
+def theory_Marches_aboveFourHundred : Theory :=
+  ⟨"关平星夜两日八百多里", ``Zhebang.Marches.guanPing, ``Zhebang.Marches.aboveFourHundred,
+   [⟨⟨"200", 485, 485, "00:20:15,200", "https://www.bilibili.com/video/BV144UxB6E13/?t=1215"⟩, "两日间奔驰800多里吗"⟩]⟩
+
+def theory_Marches_sameNightRange : Theory :=
+  ⟨"赵云援军星夜步骑同速", ``Zhebang.Marches.nightParity, ``Zhebang.Marches.sameNightRange,
+   [⟨⟨"248", 305, 305, "00:10:42,600", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=642"⟩, "而且凭啥步兵星夜的移速"⟩,
+    ⟨⟨"248", 306, 306, "00:10:45,200", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=645"⟩, "和骑兵星夜的移速能保持一致呢"⟩]⟩
+
+def theory_Marches_shortOfTwoHundred : Theory :=
+  ⟨"关羽出麦城星夜近二百里", ``Zhebang.Marches.maicheng, ``Zhebang.Marches.shortOfTwoHundred,
+   [⟨⟨"220", 58, 58, "00:01:25,000", "https://www.bilibili.com/video/BV1QRvDBnE4i/?t=85"⟩, "星夜奔驰200里"⟩,
+    ⟨⟨"220", 59, 59, "00:01:26,600", "https://www.bilibili.com/video/BV1QRvDBnE4i/?t=86"⟩, "还得是新三这个行军速度"⟩]⟩
+
+def theory_Marches_valleyRoundTrip : Theory :=
+  ⟨"祁山大营至上方谷往返四个时辰", ``Zhebang.Marches.roundHours, ``Zhebang.Marches.valleyRoundTrip,
+   [⟨⟨"284", 188, 188, "00:05:44,600", "https://www.bilibili.com/video/BV14gRRBiETx/?t=344"⟩, "如果祁山大营到上方谷需要两个时辰"⟩,
+    ⟨⟨"284", 189, 189, "00:05:48,000", "https://www.bilibili.com/video/BV14gRRBiETx/?t=348"⟩, "那请问你派个传令兵去探消息"⟩,
+    ⟨⟨"284", 191, 191, "00:05:52,400", "https://www.bilibili.com/video/BV14gRRBiETx/?t=352"⟩, "四个时辰，八个小时？"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -1211,7 +1314,22 @@ def allTheories : List Theory := [
   theory_LocalTime_differentScales,
   theory_LocalTime_siegeRatio,
   theory_LocalTime_missingDays,
-  theory_LocalTime_distinctSeasons]
+  theory_LocalTime_distinctSeasons,
+  theory_Marches_rocket,
+  theory_Marches_revisions,
+  theory_Marches_scoutComparison,
+  theory_Marches_sunTotal,
+  theory_Marches_notSustained,
+  theory_Marches_horseLoss,
+  theory_Marches_freshAtHundred,
+  theory_Marches_halfBase,
+  theory_Marches_roundedRate,
+  theory_Marches_belowEarly,
+  theory_Marches_redFurther,
+  theory_Marches_aboveFourHundred,
+  theory_Marches_sameNightRange,
+  theory_Marches_shortOfTwoHundred,
+  theory_Marches_valleyRoundTrip]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -1277,7 +1395,7 @@ def obs_108_54 : Observation :=
    "折棒回顾追献帝时日行五百里的部队，特意说明并非虎豹骑，又提到从徐州赶回兖州的旧例。",
    ⟨.commentary, .march ⟨"追献帝的曹军", .reported, none, none, none, none, some ⟨.exact, 500⟩, some "追献帝"⟩⟩,
    [⟨.commentary, .march ⟨"曹军", .reported, some "徐州", some "兖州", none, none, none, none⟩⟩],
-   [theory_Atlas_directed, theory_Pace_beyondJing]⟩
+   [theory_Atlas_directed, theory_Pace_beyondJing, theory_Marches_belowEarly]⟩
 
 def obs_181_233 : Observation :=
   ⟨"obs-181-233", ⟨"181", 233, 246, "00:08:55,000", "https://www.bilibili.com/video/BV1Wy4qzwE7D/?t=535"⟩, .dialogue,
@@ -1476,7 +1594,7 @@ def obs_108_46 : Observation :=
    ⟨.dialogue, .march ⟨"刘备一行昨日", .reported, none, none, some ⟨.exact, 28⟩, some ⟨⟨.exact, 1⟩, .day⟩, none, some "赶往江夏"⟩⟩,
    [⟨.dialogue, .march ⟨"刘备一行今日", .reported, none, none, some ⟨.over, 10⟩, none, none, some "赶往江夏"⟩⟩,
     ⟨.dialogue, .march ⟨"曹军", .expected, none, none, none, some ⟨⟨.exact, 2⟩, .day⟩, none, some "追赶刘备"⟩⟩],
-   [theory_Pace_beyondJing]⟩
+   [theory_Pace_beyondJing, theory_Marches_belowEarly]⟩
 
 def obs_153_527 : Observation :=
   ⟨"obs-153-527", ⟨"153", 527, 533, "00:20:56,200", "https://www.bilibili.com/video/BV1NVeVzDEd7/?t=1256"⟩, .dialogue,
@@ -1553,7 +1671,7 @@ def obs_037_27 : Observation :=
    "登上芒砀山时有人报出一天一夜走了五百多里。是否普通部队另见第 108 期回顾。",
    ⟨.dialogue, .march ⟨"曹军", .reported, none, some "芒砀山", some ⟨.over, 500⟩, some ⟨⟨.exact, 1⟩, .dayNight⟩, none, none⟩⟩,
    [⟨.dialogue, .time ⟨"出发", "登上芒砀山", .before, some ⟨⟨.exact, 1⟩, .dayNight⟩⟩⟩],
-   [theory_Pace_beyondJing]⟩
+   [theory_Pace_beyondJing, theory_Marches_scoutComparison]⟩
 
 def obs_005_10 : Observation :=
   ⟨"obs-005-10", ⟨"005", 10, 21, "00:00:10,200", "https://www.bilibili.com/video/BV1vDSgYpEA5/?t=10"⟩, .dialogue,
@@ -1988,7 +2106,7 @@ def obs_284_178 : Observation :=
    ⟨.dialogue, .information ⟨some "姜维", none, "寨楼观察后", "上方谷太平无事"⟩⟩,
    [⟨.dialogue, .geography ⟨"祁山大营", "距离", "上方谷", none, some ⟨.over, 80⟩⟩⟩,
     ⟨.dialogue, .march ⟨"蜀军", .expected, some "祁山大营", some "上方谷", some ⟨.over, 80⟩, some ⟨⟨.over, 2⟩, .shichen⟩, none, none⟩⟩],
-   [theory_Ensemble_jiangWei]⟩
+   [theory_Ensemble_jiangWei, theory_Marches_valleyRoundTrip]⟩
 
 def obs_072_464 : Observation :=
   ⟨"obs-072-464", ⟨"072", 464, 470, "00:16:31,200", "https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=991"⟩, .dialogue,
@@ -3138,6 +3256,132 @@ def obs_248_37 : Observation :=
    [],
    [theory_LocalTime_distinctSeasons]⟩
 
+def obs_014_267 : Observation :=
+  ⟨"obs-014-267", ⟨"014", 267, 270, "00:09:06,200", "https://www.bilibili.com/video/BV1p2mfYYEnz/?t=546"⟩, .dialogue,
+   "孙坚追问诸侯在哪，得到六百里外喝酒的答复。",
+   ⟨.dialogue, .march ⟨"诸侯联军", .reported, none, none, some ⟨.exact, 600⟩, none, none, none⟩⟩,
+   [],
+   [theory_Marches_rocket]⟩
+
+def obs_016_152 : Observation :=
+  ⟨"obs-016-152", ⟨"016", 152, 157, "00:05:23,800", "https://www.bilibili.com/video/BV1c6ScYuEZM/?t=323"⟩, .dialogue,
+   "孙坚刚进洛阳，传令者报告袁盟主率军快要进城，未报具体耗时。",
+   ⟨.dialogue, .march ⟨"诸侯联军", .expected, none, some "洛阳", none, none, none, none⟩⟩,
+   [],
+   [theory_Marches_rocket]⟩
+
+def obs_031_136 : Observation :=
+  ⟨"obs-031-136", ⟨"031", 136, 150, "00:04:19,600", "https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=259"⟩, .commentary,
+   "陶商提到袁绍和袁术的答复。折棒回顾先找袁绍、袁术，再找公孙瓒。",
+   ⟨.commentary, .march ⟨"陶商", .reported, some "徐州", some "公孙瓒处", none, none, none, none⟩⟩,
+   [],
+   [theory_Marches_revisions]⟩
+
+def obs_032_125 : Observation :=
+  ⟨"obs-032-125", ⟨"032", 125, 129, "00:04:15,800", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=255"⟩, .dialogue,
+   "探马报告求援名单中还有刘表，未说明陶商实际到访顺序。",
+   ⟨.dialogue, .march ⟨"陶商", .questioned, none, some "刘表处", none, none, none, none⟩⟩,
+   [],
+   [theory_Marches_revisions]⟩
+
+def obs_032_367 : Observation :=
+  ⟨"obs-032-367", ⟨"032", 367, 376, "00:13:57,600", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=837"⟩, .visualReport,
+   "折棒认出报刘备来援的人是陶商，认为他已先一步回到徐州。",
+   ⟨.visualReport, .march ⟨"陶商", .reported, none, some "徐州", none, none, none, none⟩⟩,
+   [],
+   [theory_Marches_revisions]⟩
+
+def obs_037_60 : Observation :=
+  ⟨"obs-037-60", ⟨"037", 60, 63, "00:01:45,600", "https://www.bilibili.com/video/BV1bK6HYSEH4/?t=105"⟩, .dialogue,
+   "曹操问袁绍有何动静，答话引用冀州探报回哨的消息。",
+   ⟨.dialogue, .march ⟨"哨骑", .reported, some "冀州", none, none, none, none, none⟩⟩,
+   [],
+   [theory_Marches_scoutComparison]⟩
+
+def obs_045_135 : Observation :=
+  ⟨"obs-045-135", ⟨"045", 135, 139, "00:04:39,600", "https://www.bilibili.com/video/BV1h1w5exEST/?t=279"⟩, .dialogue,
+   "孙策称三天内纵横八百里，陆康来不及设防就被攻下城池。",
+   ⟨.dialogue, .march ⟨"孙策军", .reported, none, some "庐江", some ⟨.exact, 800⟩, some ⟨⟨.exact, 3⟩, .day⟩, none, none⟩⟩,
+   [],
+   [theory_Marches_sunTotal, theory_Atlas_changing, theory_Marches_notSustained, theory_Marches_horseLoss]⟩
+
+def obs_045_176 : Observation :=
+  ⟨"obs-045-176", ⟨"045", 176, 179, "00:05:58,200", "https://www.bilibili.com/video/BV1h1w5exEST/?t=358"⟩, .dialogue,
+   "孙策报此役损失战马四百余匹。",
+   ⟨.dialogue, .time ⟨"战役开始", "战后报告损失", .before, none⟩⟩,
+   [],
+   [theory_Marches_horseLoss]⟩
+
+def obs_140_341 : Observation :=
+  ⟨"obs-140-341", ⟨"140", 341, 343, "00:13:17,800", "https://www.bilibili.com/video/BV1BsbdzyEWT/?t=797"⟩, .dialogue,
+   "观察周瑜军阵时称吴军奔袭百里毫无倦意。",
+   ⟨.dialogue, .march ⟨"吴军", .reported, none, none, some ⟨.exact, 100⟩, none, none, none⟩⟩,
+   [],
+   [theory_Marches_freshAtHundred]⟩
+
+def obs_064_403 : Observation :=
+  ⟨"obs-064-403", ⟨"064", 403, 406, "00:15:20,600", "https://www.bilibili.com/video/BV12KADeQEhN/?t=920"⟩, .dialogue,
+   "传令每日必须行军一百五十里，违误战机者斩。",
+   ⟨.dialogue, .march ⟨"刘备所部", .ordered, none, none, none, none, some ⟨.exact, 150⟩, none⟩⟩,
+   [],
+   [theory_Marches_halfBase]⟩
+
+def obs_083_251 : Observation :=
+  ⟨"obs-083-251", ⟨"083", 251, 254, "00:10:26,800", "https://www.bilibili.com/video/BV1eqfNYFE9D/?t=626"⟩, .dialogue,
+   "先头辰时出发，正午过后后军刚出城，队伍前后相连近百里。",
+   ⟨.dialogue, .march ⟨"袁军先头", .questioned, none, none, none, none, none, none⟩⟩,
+   [],
+   [theory_Marches_roundedRate]⟩
+
+def obs_107_496 : Observation :=
+  ⟨"obs-107-496", ⟨"107", 496, 500, "00:20:30,400", "https://www.bilibili.com/video/BV1rnJazoE5m/?t=1230"⟩, .dialogue,
+   "荀彧报江夏距此三百六十五里，预计铁骑三日内追上。",
+   ⟨.dialogue, .march ⟨"曹军铁骑", .expected, none, some "江夏", some ⟨.exact, 365⟩, none, none, none⟩⟩,
+   [],
+   [theory_Marches_belowEarly]⟩
+
+def obs_002_220 : Observation :=
+  ⟨"obs-002-220", ⟨"002", 220, 225, "00:07:43,600", "https://www.bilibili.com/video/BV1Y1yjYpE7L/?t=463"⟩, .dialogue,
+   "赠马时称此马可日行八百里。",
+   ⟨.dialogue, .march ⟨"西凉汗血马", .reported, none, none, none, none, some ⟨.exact, 800⟩, none⟩⟩,
+   [],
+   [theory_Marches_redFurther]⟩
+
+def obs_074_417 : Observation :=
+  ⟨"obs-074-417", ⟨"074", 417, 427, "00:14:41,200", "https://www.bilibili.com/video/BV1YyQDYiETC/?t=881"⟩, .visualReport,
+   "关羽请求试骑赤兔，折棒辨认出路景是新三国国道。",
+   ⟨.visualReport, .march ⟨"关羽", .reported, none, some "新三国道", none, none, none, none⟩⟩,
+   [],
+   [theory_Marches_redFurther]⟩
+
+def obs_200_479 : Observation :=
+  ⟨"obs-200-479", ⟨"200", 479, 484, "00:20:08,000", "https://www.bilibili.com/video/BV144UxB6E13/?t=1208"⟩, .dialogue,
+   "来报称关平奉命星夜送急件，两日奔驰八百多里，下马就晕倒。",
+   ⟨.dialogue, .march ⟨"关平", .reported, none, none, some ⟨.over, 800⟩, some ⟨⟨.exact, 2⟩, .day⟩, none, none⟩⟩,
+   [],
+   [theory_Marches_aboveFourHundred]⟩
+
+def obs_248_289 : Observation :=
+  ⟨"obs-248-289", ⟨"248", 289, 296, "00:10:14,200", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=614"⟩, .dialogue,
+   "赵云报步甲、骑兵各一万，诸葛亮另令战骑星夜赶往猇亭。",
+   ⟨.dialogue, .march ⟨"赵云所部战骑", .ordered, none, some "猇亭", none, none, none, none⟩⟩,
+   [],
+   [theory_Marches_sameNightRange]⟩
+
+def obs_248_298 : Observation :=
+  ⟨"obs-248-298", ⟨"248", 298, 310, "00:10:29,400", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=629"⟩, .commentary,
+   "折棒回顾赵云带步骑从西川赶来，质疑两种兵如何同时赶到。",
+   ⟨.commentary, .march ⟨"赵云所部步骑", .questioned, some "西川", none, none, none, none, none⟩⟩,
+   [],
+   [theory_Marches_sameNightRange]⟩
+
+def obs_220_54 : Observation :=
+  ⟨"obs-220-54", ⟨"220", 54, 57, "00:01:15,600", "https://www.bilibili.com/video/BV1QRvDBnE4i/?t=75"⟩, .dialogue,
+   "关羽说出麦城快二百里，要求让赤兔马休息。",
+   ⟨.dialogue, .march ⟨"关羽", .reported, some "麦城", none, some ⟨.under, 200⟩, none, none, none⟩⟩,
+   [],
+   [theory_Marches_shortOfTwoHundred]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -3410,6 +3654,24 @@ def all : List Observation := [
   obs_218_36,
   obs_245_450,
   obs_245_455,
-  obs_248_37]
+  obs_248_37,
+  obs_014_267,
+  obs_016_152,
+  obs_031_136,
+  obs_032_125,
+  obs_032_367,
+  obs_037_60,
+  obs_045_135,
+  obs_045_176,
+  obs_140_341,
+  obs_064_403,
+  obs_083_251,
+  obs_107_496,
+  obs_002_220,
+  obs_074_417,
+  obs_200_479,
+  obs_248_289,
+  obs_248_298,
+  obs_220_54]
 
 end Zhebang.Observations

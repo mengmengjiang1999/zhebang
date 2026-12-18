@@ -2,6 +2,14 @@
 
 [按理论查看](README.md)
 
+### obs-002-220
+
+[002 · 00:07:43](https://www.bilibili.com/video/BV1Y1yjYpE7L/?t=463) · [双轨字幕 L220–225](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/002/context.tsv?plain=1#L220-L225) · 台词
+
+赠马时称此马可日行八百里。
+
+关联理论　[西凉汗血马日行八百与赤兔日行千里](README.md#西凉汗血马日行八百与赤兔日行千里)
+
 ### obs-005-10
 
 [005 · 00:00:10](https://www.bilibili.com/video/BV1vDSgYpEA5/?t=10) · [双轨字幕 L10–21](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/005/context.tsv?plain=1#L10-L21) · 台词
@@ -33,6 +41,22 @@
 陶谦质问韩馥为何霸占我当阳三郡不还。
 
 关联理论　[当阳三郡从陶谦手中归入冀州](README.md#当阳三郡从陶谦手中归入冀州)
+
+### obs-014-267
+
+[014 · 00:09:06](https://www.bilibili.com/video/BV1p2mfYYEnz/?t=546) · [双轨字幕 L267–270](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/014/context.tsv?plain=1#L267-L270) · 台词
+
+孙坚追问诸侯在哪，得到六百里外喝酒的答复。
+
+关联理论　[十八路诸侯不到半个时辰行军六百里](README.md#十八路诸侯不到半个时辰行军六百里)
+
+### obs-016-152
+
+[016 · 00:05:23](https://www.bilibili.com/video/BV1c6ScYuEZM/?t=323) · [双轨字幕 L152–157](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/016/context.tsv?plain=1#L152-L157) · 台词
+
+孙坚刚进洛阳，传令者报告袁盟主率军快要进城，未报具体耗时。
+
+关联理论　[十八路诸侯不到半个时辰行军六百里](README.md#十八路诸侯不到半个时辰行军六百里)
 
 ### obs-017-322
 
@@ -82,6 +106,22 @@
 
 关联理论　[徐州对袁绍刘表袁术都是飞地](README.md#徐州对袁绍刘表袁术都是飞地)
 
+### obs-031-136
+
+[031 · 00:04:19](https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=259) · [双轨字幕 L136–150](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/031/context.tsv?plain=1#L136-L150) · 转述
+
+陶商提到袁绍和袁术的答复。折棒回顾先找袁绍、袁术，再找公孙瓒。
+
+关联理论　[神行太保陶商三日四千里到五千里](README.md#神行太保陶商三日四千里到五千里)
+
+### obs-032-125
+
+[032 · 00:04:15](https://www.bilibili.com/video/BV1twk8YGEP3/?t=255) · [双轨字幕 L125–129](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/032/context.tsv?plain=1#L125-L129) · 台词
+
+探马报告求援名单中还有刘表，未说明陶商实际到访顺序。
+
+关联理论　[神行太保陶商三日四千里到五千里](README.md#神行太保陶商三日四千里到五千里)
+
 ### obs-032-170
 
 [032 · 00:05:34](https://www.bilibili.com/video/BV1twk8YGEP3/?t=334) · [双轨字幕 L170–173](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/032/context.tsv?plain=1#L170-L173) · 台词
@@ -89,6 +129,14 @@
 报信者说兖州城来信。
 
 关联理论　[每州都有同名城，攻下一城全州投降](README.md#每州都有同名城攻下一城全州投降)
+
+### obs-032-367
+
+[032 · 00:13:57](https://www.bilibili.com/video/BV1twk8YGEP3/?t=837) · [双轨字幕 L367–376](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/032/context.tsv?plain=1#L367-L376) · 画面
+
+折棒认出报刘备来援的人是陶商，认为他已先一步回到徐州。
+
+关联理论　[神行太保陶商三日四千里到五千里](README.md#神行太保陶商三日四千里到五千里)
 
 ### obs-033-427
 
@@ -144,7 +192,15 @@
 
 登上芒砀山时有人报出一天一夜走了五百多里。是否普通部队另见第 108 期回顾。
 
-关联理论　[曹操普通部队日行五百里](README.md#曹操普通部队日行五百里)
+关联理论　[曹操普通部队日行五百里](README.md#曹操普通部队日行五百里) · [冀州哨骑日行千里](README.md#冀州哨骑日行千里)
+
+### obs-037-60
+
+[037 · 00:01:45](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=105) · [双轨字幕 L60–63](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/037/context.tsv?plain=1#L60-L63) · 台词
+
+曹操问袁绍有何动静，答话引用冀州探报回哨的消息。
+
+关联理论　[冀州哨骑日行千里](README.md#冀州哨骑日行千里)
 
 ### obs-037-77
 
@@ -233,6 +289,22 @@
 袁术问庐江城是否拿下，答话称庐江两郡四县五座城池已归主公。
 
 关联理论　[州郡县城关混用](README.md#州郡县城关混用)
+
+### obs-045-135
+
+[045 · 00:04:39](https://www.bilibili.com/video/BV1h1w5exEST/?t=279) · [双轨字幕 L135–139](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/045/context.tsv?plain=1#L135-L139) · 台词
+
+孙策称三天内纵横八百里，陆康来不及设防就被攻下城池。
+
+关联理论　[孙策三天纵横八百里后立即攻城](README.md#孙策三天纵横八百里后立即攻城) · [时间流速不同](README.md#时间流速不同) · [单日极限不能连续外推](README.md#单日极限不能连续外推) · [孙策奔袭不耗马，战马自己攻城](README.md#孙策奔袭不耗马战马自己攻城)
+
+### obs-045-176
+
+[045 · 00:05:58](https://www.bilibili.com/video/BV1h1w5exEST/?t=358) · [双轨字幕 L176–179](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/045/context.tsv?plain=1#L176-L179) · 台词
+
+孙策报此役损失战马四百余匹。
+
+关联理论　[孙策奔袭不耗马，战马自己攻城](README.md#孙策奔袭不耗马战马自己攻城)
 
 ### obs-046-75
 
@@ -402,6 +474,14 @@
 
 关联理论　[天意与世界收束](README.md#天意与世界收束)
 
+### obs-064-403
+
+[064 · 00:15:20](https://www.bilibili.com/video/BV12KADeQEhN/?t=920) · [双轨字幕 L403–406](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/064/context.tsv?plain=1#L403-L406) · 台词
+
+传令每日必须行军一百五十里，违误战机者斩。
+
+关联理论　[日行一百五十里是龟速](README.md#日行一百五十里是龟速)
+
 ### obs-066-82
 
 [066 · 00:02:44](https://www.bilibili.com/video/BV1mx9AYcEKf/?t=164) · [双轨字幕 L82–89](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/066/context.tsv?plain=1#L82-L89) · 台词
@@ -514,6 +594,14 @@
 
 关联理论　[一提酒就忘事](README.md#一提酒就忘事)
 
+### obs-074-417
+
+[074 · 00:14:41](https://www.bilibili.com/video/BV1YyQDYiETC/?t=881) · [双轨字幕 L417–427](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/074/context.tsv?plain=1#L417-L427) · 画面
+
+关羽请求试骑赤兔，折棒辨认出路景是新三国国道。
+
+关联理论　[西凉汗血马日行八百与赤兔日行千里](README.md#西凉汗血马日行八百与赤兔日行千里)
+
 ### obs-075-71
 
 [075 · 00:02:11](https://www.bilibili.com/video/BV1osXTYWE2h/?t=131) · [双轨字幕 L71–76](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/075/context.tsv?plain=1#L71-L76) · 转述
@@ -609,6 +697,14 @@
 屋内吟诗，许攸人还没进门就接话称赞押韵。折棒说类似场面已见过至少四次。
 
 关联理论　[许攸的顺风耳](README.md#许攸的顺风耳)
+
+### obs-083-251
+
+[083 · 00:10:26](https://www.bilibili.com/video/BV1eqfNYFE9D/?t=626) · [双轨字幕 L251–254](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/083/context.tsv?plain=1#L251-L254) · 台词
+
+先头辰时出发，正午过后后军刚出城，队伍前后相连近百里。
+
+关联理论　[袁绍大军两个时辰行军百里](README.md#袁绍大军两个时辰行军百里)
 
 ### obs-083-268
 
@@ -802,13 +898,21 @@
 
 关联理论　[各地传送门与巴陵往返](README.md#各地传送门与巴陵往返)
 
+### obs-107-496
+
+[107 · 00:20:30](https://www.bilibili.com/video/BV1rnJazoE5m/?t=1230) · [双轨字幕 L496–500](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/107/context.tsv?plain=1#L496-L500) · 台词
+
+荀彧报江夏距此三百六十五里，预计铁骑三日内追上。
+
+关联理论　[官渡之后曹军骑兵被削速](README.md#官渡之后曹军骑兵被削速)
+
 ### obs-108-46
 
 [108 · 00:01:07](https://www.bilibili.com/video/BV1WkJWz6ENa/?t=67) · [双轨字幕 L46–51](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/108/context.tsv?plain=1#L46-L51) · 台词
 
 刘备一行昨日走二十八里，今日十余里，估计曹军两日便能赶上。折棒由此对比早期追击速度。
 
-关联理论　[曹操普通部队日行五百里](README.md#曹操普通部队日行五百里)
+关联理论　[曹操普通部队日行五百里](README.md#曹操普通部队日行五百里) · [官渡之后曹军骑兵被削速](README.md#官渡之后曹军骑兵被削速)
 
 ### obs-108-54
 
@@ -816,7 +920,7 @@
 
 折棒回顾追献帝时日行五百里的部队，特意说明并非虎豹骑，又提到从徐州赶回兖州的旧例。
 
-关联理论　[新三国道与传送门](README.md#新三国道与传送门) · [曹操普通部队日行五百里](README.md#曹操普通部队日行五百里)
+关联理论　[新三国道与传送门](README.md#新三国道与传送门) · [曹操普通部队日行五百里](README.md#曹操普通部队日行五百里) · [官渡之后曹军骑兵被削速](README.md#官渡之后曹军骑兵被削速)
 
 ### obs-111-210
 
@@ -945,6 +1049,14 @@
 对白称水蜜桃刚成熟，折棒按张飞三个月没打仗反推故事时间。
 
 关联理论　[天意把曹操的十一月同步给江东](README.md#天意把曹操的十一月同步给江东)
+
+### obs-140-341
+
+[140 · 00:13:17](https://www.bilibili.com/video/BV1BsbdzyEWT/?t=797) · [双轨字幕 L341–343](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/140/context.tsv?plain=1#L341-L343) · 台词
+
+观察周瑜军阵时称吴军奔袭百里毫无倦意。
+
+关联理论　[吴军奔袭百里只算热身](README.md#吴军奔袭百里只算热身)
 
 ### obs-140-421
 
@@ -1266,6 +1378,14 @@
 
 关联理论　[异次元空间与不可选中](README.md#异次元空间与不可选中) · [庞统的落凤坡节点](README.md#庞统的落凤坡节点)
 
+### obs-200-479
+
+[200 · 00:20:08](https://www.bilibili.com/video/BV144UxB6E13/?t=1208) · [双轨字幕 L479–484](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/200/context.tsv?plain=1#L479-L484) · 台词
+
+来报称关平奉命星夜送急件，两日奔驰八百多里，下马就晕倒。
+
+关联理论　[关平星夜两日八百多里](README.md#关平星夜两日八百多里)
+
 ### obs-203-90
 
 [203 · 00:02:35](https://www.bilibili.com/video/BV1dMSnB3E5d/?t=155) · [双轨字幕 L90–95](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/203/context.tsv?plain=1#L90-L95) · 台词
@@ -1465,6 +1585,14 @@
 前一个镜头关羽看起来与三十年前相仿，转过镜头眉毛胡子就全白了。镜头没有交代谁替他折寿。
 
 关联理论　[孙乾周仓替关羽折寿](README.md#孙乾周仓替关羽折寿)
+
+### obs-220-54
+
+[220 · 00:01:15](https://www.bilibili.com/video/BV1QRvDBnE4i/?t=75) · [双轨字幕 L54–57](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/220/context.tsv?plain=1#L54-L57) · 台词
+
+关羽说出麦城快二百里，要求让赤兔马休息。
+
+关联理论　[关羽出麦城星夜近二百里](README.md#关羽出麦城星夜近二百里)
 
 ### obs-221-177
 
@@ -1722,6 +1850,22 @@
 
 关联理论　[曹魏开春与夷陵酷暑](README.md#曹魏开春与夷陵酷暑)
 
+### obs-248-289
+
+[248 · 00:10:14](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=614) · [双轨字幕 L289–296](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/248/context.tsv?plain=1#L289-L296) · 台词
+
+赵云报步甲、骑兵各一万，诸葛亮另令战骑星夜赶往猇亭。
+
+关联理论　[赵云援军星夜步骑同速](README.md#赵云援军星夜步骑同速)
+
+### obs-248-298
+
+[248 · 00:10:29](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=629) · [双轨字幕 L298–310](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/248/context.tsv?plain=1#L298-L310) · 转述
+
+折棒回顾赵云带步骑从西川赶来，质疑两种兵如何同时赶到。
+
+关联理论　[赵云援军星夜步骑同速](README.md#赵云援军星夜步骑同速)
+
 ### obs-248-355
 
 [248 · 00:13:54](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=834) · [双轨字幕 L355–364](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/248/context.tsv?plain=1#L355-L364) · 画面
@@ -1928,7 +2072,7 @@
 
 说起祁山大营相距八十多里，折棒回放姜维说自己从寨楼上看见上方谷太平无事。
 
-关联理论　[千里眼与顺风耳](README.md#千里眼与顺风耳)
+关联理论　[千里眼与顺风耳](README.md#千里眼与顺风耳) · [祁山大营至上方谷往返四个时辰](README.md#祁山大营至上方谷往返四个时辰)
 
 ### obs-284-291
 

@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 156 条说法 · 545 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 171 条说法 · 602 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -750,6 +750,138 @@
 - [248 · 00:54](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=54)　首先曹魏那边跟夷陵肯定不是一个时间流速
 - [248 · 00:57](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=57)　夷陵都已经酷暑难耐了
 - [248 · 01:00](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=60)　司马昭才刚开始汇报开春连夜降雨的问题
+
+### 十八路诸侯不到半个时辰行军六百里
+
+[关联剧情观测](../observations/README.md#十八路诸侯不到半个时辰行军六百里)
+
+- [016 · 05:33](https://www.bilibili.com/video/BV1c6ScYuEZM/?t=333)　他们不是在600里外喝酒吗
+- [016 · 05:35](https://www.bilibili.com/video/BV1c6ScYuEZM/?t=335)　不到半个时辰，行军600里
+
+### 神行太保陶商三日四千里到五千里
+
+[关联剧情观测](../observations/README.md#神行太保陶商三日四千里到五千里)
+
+- [032 · 00:03](https://www.bilibili.com/video/BV1twk8YGEP3/?t=3)　上回说到，神行太保陶商3日奔驰4000里
+- [032 · 00:07](https://www.bilibili.com/video/BV1twk8YGEP3/?t=7)　为了求援，将袁绍袁术公孙瓒的地盘跑了个遍
+- [032 · 04:32](https://www.bilibili.com/video/BV1twk8YGEP3/?t=272)　也就是说，陶商不光找了袁绍袁术公孙瓒
+- [032 · 04:36](https://www.bilibili.com/video/BV1twk8YGEP3/?t=276)　也顺便去找了趟刘表是吧
+- [032 · 04:38](https://www.bilibili.com/video/BV1twk8YGEP3/?t=278)　这下三天5000里了
+- [032 · 14:01](https://www.bilibili.com/video/BV1twk8YGEP3/?t=841)　我又小看他了，三天5000里也不够啊
+- [032 · 14:12](https://www.bilibili.com/video/BV1twk8YGEP3/?t=852)　没想到他比刘备先回徐州
+- [032 · 14:16](https://www.bilibili.com/video/BV1twk8YGEP3/?t=856)　这是刚从公孙瓒那离开就瞬移回来了是吧
+- [039 · 13:53](https://www.bilibili.com/video/BV1KmrWYsEVS/?t=833)　陶商可以三天奔驰5000里
+
+### 冀州哨骑日行千里
+
+[关联剧情观测](../observations/README.md#冀州哨骑日行千里)
+
+- [037 · 01:57](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=117)　在你们奔袭500里的同时
+- [037 · 01:59](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=119)　你们这个冀州的哨骑
+- [037 · 02:01](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=121)　还能在冀州探完消息之后追上你们回信
+- [037 · 02:04](https://www.bilibili.com/video/BV1bK6HYSEH4/?t=124)　日行千里呗
+- [039 · 13:55](https://www.bilibili.com/video/BV1KmrWYsEVS/?t=835)　但是一天奔驰1000里也是绰绰有余的
+
+### 孙策三天纵横八百里后立即攻城
+
+[关联剧情观测](../observations/README.md#孙策三天纵横八百里后立即攻城)
+
+- [045 · 04:50](https://www.bilibili.com/video/BV1h1w5exEST/?t=290)　后有孙策三天奔袭800里
+- [045 · 05:02](https://www.bilibili.com/video/BV1h1w5exEST/?t=302)　纵横完之后他还攻城
+- [045 · 05:38](https://www.bilibili.com/video/BV1h1w5exEST/?t=338)　到了地儿之后立刻攻城
+- [046 · 03:14](https://www.bilibili.com/video/BV1TJwTecEpi/?t=194)　孙策这边的时间流速则是比世界正常流速要快
+- [046 · 03:17](https://www.bilibili.com/video/BV1TJwTecEpi/?t=197)　那么孙策三天奔驰800里我就不是不能理解了
+- [046 · 03:21](https://www.bilibili.com/video/BV1TJwTecEpi/?t=201)　估计是参考了其他地方的流速
+
+### 单日极限不能连续外推
+
+[关联剧情观测](../observations/README.md#单日极限不能连续外推)
+
+- [045 · 05:12](https://www.bilibili.com/video/BV1h1w5exEST/?t=312)　并且这个速度到此为止
+- [045 · 05:14](https://www.bilibili.com/video/BV1h1w5exEST/?t=314)　你不能由他一天奔袭300里
+- [045 · 05:16](https://www.bilibili.com/video/BV1h1w5exEST/?t=316)　继续往下推测说他能两天奔袭600里
+- [045 · 05:19](https://www.bilibili.com/video/BV1h1w5exEST/?t=319)　三天奔袭900里
+
+### 孙策奔袭不耗马，战马自己攻城
+
+[关联剧情观测](../observations/README.md#孙策奔袭不耗马战马自己攻城)
+
+- [045 · 06:24](https://www.bilibili.com/video/BV1h1w5exEST/?t=384)　给我的感觉更像是孙策这个奔袭法本身不耗马
+- [045 · 06:27](https://www.bilibili.com/video/BV1h1w5exEST/?t=387)　但是之后他命令战马攻城
+- [045 · 06:29](https://www.bilibili.com/video/BV1h1w5exEST/?t=389)　战马在攻城战中损失400余匹
+- [045 · 06:36](https://www.bilibili.com/video/BV1h1w5exEST/?t=396)　感情在新三国里面战马是可以自己攻城的
+- [046 · 00:06](https://www.bilibili.com/video/BV1TJwTecEpi/?t=6)　以人员零损耗
+
+### 吴军奔袭百里只算热身
+
+[关联剧情观测](../observations/README.md#吴军奔袭百里只算热身)
+
+- [140 · 13:24](https://www.bilibili.com/video/BV1BsbdzyEWT/?t=804)　奔袭百里还毫无倦意
+- [140 · 13:30](https://www.bilibili.com/video/BV1BsbdzyEWT/?t=810)　还能强攻下庐江呢
+- [140 · 13:32](https://www.bilibili.com/video/BV1BsbdzyEWT/?t=812)　奔袭百里充其量也就是热热身的程度
+
+### 日行一百五十里是龟速
+
+[关联剧情观测](../observations/README.md#日行一百五十里是龟速)
+
+- [064 · 15:26](https://www.bilibili.com/video/BV12KADeQEhN/?t=926)　哎呦，每关才行军150里啊
+- [064 · 15:32](https://www.bilibili.com/video/BV12KADeQEhN/?t=932)　这个就是龟速啊
+
+### 袁绍大军两个时辰行军百里
+
+[关联剧情观测](../observations/README.md#袁绍大军两个时辰行军百里)
+
+- [083 · 10:40](https://www.bilibili.com/video/BV1eqfNYFE9D/?t=640)　再说，你前军辰时出发
+- [083 · 10:42](https://www.bilibili.com/video/BV1eqfNYFE9D/?t=642)　现在午时就能和后军相差近百里
+- [083 · 10:46](https://www.bilibili.com/video/BV1eqfNYFE9D/?t=646)　两个时辰行军百里是吧
+- [083 · 10:49](https://www.bilibili.com/video/BV1eqfNYFE9D/?t=649)　这就是新三国的平均行军速度吗
+
+### 官渡之后曹军骑兵被削速
+
+[关联剧情观测](../observations/README.md#官渡之后曹军骑兵被削速)
+
+- [108 · 01:20](https://www.bilibili.com/video/BV1WkJWz6ENa/?t=80)　天意应该是对曹操军进行了一个平衡性调整
+- [108 · 01:39](https://www.bilibili.com/video/BV1WkJWz6ENa/?t=99)　曹操骑兵的速度基本上被削没了
+- [108 · 01:44](https://www.bilibili.com/video/BV1WkJWz6ENa/?t=104)　365里都得跑三四天
+- [108 · 01:26](https://www.bilibili.com/video/BV1WkJWz6ENa/?t=86)　这曹操可以做到一日行军500里
+
+### 西凉汗血马日行八百与赤兔日行千里
+
+[关联剧情观测](../observations/README.md#西凉汗血马日行八百与赤兔日行千里)
+
+- [002 · 07:49](https://www.bilibili.com/video/BV1Y1yjYpE7L/?t=469)　顺便领了那匹日行八百里的西凉汗血马
+- [074 · 15:34](https://www.bilibili.com/video/BV1YyQDYiETC/?t=934)　可见这赤兔马一日千里不是吹嘘啊
+- [074 · 15:37](https://www.bilibili.com/video/BV1YyQDYiETC/?t=937)　这显然是拥有传送之能
+- [074 · 15:39](https://www.bilibili.com/video/BV1YyQDYiETC/?t=939)　随便撒腿一跑就能跑到国道传送点
+- [109 · 21:21](https://www.bilibili.com/video/BV1RWj8zKEbG/?t=1281)　回来带着刘琦也能目行千里？
+
+### 关平星夜两日八百多里
+
+[关联剧情观测](../observations/README.md#关平星夜两日八百多里)
+
+- [200 · 20:15](https://www.bilibili.com/video/BV144UxB6E13/?t=1215)　两日间奔驰800多里吗
+
+### 赵云援军星夜步骑同速
+
+[关联剧情观测](../observations/README.md#赵云援军星夜步骑同速)
+
+- [248 · 10:42](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=642)　而且凭啥步兵星夜的移速
+- [248 · 10:45](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=645)　和骑兵星夜的移速能保持一致呢
+
+### 关羽出麦城星夜近二百里
+
+[关联剧情观测](../observations/README.md#关羽出麦城星夜近二百里)
+
+- [220 · 01:25](https://www.bilibili.com/video/BV1QRvDBnE4i/?t=85)　星夜奔驰200里
+- [220 · 01:26](https://www.bilibili.com/video/BV1QRvDBnE4i/?t=86)　还得是新三这个行军速度
+
+### 祁山大营至上方谷往返四个时辰
+
+[关联剧情观测](../observations/README.md#祁山大营至上方谷往返四个时辰)
+
+- [284 · 05:44](https://www.bilibili.com/video/BV14gRRBiETx/?t=344)　如果祁山大营到上方谷需要两个时辰
+- [284 · 05:48](https://www.bilibili.com/video/BV14gRRBiETx/?t=348)　那请问你派个传令兵去探消息
+- [284 · 05:52](https://www.bilibili.com/video/BV14gRRBiETx/?t=352)　四个时辰，八个小时？
 
 ## 曹氏兵法与胜负
 

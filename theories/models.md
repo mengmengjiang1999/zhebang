@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-156 条原理论 · 545 条蓝字摘录
+171 条原理论 · 602 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -196,3 +196,18 @@
 | [樊城城外两个月城内两年](README.md#樊城城外两个月城内两年) | [`LocalTime.fancheng`](../Zhebang/LocalTime.lean#L65) | [`LocalTime.siegeRatio`](../Zhebang/LocalTime.lean#L68) | 报信者说围城两个月。城内两年是折棒的反问，按一年十二个月可读作这一段的十二倍，未推广至其他场次。 |
 | [夷陵营寨内外五加三等于半月](README.md#夷陵营寨内外五加三等于半月) | [`LocalTime.yiling`](../Zhebang/LocalTime.lean#L72) | [`LocalTime.missingDays`](../Zhebang/LocalTime.lean#L74) | 折棒合计强攻五天和随后三天，对照台词的半月。按十五天比较相差七天，营内外流速差是猜想。 |
 | [曹魏开春与夷陵酷暑](README.md#曹魏开春与夷陵酷暑) | [`LocalTime.seasonGap`](../Zhebang/LocalTime.lean#L82) | [`LocalTime.distinctSeasons`](../Zhebang/LocalTime.lean#L84) | 将曹魏家书所报春雨和夷陵战场暑热分开。只核对季节标签，来信可能延迟。 |
+| [十八路诸侯不到半个时辰行军六百里](README.md#十八路诸侯不到半个时辰行军六百里) | [`Marches.coalition`](../Zhebang/Marches.lean#L5) | [`Marches.rocket`](../Zhebang/Marches.lean#L7) | 按折棒的反问，若六百里用时不到半个时辰，则平均每时辰超过一千二百里。原片只分别给出距离和将到的消息。 |
+| [神行太保陶商三日四千里到五千里](README.md#神行太保陶商三日四千里到五千里) | [`Marches.tao`](../Zhebang/Marches.lean#L17) | [`Marches.revisions`](../Zhebang/Marches.lean#L23) | 032 先估三天四千里，加上刘表改成五千里，见陶商先于刘备回来又说五千里也不够。只比较估算，未当作实测。 |
+| [冀州哨骑日行千里](README.md#冀州哨骑日行千里) | [`Marches.scout`](../Zhebang/Marches.lean#L29) | [`Marches.scoutComparison`](../Zhebang/Marches.lean#L31) | 折棒以曹军奔袭五百里途中仍收到冀州回报调侃哨骑日行千里。039 再说一天一千里绰绰有余，取下界。 |
+| [孙策三天纵横八百里后立即攻城](README.md#孙策三天纵横八百里后立即攻城) | [`Marches.sunCe`](../Zhebang/Marches.lean#L36) | [`Marches.sunTotal`](../Zhebang/Marches.lean#L38) | 以三天八百里总量比较，并记录到达后攻城。046 又猜三天参照其他地区计时。 |
+| [单日极限不能连续外推](README.md#单日极限不能连续外推) | [`Marches.burst`](../Zhebang/Marches.lean#L45) | [`Marches.notSustained`](../Zhebang/Marches.lean#L47) | 折棒拿虎豹骑作对照，反对将单日三百里直接翻倍或乘三。只证明外推需要额外前提。 |
+| [孙策奔袭不耗马，战马自己攻城](README.md#孙策奔袭不耗马战马自己攻城) | [`Marches.losses`](../Zhebang/Marches.lean#L51) | [`Marches.horseLoss`](../Zhebang/Marches.lean#L53) | 按折棒的玩笑，把四百余匹战马损失分配给攻城阶段。原片没有交代分阶段损失。 |
+| [吴军奔袭百里只算热身](README.md#吴军奔袭百里只算热身) | [`Marches.warmup`](../Zhebang/Marches.lean#L58) | [`Marches.freshAtHundred`](../Zhebang/Marches.lean#L60) | 只取这次百里奔袭后毫无倦意，不外推疲劳极限。 |
+| [日行一百五十里是龟速](README.md#日行一百五十里是龟速) | [`Marches.orderedLi`](../Zhebang/Marches.lean#L63) | [`Marches.halfBase`](../Zhebang/Marches.lean#L65) | 军令为每日一百五十里，是折棒三百里基础速度的一半。没有行军完成记录。 |
+| [袁绍大军两个时辰行军百里](README.md#袁绍大军两个时辰行军百里) | [`Marches.column`](../Zhebang/Marches.lean#L68) | [`Marches.roundedRate`](../Zhebang/Marches.lean#L70) | 折棒用先后军间隔近百里估算先头部队行程。取整示例为每时辰五十里，不作为全军统一日速。 |
+| [官渡之后曹军骑兵被削速](README.md#官渡之后曹军骑兵被削速) | [`Marches.laterCavalry`](../Zhebang/Marches.lean#L75) | [`Marches.belowEarly`](../Zhebang/Marches.lean#L77) | 折棒用三百六十五里跑三四天对比早期日行五百里。荀彧原话是三日内追上，不能直接等同于跑完全程。 |
+| [西凉汗血马日行八百与赤兔日行千里](README.md#西凉汗血马日行八百与赤兔日行千里) | [`Marches.rangeLi`](../Zhebang/Marches.lean#L87) | [`Marches.redFurther`](../Zhebang/Marches.lean#L91) | 分别取两匹马的单日说法。抵达国道传送点是另一层猜想，不能直接推算携刘琦返程的速度。 |
+| [关平星夜两日八百多里](README.md#关平星夜两日八百多里) | [`Marches.guanPing`](../Zhebang/Marches.lean#L94) | [`Marches.aboveFourHundred`](../Zhebang/Marches.lean#L96) | 总量折合日均超过四百里，未要求每天都超过四百。 |
+| [赵云援军星夜步骑同速](README.md#赵云援军星夜步骑同速) | [`Marches.nightParity`](../Zhebang/Marches.lean#L101) | [`Marches.sameNightRange`](../Zhebang/Marches.lean#L103) | 仅按折棒反问假设赵云带来的步骑夜间同速。后续驰援猇亭的命令只点战骑。 |
+| [关羽出麦城星夜近二百里](README.md#关羽出麦城星夜近二百里) | [`Marches.maicheng`](../Zhebang/Marches.lean#L107) | [`Marches.shortOfTwoHundred`](../Zhebang/Marches.lean#L109) | 保留“快二百里”的上界，折棒口头取整为二百里。未给出整夜或整日的持续时间。 |
+| [祁山大营至上方谷往返四个时辰](README.md#祁山大营至上方谷往返四个时辰) | [`Marches.roundHours`](../Zhebang/Marches.lean#L112) | [`Marches.valleyRoundTrip`](../Zhebang/Marches.lean#L114) | 仅按折棒的条件句计算，若单程两个时辰，往返不计停留为八小时。原片说两个时辰内到不了。 |

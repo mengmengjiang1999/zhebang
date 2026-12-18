@@ -1,6 +1,6 @@
 # 剧情观测库
 
-272 条观测 · 关联 156/156 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+290 条观测 · 关联 171/171 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -27,6 +27,7 @@
 - [obs-171-153](scenes.md#obs-171-153)　鲁肃说借地之约在两年前，折棒按甘夫人去世、赴吴娶亲的顺序回顾，称刘备在东吴只待了半年。
 - [obs-059-406](scenes.md#obs-059-406)　徐州百姓回忆刘备担任徐州牧的九个月最太平，折棒对照陶谦死后的剧情，追问九个月从哪里算起。
 - [obs-034-282](scenes.md#obs-034-282)　刘备等人在商议吕布来投，外头的人说已等两个时辰。
+- [obs-045-135](scenes.md#obs-045-135)　孙策称三天内纵横八百里，陆康来不及设防就被攻下城池。
 
 ### 隔江两岸的时间流速
 
@@ -1115,3 +1116,102 @@
 [折棒原话](../theories/README.md#曹魏开春与夷陵酷暑) · [`LocalTime.seasonGap`](../Zhebang/LocalTime.lean#L82)
 
 - [obs-248-37](scenes.md#obs-248-37)　司马昭说开春连月降雨冲坏祭道，折棒同时提到夷陵酷暑。
+
+### 十八路诸侯不到半个时辰行军六百里
+
+[折棒原话](../theories/README.md#十八路诸侯不到半个时辰行军六百里) · [`Marches.coalition`](../Zhebang/Marches.lean#L5)
+
+- [obs-014-267](scenes.md#obs-014-267)　孙坚追问诸侯在哪，得到六百里外喝酒的答复。
+- [obs-016-152](scenes.md#obs-016-152)　孙坚刚进洛阳，传令者报告袁盟主率军快要进城，未报具体耗时。
+
+### 神行太保陶商三日四千里到五千里
+
+[折棒原话](../theories/README.md#神行太保陶商三日四千里到五千里) · [`Marches.tao`](../Zhebang/Marches.lean#L17)
+
+- [obs-031-136](scenes.md#obs-031-136)　陶商提到袁绍和袁术的答复。折棒回顾先找袁绍、袁术，再找公孙瓒。
+- [obs-032-125](scenes.md#obs-032-125)　探马报告求援名单中还有刘表，未说明陶商实际到访顺序。
+- [obs-032-367](scenes.md#obs-032-367)　折棒认出报刘备来援的人是陶商，认为他已先一步回到徐州。
+
+### 冀州哨骑日行千里
+
+[折棒原话](../theories/README.md#冀州哨骑日行千里) · [`Marches.scout`](../Zhebang/Marches.lean#L29)
+
+- [obs-037-27](scenes.md#obs-037-27)　登上芒砀山时有人报出一天一夜走了五百多里。是否普通部队另见第 108 期回顾。
+- [obs-037-60](scenes.md#obs-037-60)　曹操问袁绍有何动静，答话引用冀州探报回哨的消息。
+
+### 孙策三天纵横八百里后立即攻城
+
+[折棒原话](../theories/README.md#孙策三天纵横八百里后立即攻城) · [`Marches.sunCe`](../Zhebang/Marches.lean#L36)
+
+- [obs-045-135](scenes.md#obs-045-135)　孙策称三天内纵横八百里，陆康来不及设防就被攻下城池。
+
+### 单日极限不能连续外推
+
+[折棒原话](../theories/README.md#单日极限不能连续外推) · [`Marches.burst`](../Zhebang/Marches.lean#L45)
+
+- [obs-045-135](scenes.md#obs-045-135)　孙策称三天内纵横八百里，陆康来不及设防就被攻下城池。
+
+### 孙策奔袭不耗马，战马自己攻城
+
+[折棒原话](../theories/README.md#孙策奔袭不耗马战马自己攻城) · [`Marches.losses`](../Zhebang/Marches.lean#L51)
+
+- [obs-045-135](scenes.md#obs-045-135)　孙策称三天内纵横八百里，陆康来不及设防就被攻下城池。
+- [obs-045-176](scenes.md#obs-045-176)　孙策报此役损失战马四百余匹。
+
+### 吴军奔袭百里只算热身
+
+[折棒原话](../theories/README.md#吴军奔袭百里只算热身) · [`Marches.warmup`](../Zhebang/Marches.lean#L58)
+
+- [obs-140-341](scenes.md#obs-140-341)　观察周瑜军阵时称吴军奔袭百里毫无倦意。
+
+### 日行一百五十里是龟速
+
+[折棒原话](../theories/README.md#日行一百五十里是龟速) · [`Marches.orderedLi`](../Zhebang/Marches.lean#L63)
+
+- [obs-064-403](scenes.md#obs-064-403)　传令每日必须行军一百五十里，违误战机者斩。
+
+### 袁绍大军两个时辰行军百里
+
+[折棒原话](../theories/README.md#袁绍大军两个时辰行军百里) · [`Marches.column`](../Zhebang/Marches.lean#L68)
+
+- [obs-083-251](scenes.md#obs-083-251)　先头辰时出发，正午过后后军刚出城，队伍前后相连近百里。
+
+### 官渡之后曹军骑兵被削速
+
+[折棒原话](../theories/README.md#官渡之后曹军骑兵被削速) · [`Marches.laterCavalry`](../Zhebang/Marches.lean#L75)
+
+- [obs-108-54](scenes.md#obs-108-54)　折棒回顾追献帝时日行五百里的部队，特意说明并非虎豹骑，又提到从徐州赶回兖州的旧例。
+- [obs-108-46](scenes.md#obs-108-46)　刘备一行昨日走二十八里，今日十余里，估计曹军两日便能赶上。折棒由此对比早期追击速度。
+- [obs-107-496](scenes.md#obs-107-496)　荀彧报江夏距此三百六十五里，预计铁骑三日内追上。
+
+### 西凉汗血马日行八百与赤兔日行千里
+
+[折棒原话](../theories/README.md#西凉汗血马日行八百与赤兔日行千里) · [`Marches.rangeLi`](../Zhebang/Marches.lean#L87)
+
+- [obs-002-220](scenes.md#obs-002-220)　赠马时称此马可日行八百里。
+- [obs-074-417](scenes.md#obs-074-417)　关羽请求试骑赤兔，折棒辨认出路景是新三国国道。
+
+### 关平星夜两日八百多里
+
+[折棒原话](../theories/README.md#关平星夜两日八百多里) · [`Marches.guanPing`](../Zhebang/Marches.lean#L94)
+
+- [obs-200-479](scenes.md#obs-200-479)　来报称关平奉命星夜送急件，两日奔驰八百多里，下马就晕倒。
+
+### 赵云援军星夜步骑同速
+
+[折棒原话](../theories/README.md#赵云援军星夜步骑同速) · [`Marches.nightParity`](../Zhebang/Marches.lean#L101)
+
+- [obs-248-289](scenes.md#obs-248-289)　赵云报步甲、骑兵各一万，诸葛亮另令战骑星夜赶往猇亭。
+- [obs-248-298](scenes.md#obs-248-298)　折棒回顾赵云带步骑从西川赶来，质疑两种兵如何同时赶到。
+
+### 关羽出麦城星夜近二百里
+
+[折棒原话](../theories/README.md#关羽出麦城星夜近二百里) · [`Marches.maicheng`](../Zhebang/Marches.lean#L107)
+
+- [obs-220-54](scenes.md#obs-220-54)　关羽说出麦城快二百里，要求让赤兔马休息。
+
+### 祁山大营至上方谷往返四个时辰
+
+[折棒原话](../theories/README.md#祁山大营至上方谷往返四个时辰) · [`Marches.roundHours`](../Zhebang/Marches.lean#L112)
+
+- [obs-284-178](scenes.md#obs-284-178)　说起祁山大营相距八十多里，折棒回放姜维说自己从寨楼上看见上方谷太平无事。
