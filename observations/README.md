@@ -1,6 +1,6 @@
 # 剧情观测库
 
-223 条观测 · 关联 123/123 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+239 条观测 · 关联 133/133 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -893,3 +893,70 @@
 - [obs-044-48](scenes.md#obs-044-48)　陈宫说小沛一旦失守，徐州城就失去屏障。
 - [obs-048-353](scenes.md#obs-048-353)　折棒并列回顾袁术攻徐州、曹操攻徐州和曹操打袁术三种进攻次序。
 - [obs-054-190](scenes.md#obs-054-190)　台词称徐州各郡已落入曹操手中，下邳应尚未陷落。
+
+### 每州都有同名城，攻下一城全州投降
+
+[折棒原话](../theories/README.md#每州都有同名城攻下一城全州投降) · [`Counties.Conquest`](../Zhebang/Counties.lean#L5)
+
+- [obs-032-170](scenes.md#obs-032-170)　报信者说兖州城来信。
+- [obs-048-415](scenes.md#obs-048-415)　台词称吕布不知道兖州是座空城。
+- [obs-092-65](scenes.md#obs-092-65)　先称袁绍拥有这等城池，再说袁绍建冀州时有意把它建成天下首府。
+
+### 冀州府的三种含义
+
+[折棒原话](../theories/README.md#冀州府的三种含义) · [`Counties.jiOffice`](../Zhebang/Counties.lean#L21)
+
+- [obs-092-37](scenes.md#obs-092-37)　有人赞叹好一座雄伟壮丽的冀州府，并将它与洛阳比较。
+- [obs-092-48](scenes.md#obs-092-48)　回放中刘表提到我荆州府的仁义之风。
+- [obs-092-65](scenes.md#obs-092-65)　先称袁绍拥有这等城池，再说袁绍建冀州时有意把它建成天下首府。
+
+### 西川十二郡与首播版五十四郡
+
+[折棒原话](../theories/README.md#西川十二郡与首播版五十四郡) · [`Counties.westCount`](../Zhebang/Counties.lean#L34)
+
+- [obs-101-139](scenes.md#obs-101-139)　诸葛亮向刘备展示西川一十二郡的地图。
+- [obs-102-26](scenes.md#obs-102-26)　折棒回看首播版，转述改编采用西川五十四郡。
+
+### 当阳三郡从陶谦手中归入冀州
+
+[折棒原话](../theories/README.md#当阳三郡从陶谦手中归入冀州) · [`Counties.dangyang`](../Zhebang/Counties.lean#L45)
+
+- [obs-012-324](scenes.md#obs-012-324)　陶谦质问韩馥为何霸占我当阳三郡不还。
+- [obs-098-215](scenes.md#obs-098-215)　折棒回看首播版，蓝字记为“当阳乃冀州辖”。
+
+### 刘表的冀州三城飞地
+
+[折棒原话](../theories/README.md#刘表的冀州三城飞地) · [`Counties.Enclave`](../Zhebang/Counties.lean#L53)
+
+- [obs-017-322](scenes.md#obs-017-322)　刘表称袁绍许诺事成后给他冀州三座城池。
+
+### 徐州对袁绍刘表袁术都是飞地
+
+[折棒原话](../theories/README.md#徐州对袁绍刘表袁术都是飞地) · [`Counties.detached`](../Zhebang/Counties.lean#L65)
+
+- [obs-029-419](scenes.md#obs-029-419)　台词列举冀州袁绍、南阳袁术、平原公孙瓒和荆州刘表都想得到徐州。
+
+### 新三独有的黾郡
+
+[折棒原话](../theories/README.md#新三独有的黾郡) · [`Counties.minRank`](../Zhebang/Counties.lean#L74)
+
+- [obs-222-95](scenes.md#obs-222-95)　有人说华佗到了黾郡，距此二百余里。
+
+### 荆南四郡都是长沙的分身
+
+[折棒原话](../theories/README.md#荆南四郡都是长沙的分身) · [`Counties.clones`](../Zhebang/Counties.lean#L83)
+
+- [obs-148-270](scenes.md#obs-148-270)　据折棒辨认，上一期零陵的吕家寨换了色调就成了桂阳。
+- [obs-152-193](scenes.md#obs-152-193)　台词把攻取的地方称为长沙四郡。
+
+### 曹操的驻地始终是许昌
+
+[折棒原话](../theories/README.md#曹操的驻地始终是许昌) · [`Counties.seat`](../Zhebang/Counties.lean#L93)
+
+- [obs-224-290](scenes.md#obs-224-290)　对白对比曹彰二十万兵马和许昌万余守兵，又谈到攻破许昌所需时间。
+
+### 许昌的空城技能
+
+[折棒原话](../theories/README.md#许昌的空城技能) · [`Counties.emptyCapital`](../Zhebang/Counties.lean#L101)
+
+- [obs-091-40](scenes.md#obs-091-40)　有人提议率劲旅奔袭曹操首府许昌。

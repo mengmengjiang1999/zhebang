@@ -63,6 +63,16 @@ Conversion.roundTrip	Conversion.lean	58
 Conversion.separatePools	Conversion.lean	64
 Conversion.halfToken	Conversion.lean	73
 Conversion.noFourth	Conversion.lean	77
+Counties.oneCitySuffices	Counties.lean	9
+Counties.multipleSenses	Counties.lean	26
+Counties.differentCounts	Counties.lean	38
+Counties.changedClaim	Counties.lean	47
+Counties.threeCities	Counties.lean	58
+Counties.bothYuan	Counties.lean	67
+Counties.minInEpisode	Counties.lean	76
+Counties.sameView	Counties.lean	86
+Counties.notYe	Counties.lean	95
+Counties.untargetable	Counties.lean	103
 Cycles.loop	Cycles.lean	24
 Cycles.stable	Cycles.lean	27
 Cycles.branches	Cycles.lean	36

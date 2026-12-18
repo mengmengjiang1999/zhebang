@@ -303,3 +303,13 @@ open Zhebang
 #print axioms Districts.differentSites
 #print axioms Districts.mutualShield
 #print axioms Districts.distinctApproaches
+#print axioms Counties.oneCitySuffices
+#print axioms Counties.multipleSenses
+#print axioms Counties.differentCounts
+#print axioms Counties.changedClaim
+#print axioms Counties.threeCities
+#print axioms Counties.bothYuan
+#print axioms Counties.minInEpisode
+#print axioms Counties.sameView
+#print axioms Counties.notYe
+#print axioms Counties.untargetable

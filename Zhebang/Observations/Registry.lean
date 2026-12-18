@@ -7,6 +7,7 @@ import Zhebang.Casting
 import Zhebang.Characters
 import Zhebang.Claims
 import Zhebang.Conversion
+import Zhebang.Counties
 import Zhebang.Cycles
 import Zhebang.Discoveries
 import Zhebang.Districts
@@ -815,6 +816,78 @@ def theory_Districts_distinctApproaches : Theory :=
     ⟨⟨"048", 356, 356, "00:14:09,000", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=849"⟩, "但曹操打徐州的时候，不需要打小沛"⟩,
     ⟨⟨"048", 357, 357, "00:14:12,200", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=852"⟩, "而曹操打袁术的时候，又可以不管徐州"⟩]⟩
 
+def theory_Counties_oneCitySuffices : Theory :=
+  ⟨"每州都有同名城，攻下一城全州投降", ``Zhebang.Counties.Conquest, ``Zhebang.Counties.oneCitySuffices,
+   [⟨⟨"032", 176, 176, "00:05:44,400", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=344"⟩, "每一州都存在一座城池和这个州本身同名"⟩,
+    ⟨⟨"032", 177, 177, "00:05:48,800", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=348"⟩, "并且他大概率就是这个州的州治"⟩,
+    ⟨⟨"032", 178, 178, "00:05:52,000", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=352"⟩, "而且只要打下这种城池"⟩,
+    ⟨⟨"032", 179, 179, "00:05:54,200", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=354"⟩, "不管这个州其他地方有多少座城池，多少兵马"⟩,
+    ⟨⟨"032", 180, 180, "00:05:58,000", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=358"⟩, "都会瞬间投降，跟着转换阵营"⟩,
+    ⟨⟨"032", 181, 181, "00:06:00,800", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=360"⟩, "所以攻下一州其实只需要攻下一城就可以"⟩,
+    ⟨⟨"048", 417, 417, "00:16:03,600", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=963"⟩, "确实，吕布并不知道兖州是座空城"⟩,
+    ⟨⟨"048", 423, 423, "00:16:16,200", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=976"⟩, "明着说兖州是城"⟩]⟩
+
+def theory_Counties_multipleSenses : Theory :=
+  ⟨"冀州府的三种含义", ``Zhebang.Counties.jiOffice, ``Zhebang.Counties.multipleSenses,
+   [⟨⟨"092", 46, 46, "00:01:30,600", "https://www.bilibili.com/video/BV1yA54zKEJ2/?t=90"⟩, "但它一般都是被用于直接指代整个州了"⟩,
+    ⟨⟨"092", 54, 54, "00:01:48,800", "https://www.bilibili.com/video/BV1yA54zKEJ2/?t=108"⟩, "那感觉他是在说他们目前所处的这个府宅"⟩,
+    ⟨⟨"092", 72, 72, "00:02:24,000", "https://www.bilibili.com/video/BV1yA54zKEJ2/?t=144"⟩, "在这里，冀州州府出现了第三个意思：城池"⟩,
+    ⟨⟨"092", 73, 73, "00:02:28,200", "https://www.bilibili.com/video/BV1yA54zKEJ2/?t=148"⟩, "冀州府等于冀州城等于冀州"⟩,
+    ⟨⟨"092", 82, 82, "00:02:48,200", "https://www.bilibili.com/video/BV1yA54zKEJ2/?t=168"⟩, "这个冀州在这里指的是冀州城、冀州府"⟩]⟩
+
+def theory_Counties_differentCounts : Theory :=
+  ⟨"西川十二郡与首播版五十四郡", ``Zhebang.Counties.westCount, ``Zhebang.Counties.differentCounts,
+   [⟨⟨"101", 160, 160, "00:07:15,800", "https://www.bilibili.com/video/BV1Gb5KzZEh5/?t=435"⟩, "新三国说是西川一十二郡"⟩,
+    ⟨⟨"102", 29, 29, "00:00:42,400", "https://www.bilibili.com/video/BV1wvVZzQEBP/?t=42"⟩, "把原著的西川54州改成了西川54郡"⟩]⟩
+
+def theory_Counties_changedClaim : Theory :=
+  ⟨"当阳三郡从陶谦手中归入冀州", ``Zhebang.Counties.dangyang, ``Zhebang.Counties.changedClaim,
+   [⟨⟨"039", 389, 389, "00:14:40,000", "https://www.bilibili.com/video/BV1KmrWYsEVS/?t=880"⟩, "徐州有掌管当阳三郡的经验"⟩,
+    ⟨⟨"029", 435, 435, "00:15:54,200", "https://www.bilibili.com/video/BV1QsqfYHE8G/?t=954"⟩, "当阳三郡原本是陶谦的地盘对吧"⟩,
+    ⟨⟨"098", 216, 216, "00:07:30,200", "https://www.bilibili.com/video/BV14hVjzVEit/?t=450"⟩, "当阳乃冀州辖"⟩,
+    ⟨⟨"098", 219, 219, "00:07:37,200", "https://www.bilibili.com/video/BV14hVjzVEit/?t=457"⟩, "韩馥霸占了陶谦的当阳三郡不还"⟩,
+    ⟨⟨"098", 220, 220, "00:07:40,400", "https://www.bilibili.com/video/BV14hVjzVEit/?t=460"⟩, "可能就是在那个时候，当阳归手冀州的"⟩]⟩
+
+def theory_Counties_threeCities : Theory :=
+  ⟨"刘表的冀州三城飞地", ``Zhebang.Counties.Enclave, ``Zhebang.Counties.threeCities,
+   [⟨⟨"018", 11, 11, "00:00:06,400", "https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=6"⟩, "大汉忠臣袁本初以冀州飞地为酬"⟩,
+    ⟨⟨"029", 432, 432, "00:15:47,600", "https://www.bilibili.com/video/BV1QsqfYHE8G/?t=947"⟩, "刚从袁绍手里拿完冀州的飞地！"⟩,
+    ⟨⟨"081", 355, 355, "00:14:11,800", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=851"⟩, "然后，袁绍把冀州的三座城池转到了刘表帐上"⟩]⟩
+
+def theory_Counties_bothYuan : Theory :=
+  ⟨"徐州对袁绍刘表袁术都是飞地", ``Zhebang.Counties.detached, ``Zhebang.Counties.bothYuan,
+   [⟨⟨"033", 499, 499, "00:18:06,200", "https://www.bilibili.com/video/BV16FCjYFESW/?t=1086"⟩, "袁绍在冀州"⟩,
+    ⟨⟨"033", 500, 500, "00:18:07,400", "https://www.bilibili.com/video/BV16FCjYFESW/?t=1087"⟩, "刘表在荆州"⟩,
+    ⟨⟨"033", 501, 501, "00:18:08,800", "https://www.bilibili.com/video/BV16FCjYFESW/?t=1088"⟩, "袁术在南阳，也在荆州"⟩,
+    ⟨⟨"033", 502, 502, "00:18:11,000", "https://www.bilibili.com/video/BV16FCjYFESW/?t=1091"⟩, "徐州对他们来说全是飞地"⟩]⟩
+
+def theory_Counties_minInEpisode : Theory :=
+  ⟨"新三独有的黾郡", ``Zhebang.Counties.minRank, ``Zhebang.Counties.minInEpisode,
+   [⟨⟨"222", 104, 104, "00:03:04,800", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=184"⟩, "这都躲到一个不知所谓的黾郡去了"⟩,
+    ⟨⟨"222", 106, 106, "00:03:08,800", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=188"⟩, "这个虽郡应该是新三国独有的郡啊"⟩,
+    ⟨⟨"222", 107, 107, "00:03:11,800", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=191"⟩, "反正我只听说过黾县"⟩,
+    ⟨⟨"222", 108, 108, "00:03:13,600", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=193"⟩, "没听说过黾郡"⟩]⟩
+
+def theory_Counties_sameView : Theory :=
+  ⟨"荆南四郡都是长沙的分身", ``Zhebang.Counties.clones, ``Zhebang.Counties.sameView,
+   [⟨⟨"148", 270, 270, "00:10:11,800", "https://www.bilibili.com/video/BV161t8z3ExW/?t=611"⟩, "上一集这个吕家寨还是零陵"⟩,
+    ⟨⟨"148", 271, 271, "00:10:14,600", "https://www.bilibili.com/video/BV161t8z3ExW/?t=614"⟩, "换了个色调就变成桂阳了"⟩,
+    ⟨⟨"148", 272, 272, "00:10:17,200", "https://www.bilibili.com/video/BV161t8z3ExW/?t=617"⟩, "你们荆南四郡都长一个样啊"⟩,
+    ⟨⟨"152", 197, 197, "00:08:33,600", "https://www.bilibili.com/video/BV1wZYxzLEkK/?t=513"⟩, "哦，敢情其他三个郡是长沙的分身是吧"⟩,
+    ⟨⟨"152", 198, 198, "00:08:37,200", "https://www.bilibili.com/video/BV1wZYxzLEkK/?t=517"⟩, "所以四个郡都长一样"⟩]⟩
+
+def theory_Counties_notYe : Theory :=
+  ⟨"曹操的驻地始终是许昌", ``Zhebang.Counties.seat, ``Zhebang.Counties.notYe,
+   [⟨⟨"224", 296, 296, "00:12:57,000", "https://www.bilibili.com/video/BV1hGrgBJEL9/?t=777"⟩, "在新三国里面确实没有业城这种东西"⟩,
+    ⟨⟨"224", 297, 297, "00:13:00,000", "https://www.bilibili.com/video/BV1hGrgBJEL9/?t=780"⟩, "曹操自始至终都是待在许昌的"⟩]⟩
+
+def theory_Counties_untargetable : Theory :=
+  ⟨"许昌的空城技能", ``Zhebang.Counties.emptyCapital, ``Zhebang.Counties.untargetable,
+   [⟨⟨"091", 48, 48, "00:01:17,800", "https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=77"⟩, "从来就没有哪路人马真的去奔袭许昌"⟩,
+    ⟨⟨"091", 51, 51, "00:01:24,800", "https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=84"⟩, "他这许昌可能有空城技能"⟩,
+    ⟨⟨"091", 52, 52, "00:01:26,800", "https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=86"⟩, "当他手里没兵的时候"⟩,
+    ⟨⟨"091", 53, 53, "00:01:28,400", "https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=88"⟩, "无法被选择为目标"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -939,7 +1012,17 @@ def allTheories : List Theory := [
   theory_Districts_bothParts,
   theory_Districts_differentSites,
   theory_Districts_mutualShield,
-  theory_Districts_distinctApproaches]
+  theory_Districts_distinctApproaches,
+  theory_Counties_oneCitySuffices,
+  theory_Counties_multipleSenses,
+  theory_Counties_differentCounts,
+  theory_Counties_changedClaim,
+  theory_Counties_threeCities,
+  theory_Counties_bothYuan,
+  theory_Counties_minInEpisode,
+  theory_Counties_sameView,
+  theory_Counties_notYe,
+  theory_Counties_untargetable]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -2523,6 +2606,118 @@ def obs_054_190 : Observation :=
    [],
    [theory_Districts_distinctApproaches]⟩
 
+def obs_032_170 : Observation :=
+  ⟨"obs-032-170", ⟨"032", 170, 173, "00:05:34,400", "https://www.bilibili.com/video/BV1twk8YGEP3/?t=334"⟩, .dialogue,
+   "报信者说兖州城来信。",
+   ⟨.dialogue, .geography ⟨"兖州城", "与州同名", "兖州", none, none⟩⟩,
+   [],
+   [theory_Counties_oneCitySuffices]⟩
+
+def obs_048_415 : Observation :=
+  ⟨"obs-048-415", ⟨"048", 415, 417, "00:16:01,400", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=961"⟩, .dialogue,
+   "台词称吕布不知道兖州是座空城。",
+   ⟨.dialogue, .geography ⟨"兖州", "台词直接称为", "空城", none, none⟩⟩,
+   [],
+   [theory_Counties_oneCitySuffices]⟩
+
+def obs_092_37 : Observation :=
+  ⟨"obs-092-37", ⟨"092", 37, 39, "00:01:13,000", "https://www.bilibili.com/video/BV1yA54zKEJ2/?t=73"⟩, .dialogue,
+   "有人赞叹好一座雄伟壮丽的冀州府，并将它与洛阳比较。",
+   ⟨.dialogue, .geography ⟨"冀州府", "被拿来比较", "洛阳", none, none⟩⟩,
+   [],
+   [theory_Counties_multipleSenses]⟩
+
+def obs_092_48 : Observation :=
+  ⟨"obs-092-48", ⟨"092", 48, 50, "00:01:36,600", "https://www.bilibili.com/video/BV1yA54zKEJ2/?t=96"⟩, .dialogue,
+   "回放中刘表提到我荆州府的仁义之风。",
+   ⟨.dialogue, .geography ⟨"荆州府", "刘表用来称呼", "己方辖地", none, none⟩⟩,
+   [],
+   [theory_Counties_multipleSenses]⟩
+
+def obs_092_65 : Observation :=
+  ⟨"obs-092-65", ⟨"092", 65, 70, "00:02:13,400", "https://www.bilibili.com/video/BV1yA54zKEJ2/?t=133"⟩, .dialogue,
+   "先称袁绍拥有这等城池，再说袁绍建冀州时有意把它建成天下首府。",
+   ⟨.dialogue, .geography ⟨"冀州", "建造语境中称为", "城池", none, none⟩⟩,
+   [],
+   [theory_Counties_multipleSenses, theory_Counties_oneCitySuffices]⟩
+
+def obs_101_139 : Observation :=
+  ⟨"obs-101-139", ⟨"101", 139, 141, "00:06:23,800", "https://www.bilibili.com/video/BV1Gb5KzZEh5/?t=383"⟩, .dialogue,
+   "诸葛亮向刘备展示西川一十二郡的地图。",
+   ⟨.dialogue, .geography ⟨"西川", "地图标称", "十二郡", none, none⟩⟩,
+   [],
+   [theory_Counties_differentCounts]⟩
+
+def obs_102_26 : Observation :=
+  ⟨"obs-102-26", ⟨"102", 26, 29, "00:00:28,200", "https://www.bilibili.com/video/BV1wvVZzQEBP/?t=28"⟩, .commentary,
+   "折棒回看首播版，转述改编采用西川五十四郡。",
+   ⟨.commentary, .geography ⟨"西川", "首播版据折棒转述为", "五十四郡", none, none⟩⟩,
+   [],
+   [theory_Counties_differentCounts]⟩
+
+def obs_012_324 : Observation :=
+  ⟨"obs-012-324", ⟨"012", 324, 327, "00:10:54,800", "https://www.bilibili.com/video/BV155mpYUEB4/?t=654"⟩, .dialogue,
+   "陶谦质问韩馥为何霸占我当阳三郡不还。",
+   ⟨.dialogue, .geography ⟨"当阳三郡", "陶谦称被韩馥占据，此前归", "陶谦", none, none⟩⟩,
+   [],
+   [theory_Counties_changedClaim]⟩
+
+def obs_098_215 : Observation :=
+  ⟨"obs-098-215", ⟨"098", 215, 216, "00:07:24,200", "https://www.bilibili.com/video/BV14hVjzVEit/?t=444"⟩, .commentary,
+   "折棒回看首播版，蓝字记为“当阳乃冀州辖”。",
+   ⟨.commentary, .geography ⟨"当阳", "折棒转述首播版归属", "冀州", none, none⟩⟩,
+   [],
+   [theory_Counties_changedClaim]⟩
+
+def obs_017_322 : Observation :=
+  ⟨"obs-017-322", ⟨"017", 322, 325, "00:10:39,000", "https://www.bilibili.com/video/BV1CAU9YnETr/?t=639"⟩, .dialogue,
+   "刘表称袁绍许诺事成后给他冀州三座城池。",
+   ⟨.dialogue, .geography ⟨"三座城池", "许诺给刘表，位于", "冀州", none, none⟩⟩,
+   [],
+   [theory_Counties_threeCities]⟩
+
+def obs_029_419 : Observation :=
+  ⟨"obs-029-419", ⟨"029", 419, 423, "00:15:20,000", "https://www.bilibili.com/video/BV1QsqfYHE8G/?t=920"⟩, .dialogue,
+   "台词列举冀州袁绍、南阳袁术、平原公孙瓒和荆州刘表都想得到徐州。",
+   ⟨.dialogue, .geography ⟨"徐州", "被列为争夺目标的诸侯驻地有", "冀州、南阳、平原、荆州", none, none⟩⟩,
+   [],
+   [theory_Counties_bothYuan]⟩
+
+def obs_222_95 : Observation :=
+  ⟨"obs-222-95", ⟨"222", 95, 99, "00:02:54,000", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=174"⟩, .dialogue,
+   "有人说华佗到了黾郡，距此二百余里。",
+   ⟨.dialogue, .geography ⟨"黾郡", "距", "说话处", none, some ⟨.over, 200⟩⟩⟩,
+   [],
+   [theory_Counties_minInEpisode]⟩
+
+def obs_148_270 : Observation :=
+  ⟨"obs-148-270", ⟨"148", 270, 271, "00:10:11,800", "https://www.bilibili.com/video/BV161t8z3ExW/?t=611"⟩, .visualReport,
+   "据折棒辨认，上一期零陵的吕家寨换了色调就成了桂阳。",
+   ⟨.visualReport, .geography ⟨"零陵", "与之共用吕家寨画面", "桂阳", none, none⟩⟩,
+   [],
+   [theory_Counties_sameView]⟩
+
+def obs_152_193 : Observation :=
+  ⟨"obs-152-193", ⟨"152", 193, 194, "00:08:22,800", "https://www.bilibili.com/video/BV1wZYxzLEkK/?t=502"⟩, .dialogue,
+   "台词把攻取的地方称为长沙四郡。",
+   ⟨.dialogue, .geography ⟨"四郡", "台词冠以地名", "长沙", none, none⟩⟩,
+   [],
+   [theory_Counties_sameView]⟩
+
+def obs_224_290 : Observation :=
+  ⟨"obs-224-290", ⟨"224", 290, 303, "00:12:50,000", "https://www.bilibili.com/video/BV1hGrgBJEL9/?t=770"⟩, .dialogue,
+   "对白对比曹彰二十万兵马和许昌万余守兵，又谈到攻破许昌所需时间。",
+   ⟨.dialogue, .geography ⟨"许昌", "台词称驻有", "万余守兵", none, none⟩⟩,
+   [],
+   [theory_Counties_notYe]⟩
+
+def obs_091_40 : Observation :=
+  ⟨"obs-091-40", ⟨"091", 40, 43, "00:00:59,000", "https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=59"⟩, .dialogue,
+   "有人提议率劲旅奔袭曹操首府许昌。",
+   ⟨.dialogue, .geography ⟨"许昌", "被提议作为目标", "奔袭曹操首府", none, none⟩⟩,
+   [],
+   [theory_Counties_untargetable]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -2746,6 +2941,22 @@ def all : List Observation := [
   obs_052_516,
   obs_053_174,
   obs_048_353,
-  obs_054_190]
+  obs_054_190,
+  obs_032_170,
+  obs_048_415,
+  obs_092_37,
+  obs_092_48,
+  obs_092_65,
+  obs_101_139,
+  obs_102_26,
+  obs_012_324,
+  obs_098_215,
+  obs_017_322,
+  obs_029_419,
+  obs_222_95,
+  obs_148_270,
+  obs_152_193,
+  obs_224_290,
+  obs_091_40]
 
 end Zhebang.Observations

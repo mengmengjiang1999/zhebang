@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 123 条说法 · 408 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 133 条说法 · 450 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -448,6 +448,98 @@
 - [048 · 14:06](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=846)　袁术要打徐州，必须先打小沛
 - [048 · 14:09](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=849)　但曹操打徐州的时候，不需要打小沛
 - [048 · 14:12](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=852)　而曹操打袁术的时候，又可以不管徐州
+
+### 每州都有同名城，攻下一城全州投降
+
+[关联剧情观测](../observations/README.md#每州都有同名城攻下一城全州投降)
+
+- [032 · 05:44](https://www.bilibili.com/video/BV1twk8YGEP3/?t=344)　每一州都存在一座城池和这个州本身同名
+- [032 · 05:48](https://www.bilibili.com/video/BV1twk8YGEP3/?t=348)　并且他大概率就是这个州的州治
+- [032 · 05:52](https://www.bilibili.com/video/BV1twk8YGEP3/?t=352)　而且只要打下这种城池
+- [032 · 05:54](https://www.bilibili.com/video/BV1twk8YGEP3/?t=354)　不管这个州其他地方有多少座城池，多少兵马
+- [032 · 05:58](https://www.bilibili.com/video/BV1twk8YGEP3/?t=358)　都会瞬间投降，跟着转换阵营
+- [032 · 06:00](https://www.bilibili.com/video/BV1twk8YGEP3/?t=360)　所以攻下一州其实只需要攻下一城就可以
+- [048 · 16:03](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=963)　确实，吕布并不知道兖州是座空城
+- [048 · 16:16](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=976)　明着说兖州是城
+
+### 冀州府的三种含义
+
+[关联剧情观测](../observations/README.md#冀州府的三种含义)
+
+- [092 · 01:30](https://www.bilibili.com/video/BV1yA54zKEJ2/?t=90)　但它一般都是被用于直接指代整个州了
+- [092 · 01:48](https://www.bilibili.com/video/BV1yA54zKEJ2/?t=108)　那感觉他是在说他们目前所处的这个府宅
+- [092 · 02:24](https://www.bilibili.com/video/BV1yA54zKEJ2/?t=144)　在这里，冀州州府出现了第三个意思：城池
+- [092 · 02:28](https://www.bilibili.com/video/BV1yA54zKEJ2/?t=148)　冀州府等于冀州城等于冀州
+- [092 · 02:48](https://www.bilibili.com/video/BV1yA54zKEJ2/?t=168)　这个冀州在这里指的是冀州城、冀州府
+
+### 西川十二郡与首播版五十四郡
+
+[关联剧情观测](../observations/README.md#西川十二郡与首播版五十四郡)
+
+- [101 · 07:15](https://www.bilibili.com/video/BV1Gb5KzZEh5/?t=435)　新三国说是西川一十二郡
+- [102 · 00:42](https://www.bilibili.com/video/BV1wvVZzQEBP/?t=42)　把原著的西川54州改成了西川54郡
+
+### 当阳三郡从陶谦手中归入冀州
+
+[关联剧情观测](../observations/README.md#当阳三郡从陶谦手中归入冀州)
+
+- [039 · 14:40](https://www.bilibili.com/video/BV1KmrWYsEVS/?t=880)　徐州有掌管当阳三郡的经验
+- [029 · 15:54](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=954)　当阳三郡原本是陶谦的地盘对吧
+- [098 · 07:30](https://www.bilibili.com/video/BV14hVjzVEit/?t=450)　当阳乃冀州辖
+- [098 · 07:37](https://www.bilibili.com/video/BV14hVjzVEit/?t=457)　韩馥霸占了陶谦的当阳三郡不还
+- [098 · 07:40](https://www.bilibili.com/video/BV14hVjzVEit/?t=460)　可能就是在那个时候，当阳归手冀州的
+
+### 刘表的冀州三城飞地
+
+[关联剧情观测](../observations/README.md#刘表的冀州三城飞地)
+
+- [018 · 00:06](https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=6)　大汉忠臣袁本初以冀州飞地为酬
+- [029 · 15:47](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=947)　刚从袁绍手里拿完冀州的飞地！
+- [081 · 14:11](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=851)　然后，袁绍把冀州的三座城池转到了刘表帐上
+
+### 徐州对袁绍刘表袁术都是飞地
+
+[关联剧情观测](../observations/README.md#徐州对袁绍刘表袁术都是飞地)
+
+- [033 · 18:06](https://www.bilibili.com/video/BV16FCjYFESW/?t=1086)　袁绍在冀州
+- [033 · 18:07](https://www.bilibili.com/video/BV16FCjYFESW/?t=1087)　刘表在荆州
+- [033 · 18:08](https://www.bilibili.com/video/BV16FCjYFESW/?t=1088)　袁术在南阳，也在荆州
+- [033 · 18:11](https://www.bilibili.com/video/BV16FCjYFESW/?t=1091)　徐州对他们来说全是飞地
+
+### 新三独有的黾郡
+
+[关联剧情观测](../observations/README.md#新三独有的黾郡)
+
+- [222 · 03:04](https://www.bilibili.com/video/BV1r5iZBREkg/?t=184)　这都躲到一个不知所谓的黾郡去了
+- [222 · 03:08](https://www.bilibili.com/video/BV1r5iZBREkg/?t=188)　这个虽郡应该是新三国独有的郡啊
+- [222 · 03:11](https://www.bilibili.com/video/BV1r5iZBREkg/?t=191)　反正我只听说过黾县
+- [222 · 03:13](https://www.bilibili.com/video/BV1r5iZBREkg/?t=193)　没听说过黾郡
+
+### 荆南四郡都是长沙的分身
+
+[关联剧情观测](../observations/README.md#荆南四郡都是长沙的分身)
+
+- [148 · 10:11](https://www.bilibili.com/video/BV161t8z3ExW/?t=611)　上一集这个吕家寨还是零陵
+- [148 · 10:14](https://www.bilibili.com/video/BV161t8z3ExW/?t=614)　换了个色调就变成桂阳了
+- [148 · 10:17](https://www.bilibili.com/video/BV161t8z3ExW/?t=617)　你们荆南四郡都长一个样啊
+- [152 · 08:33](https://www.bilibili.com/video/BV1wZYxzLEkK/?t=513)　哦，敢情其他三个郡是长沙的分身是吧
+- [152 · 08:37](https://www.bilibili.com/video/BV1wZYxzLEkK/?t=517)　所以四个郡都长一样
+
+### 曹操的驻地始终是许昌
+
+[关联剧情观测](../observations/README.md#曹操的驻地始终是许昌)
+
+- [224 · 12:57](https://www.bilibili.com/video/BV1hGrgBJEL9/?t=777)　在新三国里面确实没有业城这种东西
+- [224 · 13:00](https://www.bilibili.com/video/BV1hGrgBJEL9/?t=780)　曹操自始至终都是待在许昌的
+
+### 许昌的空城技能
+
+[关联剧情观测](../observations/README.md#许昌的空城技能)
+
+- [091 · 01:17](https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=77)　从来就没有哪路人马真的去奔袭许昌
+- [091 · 01:24](https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=84)　他这许昌可能有空城技能
+- [091 · 01:26](https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=86)　当他手里没兵的时候
+- [091 · 01:28](https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=88)　无法被选择为目标
 
 ## 曹氏兵法与胜负
 

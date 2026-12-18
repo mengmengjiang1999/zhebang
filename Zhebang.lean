@@ -36,3 +36,4 @@ import Zhebang.Portals
 import Zhebang.Locations
 import Zhebang.Mangdang
 import Zhebang.Districts
+import Zhebang.Counties

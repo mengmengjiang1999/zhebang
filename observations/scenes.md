@@ -26,6 +26,22 @@
 
 关联理论　[半人马华雄](README.md#半人马华雄)
 
+### obs-012-324
+
+[012 · 00:10:54](https://www.bilibili.com/video/BV155mpYUEB4/?t=654) · [双轨字幕 L324–327](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/012/context.tsv?plain=1#L324-L327) · 台词
+
+陶谦质问韩馥为何霸占我当阳三郡不还。
+
+关联理论　[当阳三郡从陶谦手中归入冀州](README.md#当阳三郡从陶谦手中归入冀州)
+
+### obs-017-322
+
+[017 · 00:10:39](https://www.bilibili.com/video/BV1CAU9YnETr/?t=639) · [双轨字幕 L322–325](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/017/context.tsv?plain=1#L322-L325) · 台词
+
+刘表称袁绍许诺事成后给他冀州三座城池。
+
+关联理论　[刘表的冀州三城飞地](README.md#刘表的冀州三城飞地)
+
 ### obs-018-185
 
 [018 · 00:06:11](https://www.bilibili.com/video/BV1UdB1Y2ExP/?t=371) · [双轨字幕 L185–188](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/018/context.tsv?plain=1#L185-L188) · 画面
@@ -57,6 +73,22 @@
 陶谦说徐州乃四战之地，列举各方诸侯时说“东面的袁术”。
 
 关联理论　[东海龙王袁术](README.md#东海龙王袁术) · [徐州是兖州和豫州的结合体](README.md#徐州是兖州和豫州的结合体)
+
+### obs-029-419
+
+[029 · 00:15:20](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=920) · [双轨字幕 L419–423](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/029/context.tsv?plain=1#L419-L423) · 台词
+
+台词列举冀州袁绍、南阳袁术、平原公孙瓒和荆州刘表都想得到徐州。
+
+关联理论　[徐州对袁绍刘表袁术都是飞地](README.md#徐州对袁绍刘表袁术都是飞地)
+
+### obs-032-170
+
+[032 · 00:05:34](https://www.bilibili.com/video/BV1twk8YGEP3/?t=334) · [双轨字幕 L170–173](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/032/context.tsv?plain=1#L170-L173) · 台词
+
+报信者说兖州城来信。
+
+关联理论　[每州都有同名城，攻下一城全州投降](README.md#每州都有同名城攻下一城全州投降)
 
 ### obs-033-427
 
@@ -209,6 +241,14 @@
 折棒并列回顾袁术攻徐州、曹操攻徐州和曹操打袁术三种进攻次序。
 
 关联理论　[袁术与曹操攻徐州的不同前置条件](README.md#袁术与曹操攻徐州的不同前置条件)
+
+### obs-048-415
+
+[048 · 00:16:01](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=961) · [双轨字幕 L415–417](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/048/context.tsv?plain=1#L415-L417) · 台词
+
+台词称吕布不知道兖州是座空城。
+
+关联理论　[每州都有同名城，攻下一城全州投降](README.md#每州都有同名城攻下一城全州投降)
 
 ### obs-049-473
 
@@ -570,6 +610,38 @@
 
 关联理论　[各州板块持续漂移](README.md#各州板块持续漂移)
 
+### obs-091-40
+
+[091 · 00:00:59](https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=59) · [双轨字幕 L40–43](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/091/context.tsv?plain=1#L40-L43) · 台词
+
+有人提议率劲旅奔袭曹操首府许昌。
+
+关联理论　[许昌的空城技能](README.md#许昌的空城技能)
+
+### obs-092-37
+
+[092 · 00:01:13](https://www.bilibili.com/video/BV1yA54zKEJ2/?t=73) · [双轨字幕 L37–39](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/092/context.tsv?plain=1#L37-L39) · 台词
+
+有人赞叹好一座雄伟壮丽的冀州府，并将它与洛阳比较。
+
+关联理论　[冀州府的三种含义](README.md#冀州府的三种含义)
+
+### obs-092-48
+
+[092 · 00:01:36](https://www.bilibili.com/video/BV1yA54zKEJ2/?t=96) · [双轨字幕 L48–50](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/092/context.tsv?plain=1#L48-L50) · 台词
+
+回放中刘表提到我荆州府的仁义之风。
+
+关联理论　[冀州府的三种含义](README.md#冀州府的三种含义)
+
+### obs-092-65
+
+[092 · 00:02:13](https://www.bilibili.com/video/BV1yA54zKEJ2/?t=133) · [双轨字幕 L65–70](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/092/context.tsv?plain=1#L65-L70) · 台词
+
+先称袁绍拥有这等城池，再说袁绍建冀州时有意把它建成天下首府。
+
+关联理论　[冀州府的三种含义](README.md#冀州府的三种含义) · [每州都有同名城，攻下一城全州投降](README.md#每州都有同名城攻下一城全州投降)
+
 ### obs-094-368
 
 [094 · 00:12:14](https://www.bilibili.com/video/BV1mjL3zNEkL/?t=734) · [双轨字幕 L368–373](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/094/context.tsv?plain=1#L368-L373) · 画面
@@ -601,6 +673,30 @@
 台词称老母居于北方，冀州早就归于了北方。
 
 关联理论　[各州板块持续漂移](README.md#各州板块持续漂移)
+
+### obs-098-215
+
+[098 · 00:07:24](https://www.bilibili.com/video/BV14hVjzVEit/?t=444) · [双轨字幕 L215–216](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/098/context.tsv?plain=1#L215-L216) · 转述
+
+折棒回看首播版，蓝字记为“当阳乃冀州辖”。
+
+关联理论　[当阳三郡从陶谦手中归入冀州](README.md#当阳三郡从陶谦手中归入冀州)
+
+### obs-101-139
+
+[101 · 00:06:23](https://www.bilibili.com/video/BV1Gb5KzZEh5/?t=383) · [双轨字幕 L139–141](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/101/context.tsv?plain=1#L139-L141) · 台词
+
+诸葛亮向刘备展示西川一十二郡的地图。
+
+关联理论　[西川十二郡与首播版五十四郡](README.md#西川十二郡与首播版五十四郡)
+
+### obs-102-26
+
+[102 · 00:00:28](https://www.bilibili.com/video/BV1wvVZzQEBP/?t=28) · [双轨字幕 L26–29](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/102/context.tsv?plain=1#L26-L29) · 转述
+
+折棒回看首播版，转述改编采用西川五十四郡。
+
+关联理论　[西川十二郡与首播版五十四郡](README.md#西川十二郡与首播版五十四郡)
 
 ### obs-105-479
 
@@ -770,6 +866,14 @@
 
 关联理论　[各地传送门与巴陵往返](README.md#各地传送门与巴陵往返)
 
+### obs-148-270
+
+[148 · 00:10:11](https://www.bilibili.com/video/BV161t8z3ExW/?t=611) · [双轨字幕 L270–271](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/148/context.tsv?plain=1#L270-L271) · 画面
+
+据折棒辨认，上一期零陵的吕家寨换了色调就成了桂阳。
+
+关联理论　[荆南四郡都是长沙的分身](README.md#荆南四郡都是长沙的分身)
+
 ### obs-151-96
 
 [151 · 00:03:54](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=234) · [双轨字幕 L96–101](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/151/context.tsv?plain=1#L96-L101) · 画面
@@ -793,6 +897,14 @@
 关羽提到三十日取长沙的期限和已过十九天。折棒按抵达后与黄忠交手的日子数出两天。
 
 关联理论　[长沙高速时区](README.md#长沙高速时区)
+
+### obs-152-193
+
+[152 · 00:08:22](https://www.bilibili.com/video/BV1wZYxzLEkK/?t=502) · [双轨字幕 L193–194](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/152/context.tsv?plain=1#L193-L194) · 台词
+
+台词把攻取的地方称为长沙四郡。
+
+关联理论　[荆南四郡都是长沙的分身](README.md#荆南四郡都是长沙的分身)
 
 ### obs-153-162
 
@@ -1170,6 +1282,14 @@
 
 关联理论　[文关羽孙乾、武关羽周仓](README.md#文关羽孙乾武关羽周仓)
 
+### obs-222-95
+
+[222 · 00:02:54](https://www.bilibili.com/video/BV1r5iZBREkg/?t=174) · [双轨字幕 L95–99](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/222/context.tsv?plain=1#L95-L99) · 台词
+
+有人说华佗到了黾郡，距此二百余里。
+
+关联理论　[新三独有的黾郡](README.md#新三独有的黾郡)
+
 ### obs-223-201
 
 [223 · 00:09:24](https://www.bilibili.com/video/BV16Zi2BdEo1/?t=564) · [双轨字幕 L201–206](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/223/context.tsv?plain=1#L201-L206) · 台词
@@ -1177,6 +1297,14 @@
 曹操说死不可怕，把死比作可以无忧安眠的凉爽夏夜。
 
 关联理论　[死亡与轮回间歇](README.md#死亡与轮回间歇)
+
+### obs-224-290
+
+[224 · 00:12:50](https://www.bilibili.com/video/BV1hGrgBJEL9/?t=770) · [双轨字幕 L290–303](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/224/context.tsv?plain=1#L290-L303) · 台词
+
+对白对比曹彰二十万兵马和许昌万余守兵，又谈到攻破许昌所需时间。
+
+关联理论　[曹操的驻地始终是许昌](README.md#曹操的驻地始终是许昌)
 
 ### obs-228-273
 

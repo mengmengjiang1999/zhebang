@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-123 条原理论 · 408 条蓝字摘录
+133 条原理论 · 450 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -163,3 +163,13 @@
 | [小沛归属随位置变化](README.md#小沛归属随位置变化) | [`Districts.membership`](../Zhebang/Districts.lean#L37) | [`Districts.differentSites`](../Zhebang/Districts.lean#L40) | 按折棒猜想，小沛此前算徐州的一部分，转到历史小沛所在处时不算。未指定哪个方位对应哪种归属。 |
 | [徐州小沛双重罗生门](README.md#徐州小沛双重罗生门) | [`Districts.doubleGate`](../Zhebang/Districts.lean#L45) | [`Districts.mutualShield`](../Zhebang/Districts.lean#L48) | 两地互为屏障。任何一地失守都会让另一地失去屏障，未声称同步陷落。 |
 | [袁术与曹操攻徐州的不同前置条件](README.md#袁术与曹操攻徐州的不同前置条件) | [`Districts.Approach`](../Zhebang/Districts.lean#L52) | [`Districts.distinctApproaches`](../Zhebang/Districts.lean#L57) | 袁术攻徐州要先打小沛，曹操攻徐州无此要求，曹操打袁术也可不管徐州。 |
+| [每州都有同名城，攻下一城全州投降](README.md#每州都有同名城攻下一城全州投降) | [`Counties.Conquest`](../Zhebang/Counties.lean#L5) | [`Counties.oneCitySuffices`](../Zhebang/Counties.lean#L9) | 按第 032 期的概括，攻克同名城便触发全州转阵营。同名城大概率为州治只作猜测。 |
+| [冀州府的三种含义](README.md#冀州府的三种含义) | [`Counties.jiOffice`](../Zhebang/Counties.lean#L21) | [`Counties.multipleSenses`](../Zhebang/Counties.lean#L26) | 州府可指全州。“一座”引出府宅初判，随后的城池台词使折棒改读为冀州城。 |
+| [西川十二郡与首播版五十四郡](README.md#西川十二郡与首播版五十四郡) | [`Counties.westCount`](../Zhebang/Counties.lean#L34) | [`Counties.differentCounts`](../Zhebang/Counties.lean#L38) | 按折棒对照，所看版本为十二郡，首播版为五十四郡。原著的五十四州另计。 |
+| [当阳三郡从陶谦手中归入冀州](README.md#当阳三郡从陶谦手中归入冀州) | [`Counties.dangyang`](../Zhebang/Counties.lean#L45) | [`Counties.changedClaim`](../Zhebang/Counties.lean#L47) | 分开陶谦的主张与折棒转述的首播版归属。韩馥占据三郡导致改辖是折棒的猜想。 |
+| [刘表的冀州三城飞地](README.md#刘表的冀州三城飞地) | [`Counties.Enclave`](../Zhebang/Counties.lean#L53) | [`Counties.threeCities`](../Zhebang/Counties.lean#L58) | 第 017 期台词只许诺三城，采用折棒后续回顾才有已经转交的说法。 |
+| [徐州对袁绍刘表袁术都是飞地](README.md#徐州对袁绍刘表袁术都是飞地) | [`Counties.detached`](../Zhebang/Counties.lean#L65) | [`Counties.bothYuan`](../Zhebang/Counties.lean#L67) | 限定第 033 期列举的驻地和假设接管情境，不与东海龙王版本强行合并。 |
+| [新三独有的黾郡](README.md#新三独有的黾郡) | [`Counties.minRank`](../Zhebang/Counties.lean#L74) | [`Counties.minInEpisode`](../Zhebang/Counties.lean#L76) | 按白字取黾郡之名。仅记录折棒对剧中郡名和他听过的黾县的比较，未考证历史。 |
+| [荆南四郡都是长沙的分身](README.md#荆南四郡都是长沙的分身) | [`Counties.clones`](../Zhebang/Counties.lean#L83) | [`Counties.sameView`](../Zhebang/Counties.lean#L86) | 取其他三郡是长沙分身的玩笑，只编码外观相同，保留四个地名。 |
+| [曹操的驻地始终是许昌](README.md#曹操的驻地始终是许昌) | [`Counties.seat`](../Zhebang/Counties.lean#L93) | [`Counties.notYe`](../Zhebang/Counties.lean#L95) | 按第 224 期的说法，许昌承担魏王驻地的叙事功能，邺城未替代它。未假定曹操不能离城。 |
+| [许昌的空城技能](README.md#许昌的空城技能) | [`Counties.emptyCapital`](../Zhebang/Counties.lean#L101) | [`Counties.untargetable`](../Zhebang/Counties.lean#L103) | 按折棒猜想，许昌没有守兵时不可选为攻击目标。提出奔袭计划不代表已实际出兵。 |
