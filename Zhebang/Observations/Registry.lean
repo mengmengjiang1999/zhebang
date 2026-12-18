@@ -6,6 +6,7 @@ import Zhebang.Cast
 import Zhebang.Casting
 import Zhebang.Characters
 import Zhebang.Claims
+import Zhebang.ClockCases
 import Zhebang.Conversion
 import Zhebang.Counties
 import Zhebang.Cycles
@@ -1246,6 +1247,39 @@ def theory_Timelines_possibleYears : Theory :=
     ⟨⟨"244", 232, 232, "00:07:35,600", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=455"⟩, "诸葛亮这边已经两 斑白了"⟩,
     ⟨⟨"244", 233, 233, "00:07:38,000", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=458"⟩, "这是又过去了五六年吗？"⟩]⟩
 
+def theory_ClockCases_moreInside : Theory :=
+  ⟨"徐州打好几天外界可能只过两分钟", ``Zhebang.ClockCases.duel, ``Zhebang.ClockCases.moreInside,
+   [⟨⟨"071", 386, 386, "00:14:47,000", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=887"⟩, "刘备和曹換在徐州境内交战"⟩,
+    ⟨⟨"071", 387, 387, "00:14:49,200", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=889"⟩, "他们这边打好几天"⟩,
+    ⟨⟨"071", 388, 388, "00:14:50,800", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=890"⟩, "可能外界也就过去2分钟"⟩]⟩
+
+def theory_ClockCases_withinDay : Theory :=
+  ⟨"袁绍军二百五十里不到一天", ``Zhebang.ClockCases.approach, ``Zhebang.ClockCases.withinDay,
+   [⟨⟨"071", 377, 377, "00:14:29,000", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=869"⟩, "以新三的行军速度"⟩,
+    ⟨⟨"071", 378, 378, "00:14:30,600", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=870"⟩, "250里连一天都不需要"⟩]⟩
+
+def theory_ClockCases_noRemainder : Theory :=
+  ⟨"周瑜攻南郡月余已满三十天", ``Zhebang.ClockCases.nanjun, ``Zhebang.ClockCases.noRemainder,
+   [⟨⟨"142", 405, 405, "00:16:05,200", "https://www.bilibili.com/video/BV1i78dzVEct/?t=965"⟩, "说30天以内，我要是拿不下"⟩,
+    ⟨⟨"142", 408, 408, "00:16:12,000", "https://www.bilibili.com/video/BV1i78dzVEct/?t=972"⟩, "他已经在南郡打了月余了"⟩,
+    ⟨⟨"142", 409, 409, "00:16:14,600", "https://www.bilibili.com/video/BV1i78dzVEct/?t=974"⟩, "按他这边的时间流速"⟩,
+    ⟨⟨"142", 410, 410, "00:16:16,600", "https://www.bilibili.com/video/BV1i78dzVEct/?t=976"⟩, "再怎么说也过去30天了"⟩]⟩
+
+def theory_ClockCases_fourOrFive : Theory :=
+  ⟨"鲁肃说赤壁过去半年还差一两个月", ``Zhebang.ClockCases.chibi, ``Zhebang.ClockCases.fourOrFive,
+   [⟨⟨"144", 487, 487, "00:18:10,000", "https://www.bilibili.com/video/BV1VphTzzEAK/?t=1090"⟩, "其次，鲁肃说半年前"⟩,
+    ⟨⟨"144", 488, 488, "00:18:12,000", "https://www.bilibili.com/video/BV1VphTzzEAK/?t=1092"⟩, "算算时间其实应该还差一两个月啊"⟩,
+    ⟨⟨"144", 489, 489, "00:18:15,400", "https://www.bilibili.com/video/BV1VphTzzEAK/?t=1095"⟩, "这个可能是时间流速略有不同"⟩]⟩
+
+def theory_ClockCases_distinctCounts : Theory :=
+  ⟨"曹操陈宫同行也有时差吗", ``Zhebang.ClockCases.escape, ``Zhebang.ClockCases.distinctCounts,
+   [⟨⟨"re06", 412, 412, "00:18:16,400", "https://www.bilibili.com/video/BV1BvV66mEBr/?t=1096"⟩, "我们已经两天两夜没吃过东西了"⟩,
+    ⟨⟨"re06", 415, 415, "00:18:25,000", "https://www.bilibili.com/video/BV1BvV66mEBr/?t=1105"⟩, "我“昨天”救了他呢？"⟩,
+    ⟨⟨"re06", 416, 416, "00:18:27,000", "https://www.bilibili.com/video/BV1BvV66mEBr/?t=1107"⟩, "你们俩人一起行动"⟩,
+    ⟨⟨"re06", 417, 417, "00:18:28,600", "https://www.bilibili.com/video/BV1BvV66mEBr/?t=1108"⟩, "各自时间流速还不一样啊"⟩,
+    ⟨⟨"re06", 418, 418, "00:18:30,800", "https://www.bilibili.com/video/BV1BvV66mEBr/?t=1110"⟩, "还是说，在救曹操的前一天"⟩,
+    ⟨⟨"re06", 419, 419, "00:18:33,000", "https://www.bilibili.com/video/BV1BvV66mEBr/?t=1113"⟩, "陈宫减肥没吃东西"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -1431,7 +1465,12 @@ def allTheories : List Theory := [
   theory_Timelines_revisedAtLeastMonth,
   theory_Timelines_mailLegs,
   theory_Timelines_assumedYears,
-  theory_Timelines_possibleYears]
+  theory_Timelines_possibleYears,
+  theory_ClockCases_moreInside,
+  theory_ClockCases_withinDay,
+  theory_ClockCases_noRemainder,
+  theory_ClockCases_fourOrFive,
+  theory_ClockCases_distinctCounts]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -3589,6 +3628,41 @@ def obs_244_224 : Observation :=
    [],
    [theory_Timelines_possibleYears]⟩
 
+def obs_071_371 : Observation :=
+  ⟨"obs-071-371", ⟨"071", 371, 374, "00:14:18,000", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=858"⟩, .commentary,
+   "颜良奉命攻许昌，折棒回顾刘曹攻城战已经打了好几天。",
+   ⟨.commentary, .time ⟨"徐州开战", "攻城持续数日", .before, none⟩⟩,
+   [],
+   [theory_ClockCases_moreInside]⟩
+
+def obs_071_375 : Observation :=
+  ⟨"obs-071-375", ⟨"071", 375, 379, "00:14:25,200", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=865"⟩, .commentary,
+   "折棒引用许攸所说距离估计袁军攻许昌所需时间。",
+   ⟨.commentary, .march ⟨"袁绍军", .expected, none, some "许昌", some ⟨.exact, 250⟩, some ⟨⟨.under, 1⟩, .day⟩, none, none⟩⟩,
+   [],
+   [theory_ClockCases_withinDay]⟩
+
+def obs_142_395 : Observation :=
+  ⟨"obs-142-395", ⟨"142", 395, 410, "00:15:39,400", "https://www.bilibili.com/video/BV1i78dzVEct/?t=939"⟩, .commentary,
+   "刘备方重提取不下南郡就换人攻取的约定，折棒回顾三十天期限和已攻月余的自述。",
+   ⟨.commentary, .time ⟨"周瑜攻南郡", "重提约定", .before, none⟩⟩,
+   [],
+   [theory_ClockCases_noRemainder]⟩
+
+def obs_144_486 : Observation :=
+  ⟨"obs-144-486", ⟨"144", 486, 493, "00:18:10,000", "https://www.bilibili.com/video/BV1VphTzzEAK/?t=1090"⟩, .dialogue,
+   "鲁肃说半年前江东举国之力败曹于赤壁。",
+   ⟨.dialogue, .time ⟨"赤壁之战", "鲁肃追述", .before, some ⟨⟨.exact, 6⟩, .month⟩⟩⟩,
+   [],
+   [theory_ClockCases_fourOrFive]⟩
+
+def obs_re06_407 : Observation :=
+  ⟨"obs-re06-407", ⟨"re06", 407, 419, "00:18:09,200", "https://www.bilibili.com/video/BV1BvV66mEBr/?t=1089"⟩, .dialogue,
+   "陈宫说昨天救了曹操，折棒回引曹操关于两天两夜未进食的说法。",
+   ⟨.dialogue, .time ⟨"陈宫救曹操", "陈宫说昨天相救", .before, none⟩⟩,
+   [],
+   [theory_ClockCases_distinctCounts]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -3894,6 +3968,11 @@ def all : List Observation := [
   obs_045_72,
   obs_189_353,
   obs_201_219,
-  obs_244_224]
+  obs_244_224,
+  obs_071_371,
+  obs_071_375,
+  obs_142_395,
+  obs_144_486,
+  obs_re06_407]
 
 end Zhebang.Observations

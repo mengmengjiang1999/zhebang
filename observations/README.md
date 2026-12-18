@@ -1,6 +1,6 @@
 # 剧情观测库
 
-305 条观测 · 关联 184/184 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+310 条观测 · 关联 189/189 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -1297,3 +1297,33 @@
 [折棒原话](../theories/README.md#刘备入吴几天诸葛亮老了五六年) · [`Timelines.ageing`](../Zhebang/Timelines.lean#L62)
 
 - [obs-244-224](scenes.md#obs-244-224)　折棒对比刘备出发前和进入江东几天后的镜头，诸葛亮两鬓已斑白。
+
+### 徐州打好几天外界可能只过两分钟
+
+[折棒原话](../theories/README.md#徐州打好几天外界可能只过两分钟) · [`ClockCases.duel`](../Zhebang/ClockCases.lean#L5)
+
+- [obs-071-371](scenes.md#obs-071-371)　颜良奉命攻许昌，折棒回顾刘曹攻城战已经打了好几天。
+
+### 袁绍军二百五十里不到一天
+
+[折棒原话](../theories/README.md#袁绍军二百五十里不到一天) · [`ClockCases.approach`](../Zhebang/ClockCases.lean#L11)
+
+- [obs-071-375](scenes.md#obs-071-375)　折棒引用许攸所说距离估计袁军攻许昌所需时间。
+
+### 周瑜攻南郡月余已满三十天
+
+[折棒原话](../theories/README.md#周瑜攻南郡月余已满三十天) · [`ClockCases.nanjun`](../Zhebang/ClockCases.lean#L15)
+
+- [obs-142-395](scenes.md#obs-142-395)　刘备方重提取不下南郡就换人攻取的约定，折棒回顾三十天期限和已攻月余的自述。
+
+### 鲁肃说赤壁过去半年还差一两个月
+
+[折棒原话](../theories/README.md#鲁肃说赤壁过去半年还差一两个月) · [`ClockCases.chibi`](../Zhebang/ClockCases.lean#L19)
+
+- [obs-144-486](scenes.md#obs-144-486)　鲁肃说半年前江东举国之力败曹于赤壁。
+
+### 曹操陈宫同行也有时差吗
+
+[折棒原话](../theories/README.md#曹操陈宫同行也有时差吗) · [`ClockCases.escape`](../Zhebang/ClockCases.lean#L27)
+
+- [obs-re06-407](scenes.md#obs-re06-407)　陈宫说昨天救了曹操，折棒回引曹操关于两天两夜未进食的说法。

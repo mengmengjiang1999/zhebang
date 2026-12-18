@@ -362,3 +362,8 @@ open Zhebang
 #print axioms Timelines.mailLegs
 #print axioms Timelines.assumedYears
 #print axioms Timelines.possibleYears
+#print axioms ClockCases.moreInside
+#print axioms ClockCases.withinDay
+#print axioms ClockCases.noRemainder
+#print axioms ClockCases.fourOrFive
+#print axioms ClockCases.distinctCounts

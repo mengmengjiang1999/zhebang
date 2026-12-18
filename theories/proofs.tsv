@@ -55,6 +55,11 @@ Claims.chencang	Claims.lean	46
 Claims.flagStops	Claims.lean	51
 Claims.singleCity	Claims.lean	57
 Claims.highOnly	Claims.lean	61
+ClockCases.moreInside	ClockCases.lean	6
+ClockCases.withinDay	ClockCases.lean	12
+ClockCases.noRemainder	ClockCases.lean	16
+ClockCases.fourOrFive	ClockCases.lean	21
+ClockCases.distinctCounts	ClockCases.lean	28
 Conversion.observed	Conversion.lean	29
 Conversion.locked	Conversion.lean	32
 Conversion.swapPair	Conversion.lean	38

@@ -594,6 +594,22 @@
 
 关联理论　[刘备徐州城内无敌](README.md#刘备徐州城内无敌)
 
+### obs-071-371
+
+[071 · 00:14:18](https://www.bilibili.com/video/BV1UmRYYHEth/?t=858) · [双轨字幕 L371–374](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/071/context.tsv?plain=1#L371-L374) · 转述
+
+颜良奉命攻许昌，折棒回顾刘曹攻城战已经打了好几天。
+
+关联理论　[徐州打好几天外界可能只过两分钟](README.md#徐州打好几天外界可能只过两分钟)
+
+### obs-071-375
+
+[071 · 00:14:25](https://www.bilibili.com/video/BV1UmRYYHEth/?t=865) · [双轨字幕 L375–379](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/071/context.tsv?plain=1#L375-L379) · 转述
+
+折棒引用许攸所说距离估计袁军攻许昌所需时间。
+
+关联理论　[袁绍军二百五十里不到一天](README.md#袁绍军二百五十里不到一天)
+
 ### obs-072-249
 
 [072 · 00:08:57](https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=537) · [双轨字幕 L249–253](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/072/context.tsv?plain=1#L249-L253) · 台词
@@ -1113,6 +1129,22 @@
 折棒称周瑜只走进城门两步，撤退时却往回厮杀了很久。
 
 关联理论　[南郡城退路越走越长](README.md#南郡城退路越走越长)
+
+### obs-142-395
+
+[142 · 00:15:39](https://www.bilibili.com/video/BV1i78dzVEct/?t=939) · [双轨字幕 L395–410](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/142/context.tsv?plain=1#L395-L410) · 转述
+
+刘备方重提取不下南郡就换人攻取的约定，折棒回顾三十天期限和已攻月余的自述。
+
+关联理论　[周瑜攻南郡月余已满三十天](README.md#周瑜攻南郡月余已满三十天)
+
+### obs-144-486
+
+[144 · 00:18:10](https://www.bilibili.com/video/BV1VphTzzEAK/?t=1090) · [双轨字幕 L486–493](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/144/context.tsv?plain=1#L486-L493) · 台词
+
+鲁肃说半年前江东举国之力败曹于赤壁。
+
+关联理论　[鲁肃说赤壁过去半年还差一两个月](README.md#鲁肃说赤壁过去半年还差一两个月)
 
 ### obs-146-120
 
@@ -2361,6 +2393,14 @@
 陈宫谈起曹操一向轻狂傲慢，折棒觉得口气像是早已熟识曹操。
 
 关联理论　[轮回记忆碎片](README.md#轮回记忆碎片)
+
+### obs-re06-407
+
+[re06 · 00:18:09](https://www.bilibili.com/video/BV1BvV66mEBr/?t=1089) · [双轨字幕 L407–419](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/re06/context.tsv?plain=1#L407-L419) · 台词
+
+陈宫说昨天救了曹操，折棒回引曹操关于两天两夜未进食的说法。
+
+关联理论　[曹操陈宫同行也有时差吗](README.md#曹操陈宫同行也有时差吗)
 
 ### obs-re07-48
 

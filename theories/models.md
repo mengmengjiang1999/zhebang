@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-184 条原理论 · 651 条蓝字摘录
+189 条原理论 · 669 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -224,3 +224,8 @@
 | [葭萌关到汉中首次传信两天往返](README.md#葭萌关到汉中首次传信两天往返) | [`Timelines.dispatch`](../Zhebang/Timelines.lean#L52) | [`Timelines.mailLegs`](../Zhebang/Timelines.lean#L53) | 首次通信给的是来回总时间，单程一天须另假定两段等时。 |
 | [刘备入川两年或在打张鲁](README.md#刘备入川两年或在打张鲁) | [`Timelines.zhang`](../Zhebang/Timelines.lean#L58) | [`Timelines.assumedYears`](../Zhebang/Timelines.lean#L59) | 受邀入川已有两年是台词，整段都在打张鲁仅为猜测。 |
 | [刘备入吴几天诸葛亮老了五六年](README.md#刘备入吴几天诸葛亮老了五六年) | [`Timelines.ageing`](../Zhebang/Timelines.lean#L62) | [`Timelines.possibleYears`](../Zhebang/Timelines.lean#L63) | 五六年是折棒看两鬓变化提出的疑问，不能认作确切年龄。 |
+| [徐州打好几天外界可能只过两分钟](README.md#徐州打好几天外界可能只过两分钟) | [`ClockCases.duel`](../Zhebang/ClockCases.lean#L5) | [`ClockCases.moreInside`](../Zhebang/ClockCases.lean#L6) | 为解释袁绍来不及攻许昌而作的猜测。好几天只取至少两天，不与城内慢钟合并。 |
+| [袁绍军二百五十里不到一天](README.md#袁绍军二百五十里不到一天) | [`ClockCases.approach`](../Zhebang/ClockCases.lean#L11) | [`ClockCases.withinDay`](../Zhebang/ClockCases.lean#L12) | 按折棒估计的行程上界登记，未断言袁军已抵达。 |
+| [周瑜攻南郡月余已满三十天](README.md#周瑜攻南郡月余已满三十天) | [`ClockCases.nanjun`](../Zhebang/ClockCases.lean#L15) | [`ClockCases.noRemainder`](../Zhebang/ClockCases.lean#L16) | 折棒仅在周瑜承诺的期限内把月余判作至少三十天。 |
+| [鲁肃说赤壁过去半年还差一两个月](README.md#鲁肃说赤壁过去半年还差一两个月) | [`ClockCases.chibi`](../Zhebang/ClockCases.lean#L19) | [`ClockCases.fourOrFive`](../Zhebang/ClockCases.lean#L21) | 半年是鲁肃的说法，差一两月是折棒估计，流速差仅是可能解释。 |
+| [曹操陈宫同行也有时差吗](README.md#曹操陈宫同行也有时差吗) | [`ClockCases.escape`](../Zhebang/ClockCases.lean#L27) | [`ClockCases.distinctCounts`](../Zhebang/ClockCases.lean#L28) | 两天两夜没吃饭与昨天相救的计数不同。折棒也提到可能早一天没吃，不能确定二人时钟不同。 |

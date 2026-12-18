@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 184 条说法 · 651 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 189 条说法 · 669 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -996,6 +996,49 @@
 - [244 · 07:27](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=447)　这刘备伐吴才过去几天呐
 - [244 · 07:35](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=455)　诸葛亮这边已经两 斑白了
 - [244 · 07:38](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=458)　这是又过去了五六年吗？
+
+### 徐州打好几天外界可能只过两分钟
+
+[关联剧情观测](../observations/README.md#徐州打好几天外界可能只过两分钟)
+
+- [071 · 14:47](https://www.bilibili.com/video/BV1UmRYYHEth/?t=887)　刘备和曹換在徐州境内交战
+- [071 · 14:49](https://www.bilibili.com/video/BV1UmRYYHEth/?t=889)　他们这边打好几天
+- [071 · 14:50](https://www.bilibili.com/video/BV1UmRYYHEth/?t=890)　可能外界也就过去2分钟
+
+### 袁绍军二百五十里不到一天
+
+[关联剧情观测](../observations/README.md#袁绍军二百五十里不到一天)
+
+- [071 · 14:29](https://www.bilibili.com/video/BV1UmRYYHEth/?t=869)　以新三的行军速度
+- [071 · 14:30](https://www.bilibili.com/video/BV1UmRYYHEth/?t=870)　250里连一天都不需要
+
+### 周瑜攻南郡月余已满三十天
+
+[关联剧情观测](../observations/README.md#周瑜攻南郡月余已满三十天)
+
+- [142 · 16:05](https://www.bilibili.com/video/BV1i78dzVEct/?t=965)　说30天以内，我要是拿不下
+- [142 · 16:12](https://www.bilibili.com/video/BV1i78dzVEct/?t=972)　他已经在南郡打了月余了
+- [142 · 16:14](https://www.bilibili.com/video/BV1i78dzVEct/?t=974)　按他这边的时间流速
+- [142 · 16:16](https://www.bilibili.com/video/BV1i78dzVEct/?t=976)　再怎么说也过去30天了
+
+### 鲁肃说赤壁过去半年还差一两个月
+
+[关联剧情观测](../observations/README.md#鲁肃说赤壁过去半年还差一两个月)
+
+- [144 · 18:10](https://www.bilibili.com/video/BV1VphTzzEAK/?t=1090)　其次，鲁肃说半年前
+- [144 · 18:12](https://www.bilibili.com/video/BV1VphTzzEAK/?t=1092)　算算时间其实应该还差一两个月啊
+- [144 · 18:15](https://www.bilibili.com/video/BV1VphTzzEAK/?t=1095)　这个可能是时间流速略有不同
+
+### 曹操陈宫同行也有时差吗
+
+[关联剧情观测](../observations/README.md#曹操陈宫同行也有时差吗)
+
+- [re06 · 18:16](https://www.bilibili.com/video/BV1BvV66mEBr/?t=1096)　我们已经两天两夜没吃过东西了
+- [re06 · 18:25](https://www.bilibili.com/video/BV1BvV66mEBr/?t=1105)　我“昨天”救了他呢？
+- [re06 · 18:27](https://www.bilibili.com/video/BV1BvV66mEBr/?t=1107)　你们俩人一起行动
+- [re06 · 18:28](https://www.bilibili.com/video/BV1BvV66mEBr/?t=1108)　各自时间流速还不一样啊
+- [re06 · 18:30](https://www.bilibili.com/video/BV1BvV66mEBr/?t=1110)　还是说，在救曹操的前一天
+- [re06 · 18:33](https://www.bilibili.com/video/BV1BvV66mEBr/?t=1113)　陈宫减肥没吃东西
 
 ## 曹氏兵法与胜负
 

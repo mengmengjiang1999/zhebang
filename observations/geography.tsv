@@ -908,10 +908,10 @@
 071	185	00:06:04,000	折棒	距离	这种先献祭五六千人，再撤军30里			https://www.bilibili.com/video/BV1UmRYYHEth/?t=364
 071	202	00:06:47,000	折棒	距离	当然，他站城楼上都意识不到曹操撤军了30里			https://www.bilibili.com/video/BV1UmRYYHEth/?t=407
 071	282	00:10:41,000	折棒	距离	精通千里传音之术			https://www.bilibili.com/video/BV1UmRYYHEth/?t=641
-071	376	00:14:26,200	折棒	距离	袁绍所在的地方离许昌只有250里		袁绍驻地距许昌二百五十里	https://www.bilibili.com/video/BV1UmRYYHEth/?t=866
-071	378	00:14:30,600	折棒	距离	250里连一天都不需要			https://www.bilibili.com/video/BV1UmRYYHEth/?t=870
+071	376	00:14:26,200	折棒	距离	袁绍所在的地方离许昌只有250里	obs-071-375	袁绍驻地距许昌二百五十里	https://www.bilibili.com/video/BV1UmRYYHEth/?t=866
+071	378	00:14:30,600	折棒	距离	250里连一天都不需要	obs-071-375	袁绍军二百五十里不到一天	https://www.bilibili.com/video/BV1UmRYYHEth/?t=870
 071	385	00:14:45,400	折棒	距离	徐州的时间流速有问题			https://www.bilibili.com/video/BV1UmRYYHEth/?t=885
-071	386	00:14:47,000	折棒	归属	刘备和曹換在徐州境内交战			https://www.bilibili.com/video/BV1UmRYYHEth/?t=887
+071	386	00:14:47,000	折棒	归属	刘备和曹換在徐州境内交战		徐州打好几天外界可能只过两分钟	https://www.bilibili.com/video/BV1UmRYYHEth/?t=887
 072	10	00:00:05,000	折棒	舆图	曹操难以攻克这中原第一雄关			https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=5
 072	29	00:00:27,000	折棒	距离	奈何两边时间流速不同			https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=27
 072	34	00:00:31,800	折棒	空间	早已瞬移回了许昌			https://www.bilibili.com/video/BV1i4QGYeE6Y/?t=31
@@ -1795,7 +1795,7 @@
 142	350	00:13:54,600	折棒	归属	干掉曹仁一部分兵马			https://www.bilibili.com/video/BV1i78dzVEct/?t=834
 142	362	00:14:21,200	原片	距离	北上攻取南郡			https://www.bilibili.com/video/BV1i78dzVEct/?t=861
 142	387	00:15:24,000	原片	归属	暗施手脚 夺我城池			https://www.bilibili.com/video/BV1i78dzVEct/?t=924
-142	409	00:16:14,600	折棒	距离	按他这边的时间流速			https://www.bilibili.com/video/BV1i78dzVEct/?t=974
+142	409	00:16:14,600	折棒	距离	按他这边的时间流速	obs-142-395	周瑜攻南郡月余已满三十天	https://www.bilibili.com/video/BV1i78dzVEct/?t=974
 142	418	00:16:41,600	原片	舆图	南郡城高池深			https://www.bilibili.com/video/BV1i78dzVEct/?t=1001
 142	444	00:17:58,000	原片	归属|舆图	因此 荆州的南郡等三座城池			https://www.bilibili.com/video/BV1i78dzVEct/?t=1078
 142	460	00:18:30,000	折棒	归属	就算你说荆州城指的是荆州的州治			https://www.bilibili.com/video/BV1i78dzVEct/?t=1110
@@ -1826,7 +1826,7 @@
 144	330	00:11:58,400	原片	舆图	合肥那里地势你是知道的			https://www.bilibili.com/video/BV1VphTzzEAK/?t=718
 144	388	00:14:23,800	原片	距离	并没有挥师南下收复失地			https://www.bilibili.com/video/BV1VphTzzEAK/?t=863
 144	454	00:17:00,000	原片	距离	曹操引百万之众南下			https://www.bilibili.com/video/BV1VphTzzEAK/?t=1020
-144	489	00:18:15,400	折棒	距离	这个可能是时间流速略有不同			https://www.bilibili.com/video/BV1VphTzzEAK/?t=1095
+144	489	00:18:15,400	折棒	距离	这个可能是时间流速略有不同	obs-144-486	鲁肃说赤壁过去半年还差一两个月	https://www.bilibili.com/video/BV1VphTzzEAK/?t=1095
 144	529	00:19:32,800	折棒	归属	这新三国荆州的归属也有好几个版本呐			https://www.bilibili.com/video/BV1VphTzzEAK/?t=1172
 145	55	00:01:08,000	折棒	归属	荆襄九郡非东吴之地			https://www.bilibili.com/video/BV1pXtVzYE7R/?t=68
 145	222	00:07:49,200	原片	归属	公子若不在 荆州归属 另当商议			https://www.bilibili.com/video/BV1pXtVzYE7R/?t=469
@@ -3219,7 +3219,7 @@ re06	94	00:03:09,000	折棒	空间	这也没有误会空间呐			https://www.bil
 re06	203	00:09:26,400	折棒	空间	领域切换了这是.			https://www.bilibili.com/video/BV1BvV66mEBr/?t=566
 re06	205	00:09:30,400	折棒	距离	上一刻晴空万里			https://www.bilibili.com/video/BV1BvV66mEBr/?t=570
 re06	216	00:09:57,400	原片	距离	此去陈留还有几百里路			https://www.bilibili.com/video/BV1BvV66mEBr/?t=597
-re06	417	00:18:28,600	折棒	距离	各自时间流速还不一样啊			https://www.bilibili.com/video/BV1BvV66mEBr/?t=1108
+re06	417	00:18:28,600	折棒	距离	各自时间流速还不一样啊	obs-re06-407	曹操陈宫同行也有时差吗	https://www.bilibili.com/video/BV1BvV66mEBr/?t=1108
 re07	27	00:00:31,800	原片	方位	沿途邀集了十八镇诸侯			https://www.bilibili.com/video/BV1YjEp6vEEG/?t=31
 re07	30	00:00:35,600	原片	方位	沿途邀集了十八镇诸侯			https://www.bilibili.com/video/BV1YjEp6vEEG/?t=35
 re07	31	00:00:35,600	折棒	空间	这又是时空间混乱了			https://www.bilibili.com/video/BV1YjEp6vEEG/?t=35
