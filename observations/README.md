@@ -1,6 +1,6 @@
 # 剧情观测库
 
-211 条观测 · 关联 116/116 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+223 条观测 · 关联 123/123 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -843,3 +843,53 @@
 - [obs-072-249](scenes.md#obs-072-249)　来人向关羽报称刘备与张飞被围在芒砀山，未核实军报真假。
 - [obs-072-263](scenes.md#obs-072-263)　折棒回放从长安到洛阳必须经过芒砀山的台词。
 - [obs-072-311](scenes.md#obs-072-311)　关羽急于出城救援，说芒砀山距此三十多里，眨眼便到。
+
+### 许昌在兖州
+
+[折棒原话](../theories/README.md#许昌在兖州) · [`Districts.xuchang`](../Zhebang/Districts.lean#L8)
+
+- [obs-053-154](scenes.md#obs-053-154)　估计曹操即使现在从兖州出发也至少要五天才能赶到。
+- [obs-084-387](scenes.md#obs-084-387)　交涉中要求割让许昌，曹操称许昌是首府，对方提到兖州五郡。
+
+### 汝南郡在冀州境内
+
+[折棒原话](../theories/README.md#汝南郡在冀州境内) · [`Districts.runan`](../Zhebang/Districts.lean#L9)
+
+- [obs-080-88](scenes.md#obs-080-88)　有人指路，称由此向北八十里是汝南，过了汝南就是冀州首府。
+- [obs-081-483](scenes.md#obs-081-483)　折棒认出山寨中人是赵云，追问他为何在冀州袁绍家门口占山寨。
+
+### 黄河渡向北八十里到汝南
+
+[折棒原话](../theories/README.md#黄河渡向北八十里到汝南) · [`Districts.Crossing`](../Zhebang/Districts.lean#L22)
+
+- [obs-080-88](scenes.md#obs-080-88)　有人指路，称由此向北八十里是汝南，过了汝南就是冀州首府。
+- [obs-081-49](scenes.md#obs-081-49)　台词另说汝南距此不足二百里，未明说此处就是渡口。
+
+### 徐州是兖州和豫州的结合体
+
+[折棒原话](../theories/README.md#徐州是兖州和豫州的结合体) · [`Districts.composite`](../Zhebang/Districts.lean#L31)
+
+- [obs-029-59](scenes.md#obs-029-59)　陶谦说徐州乃四战之地，列举各方诸侯时说“东面的袁术”。
+
+### 小沛归属随位置变化
+
+[折棒原话](../theories/README.md#小沛归属随位置变化) · [`Districts.membership`](../Zhebang/Districts.lean#L37)
+
+- [obs-044-32](scenes.md#obs-044-32)　吕布说来犯小沛又不是犯我徐州。
+- [obs-044-40](scenes.md#obs-044-40)　折棒回顾前几集曾把小沛算作徐州的一部分。
+
+### 徐州小沛双重罗生门
+
+[折棒原话](../theories/README.md#徐州小沛双重罗生门) · [`Districts.doubleGate`](../Zhebang/Districts.lean#L45)
+
+- [obs-044-48](scenes.md#obs-044-48)　陈宫说小沛一旦失守，徐州城就失去屏障。
+- [obs-052-516](scenes.md#obs-052-516)　刘备说徐州一失，沛城也不保。
+- [obs-053-174](scenes.md#obs-053-174)　谈及四天内攻陷沛城，称即使曹操赶来也只能望关兴叹。
+
+### 袁术与曹操攻徐州的不同前置条件
+
+[折棒原话](../theories/README.md#袁术与曹操攻徐州的不同前置条件) · [`Districts.Approach`](../Zhebang/Districts.lean#L52)
+
+- [obs-044-48](scenes.md#obs-044-48)　陈宫说小沛一旦失守，徐州城就失去屏障。
+- [obs-048-353](scenes.md#obs-048-353)　折棒并列回顾袁术攻徐州、曹操攻徐州和曹操打袁术三种进攻次序。
+- [obs-054-190](scenes.md#obs-054-190)　台词称徐州各郡已落入曹操手中，下邳应尚未陷落。

@@ -115,3 +115,10 @@
 国道传送点批量刷新窃听角色	Network.Multiplicity	Network.groupSpawn	沿用多人刷新模型，二人谈话可以同时刷新多个角色，不断言每条道路都有这种效果。
 芒砀山在长安与洛阳之间	Mangdang.between	Mangdang.westOfLuoyang	取折棒按新三叙述给出的东西次序，长安、芒砀山、洛阳依次向东。仅凭必经台词不能确定方位。
 曹操搬山秘术	Mangdang.Relocation	Mangdang.changed	第 072 期并列刘张瞬移与曹操搬山，第 073 期沿用搬山说。按该解释，原在长安和洛阳之间的芒砀山被移到徐州。
+许昌在兖州	Districts.xuchang	Districts.capitalNotYu	按折棒多次确认的剧中口径，许昌又称许都，归兖州。第 038 期把许县和许昌拆开的反问另看。
+汝南郡在冀州境内	Districts.runan	Districts.runanNotYu	登记折棒所说的剧中归属。豫州是对照背景，未假设汝南在剧中移动。
+黄河渡向北八十里到汝南	Districts.Crossing	Districts.pastFerry	由渡口向北八十里到汝南，再往前到冀州首府。另一次不足二百里的“此处”不替换为渡口。
+徐州是兖州和豫州的结合体	Districts.composite	Districts.bothParts	第 029 期另一个猜想。只编码陶谦辖地的两块组成，不与东海龙王解释合并。
+小沛归属随位置变化	Districts.membership	Districts.differentSites	按折棒猜想，小沛此前算徐州的一部分，转到历史小沛所在处时不算。未指定哪个方位对应哪种归属。
+徐州小沛双重罗生门	Districts.doubleGate	Districts.mutualShield	两地互为屏障。任何一地失守都会让另一地失去屏障，未声称同步陷落。
+袁术与曹操攻徐州的不同前置条件	Districts.Approach	Districts.distinctApproaches	袁术攻徐州要先打小沛，曹操攻徐州无此要求，曹操打袁术也可不管徐州。

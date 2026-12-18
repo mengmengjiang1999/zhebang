@@ -56,7 +56,7 @@
 
 陶谦说徐州乃四战之地，列举各方诸侯时说“东面的袁术”。
 
-关联理论　[东海龙王袁术](README.md#东海龙王袁术)
+关联理论　[东海龙王袁术](README.md#东海龙王袁术) · [徐州是兖州和豫州的结合体](README.md#徐州是兖州和豫州的结合体)
 
 ### obs-033-427
 
@@ -154,6 +154,30 @@
 
 关联理论　[小沛环徐州运动](README.md#小沛环徐州运动)
 
+### obs-044-32
+
+[044 · 00:00:52](https://www.bilibili.com/video/BV1dBche3Eur/?t=52) · [双轨字幕 L32–34](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/044/context.tsv?plain=1#L32-L34) · 台词
+
+吕布说来犯小沛又不是犯我徐州。
+
+关联理论　[小沛归属随位置变化](README.md#小沛归属随位置变化)
+
+### obs-044-40
+
+[044 · 00:01:03](https://www.bilibili.com/video/BV1dBche3Eur/?t=63) · [双轨字幕 L40–42](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/044/context.tsv?plain=1#L40-L42) · 转述
+
+折棒回顾前几集曾把小沛算作徐州的一部分。
+
+关联理论　[小沛归属随位置变化](README.md#小沛归属随位置变化)
+
+### obs-044-48
+
+[044 · 00:01:22](https://www.bilibili.com/video/BV1dBche3Eur/?t=82) · [双轨字幕 L48–51](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/044/context.tsv?plain=1#L48-L51) · 台词
+
+陈宫说小沛一旦失守，徐州城就失去屏障。
+
+关联理论　[徐州小沛双重罗生门](README.md#徐州小沛双重罗生门) · [袁术与曹操攻徐州的不同前置条件](README.md#袁术与曹操攻徐州的不同前置条件)
+
 ### obs-045-101
 
 [045 · 00:03:25](https://www.bilibili.com/video/BV1h1w5exEST/?t=205) · [双轨字幕 L101–105](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/045/context.tsv?plain=1#L101-L105) · 台词
@@ -178,6 +202,14 @@
 
 关联理论　[西凉的传送门技术](README.md#西凉的传送门技术)
 
+### obs-048-353
+
+[048 · 00:14:00](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=840) · [双轨字幕 L353–357](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/048/context.tsv?plain=1#L353-L357) · 转述
+
+折棒并列回顾袁术攻徐州、曹操攻徐州和曹操打袁术三种进攻次序。
+
+关联理论　[袁术与曹操攻徐州的不同前置条件](README.md#袁术与曹操攻徐州的不同前置条件)
+
 ### obs-049-473
 
 [049 · 00:18:34](https://www.bilibili.com/video/BV1ybfpYbEqo/?t=1114) · [双轨字幕 L473–478](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/049/context.tsv?plain=1#L473-L478) · 画面
@@ -194,6 +226,30 @@
 
 关联理论　[小沛环徐州运动](README.md#小沛环徐州运动)
 
+### obs-052-516
+
+[052 · 00:18:29](https://www.bilibili.com/video/BV16XFjerEQu/?t=1109) · [双轨字幕 L516–519](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/052/context.tsv?plain=1#L516-L519) · 台词
+
+刘备说徐州一失，沛城也不保。
+
+关联理论　[徐州小沛双重罗生门](README.md#徐州小沛双重罗生门)
+
+### obs-053-154
+
+[053 · 00:05:50](https://www.bilibili.com/video/BV1bwFXepEz6/?t=350) · [双轨字幕 L154–158](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/053/context.tsv?plain=1#L154-L158) · 台词
+
+估计曹操即使现在从兖州出发也至少要五天才能赶到。
+
+关联理论　[许昌在兖州](README.md#许昌在兖州)
+
+### obs-053-174
+
+[053 · 00:06:28](https://www.bilibili.com/video/BV1bwFXepEz6/?t=388) · [双轨字幕 L174–177](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/053/context.tsv?plain=1#L174-L177) · 台词
+
+谈及四天内攻陷沛城，称即使曹操赶来也只能望关兴叹。
+
+关联理论　[徐州小沛双重罗生门](README.md#徐州小沛双重罗生门)
+
 ### obs-054-54
 
 [054 · 00:00:55](https://www.bilibili.com/video/BV1o1PdeWEhd/?t=55) · [双轨字幕 L54–64](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/054/context.tsv?plain=1#L54-L64) · 画面
@@ -201,6 +257,14 @@
 吕布案上有香炉，折棒据此认出公孙瓒大营的陈设，还指出木地板、烛台和拍摄角度。
 
 关联理论　[香炉定律](README.md#香炉定律)
+
+### obs-054-190
+
+[054 · 00:05:33](https://www.bilibili.com/video/BV1o1PdeWEhd/?t=333) · [双轨字幕 L190–194](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/054/context.tsv?plain=1#L190-L194) · 台词
+
+台词称徐州各郡已落入曹操手中，下邳应尚未陷落。
+
+关联理论　[袁术与曹操攻徐州的不同前置条件](README.md#袁术与曹操攻徐州的不同前置条件)
 
 ### obs-054-350
 
@@ -394,6 +458,14 @@
 
 关联理论　[长安洛阳道随机刷新中立伏兵](README.md#长安洛阳道随机刷新中立伏兵)
 
+### obs-080-88
+
+[080 · 00:02:41](https://www.bilibili.com/video/BV11FZVYYE1n/?t=161) · [双轨字幕 L88–91](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/080/context.tsv?plain=1#L88-L91) · 台词
+
+有人指路，称由此向北八十里是汝南，过了汝南就是冀州首府。
+
+关联理论　[汝南郡在冀州境内](README.md#汝南郡在冀州境内) · [黄河渡向北八十里到汝南](README.md#黄河渡向北八十里到汝南)
+
 ### obs-080-168
 
 [080 · 00:05:53](https://www.bilibili.com/video/BV11FZVYYE1n/?t=353) · [双轨字幕 L168–184](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/080/context.tsv?plain=1#L168-L184) · 台词
@@ -401,6 +473,14 @@
 周仓见到关羽说终于亲眼见到将军，还说当年跟张角征战时就听过他的威名。
 
 关联理论　[文关羽孙乾、武关羽周仓](README.md#文关羽孙乾武关羽周仓)
+
+### obs-081-49
+
+[081 · 00:01:27](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=87) · [双轨字幕 L49–51](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/081/context.tsv?plain=1#L49-L51) · 台词
+
+台词另说汝南距此不足二百里，未明说此处就是渡口。
+
+关联理论　[黄河渡向北八十里到汝南](README.md#黄河渡向北八十里到汝南)
 
 ### obs-081-59
 
@@ -426,6 +506,14 @@
 
 关联理论　[对话无缝衔接](README.md#对话无缝衔接)
 
+### obs-081-483
+
+[081 · 00:19:33](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=1173) · [双轨字幕 L483–490](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/081/context.tsv?plain=1#L483-L490) · 转述
+
+折棒认出山寨中人是赵云，追问他为何在冀州袁绍家门口占山寨。
+
+关联理论　[汝南郡在冀州境内](README.md#汝南郡在冀州境内)
+
 ### obs-082-319
 
 [082 · 00:11:29](https://www.bilibili.com/video/BV1nKZpYnEXy/?t=689) · [双轨字幕 L319–327](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/082/context.tsv?plain=1#L319-L327) · 台词
@@ -441,6 +529,14 @@
 有人报此处距许昌一百三十里，未称这是古城到许昌的距离。
 
 关联理论　[张飞古城三百里无敌领域](README.md#张飞古城三百里无敌领域)
+
+### obs-084-387
+
+[084 · 00:14:25](https://www.bilibili.com/video/BV1RyZZY3Ecp/?t=865) · [双轨字幕 L387–396](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/084/context.tsv?plain=1#L387-L396) · 台词
+
+交涉中要求割让许昌，曹操称许昌是首府，对方提到兖州五郡。
+
+关联理论　[许昌在兖州](README.md#许昌在兖州)
 
 ### obs-087-79
 

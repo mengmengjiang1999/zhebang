@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-116 条原理论 · 383 条蓝字摘录
+123 条原理论 · 408 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -156,3 +156,10 @@
 | [国道传送点批量刷新窃听角色](README.md#国道传送点批量刷新窃听角色) | [`Network.Multiplicity`](../Zhebang/Network.lean#L50) | [`Network.groupSpawn`](../Zhebang/Network.lean#L53) | 沿用多人刷新模型，二人谈话可以同时刷新多个角色，不断言每条道路都有这种效果。 |
 | [芒砀山在长安与洛阳之间](README.md#芒砀山在长安与洛阳之间) | [`Mangdang.between`](../Zhebang/Mangdang.lean#L11) | [`Mangdang.westOfLuoyang`](../Zhebang/Mangdang.lean#L14) | 取折棒按新三叙述给出的东西次序，长安、芒砀山、洛阳依次向东。仅凭必经台词不能确定方位。 |
 | [曹操搬山秘术](README.md#曹操搬山秘术) | [`Mangdang.Relocation`](../Zhebang/Mangdang.lean#L19) | [`Mangdang.changed`](../Zhebang/Mangdang.lean#L24) | 第 072 期并列刘张瞬移与曹操搬山，第 073 期沿用搬山说。按该解释，原在长安和洛阳之间的芒砀山被移到徐州。 |
+| [许昌在兖州](README.md#许昌在兖州) | [`Districts.xuchang`](../Zhebang/Districts.lean#L8) | [`Districts.capitalNotYu`](../Zhebang/Districts.lean#L11) | 按折棒多次确认的剧中口径，许昌又称许都，归兖州。第 038 期把许县和许昌拆开的反问另看。 |
+| [汝南郡在冀州境内](README.md#汝南郡在冀州境内) | [`Districts.runan`](../Zhebang/Districts.lean#L9) | [`Districts.runanNotYu`](../Zhebang/Districts.lean#L16) | 登记折棒所说的剧中归属。豫州是对照背景，未假设汝南在剧中移动。 |
+| [黄河渡向北八十里到汝南](README.md#黄河渡向北八十里到汝南) | [`Districts.Crossing`](../Zhebang/Districts.lean#L22) | [`Districts.pastFerry`](../Zhebang/Districts.lean#L27) | 由渡口向北八十里到汝南，再往前到冀州首府。另一次不足二百里的“此处”不替换为渡口。 |
+| [徐州是兖州和豫州的结合体](README.md#徐州是兖州和豫州的结合体) | [`Districts.composite`](../Zhebang/Districts.lean#L31) | [`Districts.bothParts`](../Zhebang/Districts.lean#L33) | 第 029 期另一个猜想。只编码陶谦辖地的两块组成，不与东海龙王解释合并。 |
+| [小沛归属随位置变化](README.md#小沛归属随位置变化) | [`Districts.membership`](../Zhebang/Districts.lean#L37) | [`Districts.differentSites`](../Zhebang/Districts.lean#L40) | 按折棒猜想，小沛此前算徐州的一部分，转到历史小沛所在处时不算。未指定哪个方位对应哪种归属。 |
+| [徐州小沛双重罗生门](README.md#徐州小沛双重罗生门) | [`Districts.doubleGate`](../Zhebang/Districts.lean#L45) | [`Districts.mutualShield`](../Zhebang/Districts.lean#L48) | 两地互为屏障。任何一地失守都会让另一地失去屏障，未声称同步陷落。 |
+| [袁术与曹操攻徐州的不同前置条件](README.md#袁术与曹操攻徐州的不同前置条件) | [`Districts.Approach`](../Zhebang/Districts.lean#L52) | [`Districts.distinctApproaches`](../Zhebang/Districts.lean#L57) | 袁术攻徐州要先打小沛，曹操攻徐州无此要求，曹操打袁术也可不管徐州。 |

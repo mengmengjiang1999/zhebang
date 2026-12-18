@@ -9,6 +9,7 @@ import Zhebang.Claims
 import Zhebang.Conversion
 import Zhebang.Cycles
 import Zhebang.Discoveries
+import Zhebang.Districts
 import Zhebang.Doctrine
 import Zhebang.DragonKing
 import Zhebang.Echoes
@@ -768,6 +769,52 @@ def theory_Mangdang_changed : Theory :=
     ⟨⟨"073", 19, 19, "00:00:17,600", "https://www.bilibili.com/video/BV1JnQWYMECs/?t=17"⟩, "把原本位于长安和洛阳之间的芒砀山"⟩,
     ⟨⟨"073", 22, 22, "00:00:20,600", "https://www.bilibili.com/video/BV1JnQWYMECs/?t=20"⟩, "从千里之外挪移到了徐州"⟩]⟩
 
+def theory_Districts_capitalNotYu : Theory :=
+  ⟨"许昌在兖州", ``Zhebang.Districts.xuchang, ``Zhebang.Districts.capitalNotYu,
+   [⟨⟨"047", 218, 218, "00:07:38,000", "https://www.bilibili.com/video/BV1C7wWeiEAy/?t=458"⟩, "而新三的许昌不在豫州，在兖州"⟩,
+    ⟨⟨"053", 160, 160, "00:06:00,600", "https://www.bilibili.com/video/BV1bwFXepEz6/?t=360"⟩, "新三的许都不在豫州，在兖州"⟩,
+    ⟨⟨"084", 394, 394, "00:14:42,200", "https://www.bilibili.com/video/BV1RyZZY3Ecp/?t=882"⟩, "许昌确实在兖州"⟩,
+    ⟨⟨"129", 520, 520, "00:22:07,200", "https://www.bilibili.com/video/BV1vt3gzPEAv/?t=1327"⟩, "新三国，许昌在兖州"⟩]⟩
+
+def theory_Districts_runanNotYu : Theory :=
+  ⟨"汝南郡在冀州境内", ``Zhebang.Districts.runan, ``Zhebang.Districts.runanNotYu,
+   [⟨⟨"081", 500, 500, "00:20:14,600", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=1214"⟩, "新三国把这个汝南郡从豫州搬到了冀州"⟩,
+    ⟨⟨"090", 66, 66, "00:01:57,400", "https://www.bilibili.com/video/BV1jNogYzEFd/?t=117"⟩, "可问题在于，新三国的汝南在冀州境內"⟩]⟩
+
+def theory_Districts_pastFerry : Theory :=
+  ⟨"黄河渡向北八十里到汝南", ``Zhebang.Districts.Crossing, ``Zhebang.Districts.pastFerry,
+   [⟨⟨"080", 94, 94, "00:02:52,000", "https://www.bilibili.com/video/BV11FZVYYE1n/?t=172"⟩, "过了黄河渡，向北80里是汝南郡"⟩,
+    ⟨⟨"080", 95, 95, "00:02:56,000", "https://www.bilibili.com/video/BV11FZVYYE1n/?t=176"⟩, "过了汝南郡，就到了冀州的首府"⟩,
+    ⟨⟨"081", 52, 52, "00:01:34,400", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=94"⟩, "嗯，汝南距冀州不足200里"⟩]⟩
+
+def theory_Districts_bothParts : Theory :=
+  ⟨"徐州是兖州和豫州的结合体", ``Zhebang.Districts.composite, ``Zhebang.Districts.bothParts,
+   [⟨⟨"029", 436, 436, "00:15:57,000", "https://www.bilibili.com/video/BV1QsqfYHE8G/?t=957"⟩, "我怀疑新三国的徐州可能是兖州和豫州的结合体"⟩,
+    ⟨⟨"029", 438, 438, "00:16:03,200", "https://www.bilibili.com/video/BV1QsqfYHE8G/?t=963"⟩, "壹术驻扎在真正的徐州"⟩,
+    ⟨⟨"029", 439, 439, "00:16:05,400", "https://www.bilibili.com/video/BV1QsqfYHE8G/?t=965"⟩, "所以说袁术在陶谦东边儿"⟩,
+    ⟨⟨"029", 440, 440, "00:16:07,600", "https://www.bilibili.com/video/BV1QsqfYHE8G/?t=967"⟩, "这样=来徐州北边儿确实就是袁绍可"⟩]⟩
+
+def theory_Districts_differentSites : Theory :=
+  ⟨"小沛归属随位置变化", ``Zhebang.Districts.membership, ``Zhebang.Districts.differentSites,
+   [⟨⟨"044", 43, 43, "00:01:12,400", "https://www.bilibili.com/video/BV1dBche3Eur/?t=72"⟩, "哦，小沛属不属于徐州"⟩,
+    ⟨⟨"044", 44, 44, "00:01:14,000", "https://www.bilibili.com/video/BV1dBche3Eur/?t=74"⟩, "取決于这个小沛现在运动到哪个位置是吧"⟩,
+    ⟨⟨"044", 45, 45, "00:01:17,000", "https://www.bilibili.com/video/BV1dBche3Eur/?t=77"⟩, "这会儿估计是正好运动到了历史上的小沛所在处"⟩,
+    ⟨⟨"044", 46, 46, "00:01:20,200", "https://www.bilibili.com/video/BV1dBche3Eur/?t=80"⟩, "所以就不算徐州了"⟩]⟩
+
+def theory_Districts_mutualShield : Theory :=
+  ⟨"徐州小沛双重罗生门", ``Zhebang.Districts.doubleGate, ``Zhebang.Districts.mutualShield,
+   [⟨⟨"044", 53, 53, "00:01:29,400", "https://www.bilibili.com/video/BV1dBche3Eur/?t=89"⟩, "他说小沛是徐州城的屏障"⟩,
+    ⟨⟨"052", 521, 521, "00:18:40,000", "https://www.bilibili.com/video/BV16XFjerEQu/?t=1120"⟩, "那这么看来徐州还是守卫小沛的屏障啊"⟩,
+    ⟨⟨"053", 180, 180, "00:06:37,800", "https://www.bilibili.com/video/BV1bwFXepEz6/?t=397"⟩, "徐州也是关"⟩,
+    ⟨⟨"053", 181, 181, "00:06:39,000", "https://www.bilibili.com/video/BV1bwFXepEz6/?t=399"⟩, "小沛也是关"⟩,
+    ⟨⟨"053", 182, 182, "00:06:40,800", "https://www.bilibili.com/video/BV1bwFXepEz6/?t=400"⟩, "难怪徐州和小沛能互为屏障呢"⟩]⟩
+
+def theory_Districts_distinctApproaches : Theory :=
+  ⟨"袁术与曹操攻徐州的不同前置条件", ``Zhebang.Districts.Approach, ``Zhebang.Districts.distinctApproaches,
+   [⟨⟨"048", 355, 355, "00:14:06,200", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=846"⟩, "袁术要打徐州，必须先打小沛"⟩,
+    ⟨⟨"048", 356, 356, "00:14:09,000", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=849"⟩, "但曹操打徐州的时候，不需要打小沛"⟩,
+    ⟨⟨"048", 357, 357, "00:14:12,200", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=852"⟩, "而曹操打袁术的时候，又可以不管徐州"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -885,7 +932,14 @@ def allTheories : List Theory := [
   theory_Locations_notGuaranteed,
   theory_Network_groupSpawn,
   theory_Mangdang_westOfLuoyang,
-  theory_Mangdang_changed]
+  theory_Mangdang_changed,
+  theory_Districts_capitalNotYu,
+  theory_Districts_runanNotYu,
+  theory_Districts_pastFerry,
+  theory_Districts_bothParts,
+  theory_Districts_differentSites,
+  theory_Districts_mutualShield,
+  theory_Districts_distinctApproaches]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -2046,7 +2100,7 @@ def obs_029_59 : Observation :=
    "陶谦说徐州乃四战之地，列举各方诸侯时说“东面的袁术”。",
    ⟨.dialogue, .geography ⟨"袁术势力", "陶谦称位于", "徐州", some .east, none⟩⟩,
    [],
-   [theory_DragonKing_reading]⟩
+   [theory_DragonKing_reading, theory_Districts_bothParts]⟩
 
 def obs_040_365 : Observation :=
   ⟨"obs-040-365", ⟨"040", 365, 367, "00:12:31,000", "https://www.bilibili.com/video/BV1oUrLYSE3n/?t=751"⟩, .dialogue,
@@ -2385,6 +2439,90 @@ def obs_072_311 : Observation :=
    [],
    [theory_Mangdang_changed]⟩
 
+def obs_053_154 : Observation :=
+  ⟨"obs-053-154", ⟨"053", 154, 158, "00:05:50,600", "https://www.bilibili.com/video/BV1bwFXepEz6/?t=350"⟩, .dialogue,
+   "估计曹操即使现在从兖州出发也至少要五天才能赶到。",
+   ⟨.dialogue, .geography ⟨"曹操", "台词所说出发地", "兖州", none, none⟩⟩,
+   [],
+   [theory_Districts_capitalNotYu]⟩
+
+def obs_084_387 : Observation :=
+  ⟨"obs-084-387", ⟨"084", 387, 396, "00:14:25,000", "https://www.bilibili.com/video/BV1RyZZY3Ecp/?t=865"⟩, .dialogue,
+   "交涉中要求割让许昌，曹操称许昌是首府，对方提到兖州五郡。",
+   ⟨.dialogue, .geography ⟨"许昌", "曹操称为首府，谈及", "兖州五郡", none, none⟩⟩,
+   [],
+   [theory_Districts_capitalNotYu]⟩
+
+def obs_080_88 : Observation :=
+  ⟨"obs-080-88", ⟨"080", 88, 91, "00:02:41,000", "https://www.bilibili.com/video/BV11FZVYYE1n/?t=161"⟩, .dialogue,
+   "有人指路，称由此向北八十里是汝南，过了汝南就是冀州首府。",
+   ⟨.dialogue, .geography ⟨"汝南郡", "向北八十里可达，起点为", "指路处", some .north, some ⟨.exact, 80⟩⟩⟩,
+   [],
+   [theory_Districts_runanNotYu, theory_Districts_pastFerry]⟩
+
+def obs_081_49 : Observation :=
+  ⟨"obs-081-49", ⟨"081", 49, 51, "00:01:27,600", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=87"⟩, .dialogue,
+   "台词另说汝南距此不足二百里，未明说此处就是渡口。",
+   ⟨.dialogue, .geography ⟨"汝南", "距", "此次说话处", none, some ⟨.under, 200⟩⟩⟩,
+   [],
+   [theory_Districts_pastFerry]⟩
+
+def obs_081_483 : Observation :=
+  ⟨"obs-081-483", ⟨"081", 483, 490, "00:19:33,800", "https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=1173"⟩, .commentary,
+   "折棒认出山寨中人是赵云，追问他为何在冀州袁绍家门口占山寨。",
+   ⟨.commentary, .geography ⟨"赵云所占山寨", "折棒称在", "冀州", none, none⟩⟩,
+   [],
+   [theory_Districts_runanNotYu]⟩
+
+def obs_044_32 : Observation :=
+  ⟨"obs-044-32", ⟨"044", 32, 34, "00:00:52,200", "https://www.bilibili.com/video/BV1dBche3Eur/?t=52"⟩, .dialogue,
+   "吕布说来犯小沛又不是犯我徐州。",
+   ⟨.dialogue, .geography ⟨"小沛", "吕布在这段话中与之分开计算", "徐州", none, none⟩⟩,
+   [],
+   [theory_Districts_differentSites]⟩
+
+def obs_044_40 : Observation :=
+  ⟨"obs-044-40", ⟨"044", 40, 42, "00:01:03,600", "https://www.bilibili.com/video/BV1dBche3Eur/?t=63"⟩, .commentary,
+   "折棒回顾前几集曾把小沛算作徐州的一部分。",
+   ⟨.commentary, .geography ⟨"小沛", "此前被算作一部分", "徐州", none, none⟩⟩,
+   [],
+   [theory_Districts_differentSites]⟩
+
+def obs_044_48 : Observation :=
+  ⟨"obs-044-48", ⟨"044", 48, 51, "00:01:22,800", "https://www.bilibili.com/video/BV1dBche3Eur/?t=82"⟩, .dialogue,
+   "陈宫说小沛一旦失守，徐州城就失去屏障。",
+   ⟨.dialogue, .geography ⟨"小沛", "被称为屏障，保护", "徐州城", none, none⟩⟩,
+   [],
+   [theory_Districts_mutualShield, theory_Districts_distinctApproaches]⟩
+
+def obs_052_516 : Observation :=
+  ⟨"obs-052-516", ⟨"052", 516, 519, "00:18:29,400", "https://www.bilibili.com/video/BV16XFjerEQu/?t=1109"⟩, .dialogue,
+   "刘备说徐州一失，沛城也不保。",
+   ⟨.dialogue, .geography ⟨"徐州", "失守会危及", "沛城", none, none⟩⟩,
+   [],
+   [theory_Districts_mutualShield]⟩
+
+def obs_053_174 : Observation :=
+  ⟨"obs-053-174", ⟨"053", 174, 177, "00:06:28,000", "https://www.bilibili.com/video/BV1bwFXepEz6/?t=388"⟩, .dialogue,
+   "谈及四天内攻陷沛城，称即使曹操赶来也只能望关兴叹。",
+   ⟨.dialogue, .geography ⟨"沛城", "攻陷后的说法使用", "关", none, none⟩⟩,
+   [],
+   [theory_Districts_mutualShield]⟩
+
+def obs_048_353 : Observation :=
+  ⟨"obs-048-353", ⟨"048", 353, 357, "00:14:00,600", "https://www.bilibili.com/video/BV1n5fYYUEw3/?t=840"⟩, .commentary,
+   "折棒并列回顾袁术攻徐州、曹操攻徐州和曹操打袁术三种进攻次序。",
+   ⟨.commentary, .geography ⟨"徐州", "折棒对照不同进军路线是否先打", "小沛", none, none⟩⟩,
+   [],
+   [theory_Districts_distinctApproaches]⟩
+
+def obs_054_190 : Observation :=
+  ⟨"obs-054-190", ⟨"054", 190, 194, "00:05:33,800", "https://www.bilibili.com/video/BV1o1PdeWEhd/?t=333"⟩, .dialogue,
+   "台词称徐州各郡已落入曹操手中，下邳应尚未陷落。",
+   ⟨.dialogue, .geography ⟨"徐州各郡", "台词另提尚能坚守的", "下邳", none, none⟩⟩,
+   [],
+   [theory_Districts_distinctApproaches]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -2596,6 +2734,18 @@ def all : List Observation := [
   obs_037_77,
   obs_072_249,
   obs_072_263,
-  obs_072_311]
+  obs_072_311,
+  obs_053_154,
+  obs_084_387,
+  obs_080_88,
+  obs_081_49,
+  obs_081_483,
+  obs_044_32,
+  obs_044_40,
+  obs_044_48,
+  obs_052_516,
+  obs_053_174,
+  obs_048_353,
+  obs_054_190]
 
 end Zhebang.Observations

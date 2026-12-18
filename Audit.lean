@@ -296,3 +296,10 @@ open Zhebang
 #print axioms Locations.notGuaranteed
 #print axioms Mangdang.westOfLuoyang
 #print axioms Mangdang.changed
+#print axioms Districts.capitalNotYu
+#print axioms Districts.runanNotYu
+#print axioms Districts.pastFerry
+#print axioms Districts.bothParts
+#print axioms Districts.differentSites
+#print axioms Districts.mutualShield
+#print axioms Districts.distinctApproaches

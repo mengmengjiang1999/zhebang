@@ -35,3 +35,4 @@ import Zhebang.Fields
 import Zhebang.Portals
 import Zhebang.Locations
 import Zhebang.Mangdang
+import Zhebang.Districts

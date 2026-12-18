@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 116 条说法 · 383 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 123 条说法 · 408 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -388,6 +388,66 @@
 - [073 · 00:15](https://www.bilibili.com/video/BV1JnQWYMECs/?t=15)　与此同时，曹操施展搬山秘术
 - [073 · 00:17](https://www.bilibili.com/video/BV1JnQWYMECs/?t=17)　把原本位于长安和洛阳之间的芒砀山
 - [073 · 00:20](https://www.bilibili.com/video/BV1JnQWYMECs/?t=20)　从千里之外挪移到了徐州
+
+### 许昌在兖州
+
+[关联剧情观测](../observations/README.md#许昌在兖州)
+
+- [047 · 07:38](https://www.bilibili.com/video/BV1C7wWeiEAy/?t=458)　而新三的许昌不在豫州，在兖州
+- [053 · 06:00](https://www.bilibili.com/video/BV1bwFXepEz6/?t=360)　新三的许都不在豫州，在兖州
+- [084 · 14:42](https://www.bilibili.com/video/BV1RyZZY3Ecp/?t=882)　许昌确实在兖州
+- [129 · 22:07](https://www.bilibili.com/video/BV1vt3gzPEAv/?t=1327)　新三国，许昌在兖州
+
+### 汝南郡在冀州境内
+
+[关联剧情观测](../observations/README.md#汝南郡在冀州境内)
+
+- [081 · 20:14](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=1214)　新三国把这个汝南郡从豫州搬到了冀州
+- [090 · 01:57](https://www.bilibili.com/video/BV1jNogYzEFd/?t=117)　可问题在于，新三国的汝南在冀州境內
+
+### 黄河渡向北八十里到汝南
+
+[关联剧情观测](../observations/README.md#黄河渡向北八十里到汝南)
+
+- [080 · 02:52](https://www.bilibili.com/video/BV11FZVYYE1n/?t=172)　过了黄河渡，向北80里是汝南郡
+- [080 · 02:56](https://www.bilibili.com/video/BV11FZVYYE1n/?t=176)　过了汝南郡，就到了冀州的首府
+- [081 · 01:34](https://www.bilibili.com/video/BV1p4ZAYNEZT/?t=94)　嗯，汝南距冀州不足200里
+
+### 徐州是兖州和豫州的结合体
+
+[关联剧情观测](../observations/README.md#徐州是兖州和豫州的结合体)
+
+- [029 · 15:57](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=957)　我怀疑新三国的徐州可能是兖州和豫州的结合体
+- [029 · 16:03](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=963)　壹术驻扎在真正的徐州
+- [029 · 16:05](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=965)　所以说袁术在陶谦东边儿
+- [029 · 16:07](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=967)　这样=来徐州北边儿确实就是袁绍可
+
+### 小沛归属随位置变化
+
+[关联剧情观测](../observations/README.md#小沛归属随位置变化)
+
+- [044 · 01:12](https://www.bilibili.com/video/BV1dBche3Eur/?t=72)　哦，小沛属不属于徐州
+- [044 · 01:14](https://www.bilibili.com/video/BV1dBche3Eur/?t=74)　取決于这个小沛现在运动到哪个位置是吧
+- [044 · 01:17](https://www.bilibili.com/video/BV1dBche3Eur/?t=77)　这会儿估计是正好运动到了历史上的小沛所在处
+- [044 · 01:20](https://www.bilibili.com/video/BV1dBche3Eur/?t=80)　所以就不算徐州了
+
+### 徐州小沛双重罗生门
+
+[关联剧情观测](../observations/README.md#徐州小沛双重罗生门)
+
+- [044 · 01:29](https://www.bilibili.com/video/BV1dBche3Eur/?t=89)　他说小沛是徐州城的屏障
+- [052 · 18:40](https://www.bilibili.com/video/BV16XFjerEQu/?t=1120)　那这么看来徐州还是守卫小沛的屏障啊
+- [053 · 06:37](https://www.bilibili.com/video/BV1bwFXepEz6/?t=397)　徐州也是关
+- [053 · 06:39](https://www.bilibili.com/video/BV1bwFXepEz6/?t=399)　小沛也是关
+- [053 · 06:40](https://www.bilibili.com/video/BV1bwFXepEz6/?t=400)　难怪徐州和小沛能互为屏障呢
+
+### 袁术与曹操攻徐州的不同前置条件
+
+[关联剧情观测](../observations/README.md#袁术与曹操攻徐州的不同前置条件)
+
+- [048 · 14:06](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=846)　袁术要打徐州，必须先打小沛
+- [048 · 14:09](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=849)　但曹操打徐州的时候，不需要打小沛
+- [048 · 14:12](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=852)　而曹操打袁术的时候，又可以不管徐州
 
 ## 曹氏兵法与胜负
 

@@ -84,6 +84,13 @@ Discoveries.limitAllowsThree	Discoveries.lean	106
 Discoveries.accelerated	Discoveries.lean	122
 Discoveries.earlierThreshold	Discoveries.lean	131
 Discoveries.noFixedReply	Discoveries.lean	138
+Districts.capitalNotYu	Districts.lean	11
+Districts.runanNotYu	Districts.lean	16
+Districts.pastFerry	Districts.lean	27
+Districts.bothParts	Districts.lean	33
+Districts.differentSites	Districts.lean	40
+Districts.mutualShield	Districts.lean	48
+Districts.distinctApproaches	Districts.lean	57
 Doctrine.matchesElo	Doctrine.lean	16
 Doctrine.magnitude	Doctrine.lean	30
 Doctrine.sizeIndependent	Doctrine.lean	39
