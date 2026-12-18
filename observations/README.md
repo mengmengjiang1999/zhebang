@@ -1,6 +1,6 @@
 # 剧情观测库
 
-239 条观测 · 关联 133/133 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+257 条观测 · 关联 146/146 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -960,3 +960,89 @@
 [折棒原话](../theories/README.md#许昌的空城技能) · [`Counties.emptyCapital`](../Zhebang/Counties.lean#L101)
 
 - [obs-091-40](scenes.md#obs-091-40)　有人提议率劲旅奔袭曹操首府许昌。
+
+### 潼关在长安西北、渭水北岸
+
+[折棒原话](../theories/README.md#潼关在长安西北渭水北岸) · [`Itineraries.Sketch`](../Zhebang/Itineraries.lean#L11)
+
+- [obs-186-206](scenes.md#obs-186-206)　折棒查看剧中地图，指出潼关画在长安西北、渭水北面。
+- [obs-186-218](scenes.md#obs-186-218)　折棒读图称左冯翊和高陵被画在长安西北，左冯翊紧挨武功。
+
+### 马超在渭水北岸等曹操
+
+[折棒原话](../theories/README.md#马超在渭水北岸等曹操) · [`Itineraries.rendezvous`](../Zhebang/Itineraries.lean#L26)
+
+- [obs-186-398](scenes.md#obs-186-398)　将领说北渡后是一马平川，担心遭西凉骑兵冲杀。
+- [obs-186-429](scenes.md#obs-186-429)　曹操说已经决定北进迎敌。
+
+### 街亭忽近忽远
+
+[折棒原话](../theories/README.md#街亭忽近忽远) · [`Itineraries.Jieting`](../Zhebang/Itineraries.lean#L32)
+
+- [obs-262-450](scenes.md#obs-262-450)　折棒回顾诸葛亮已推进至长安附近，还约孟达取洛阳，此时却又要回头守街亭。
+- [obs-263-331](scenes.md#obs-263-331)　有人请替马谡，答话说此处离街亭至少有三百多里。
+- [obs-263-37](scenes.md#obs-263-37)　马谡与王平来到街亭，台词提到山上林木和屯军。
+
+### 袁绍驻地距许昌二百五十里
+
+[折棒原话](../theories/README.md#袁绍驻地距许昌二百五十里) · [`Itineraries.distanceToXu`](../Zhebang/Itineraries.lean#L41)
+
+- [obs-083-268](scenes.md#obs-083-268)　有人报此处距许昌一百三十里，未称这是古城到许昌的距离。
+- [obs-070-283](scenes.md#obs-070-283)　袁绍问许昌有多远，许攸回答才二百五十里。
+
+### 博望城到博望坡的进军方向
+
+[折棒原话](../theories/README.md#博望城到博望坡的进军方向) · [`Itineraries.bowang`](../Zhebang/Itineraries.lean#L51)
+
+- [obs-104-240](scenes.md#obs-104-240)　台词把博望坡称作进军之地、博望城称作驻军之所，命关平在城后等候。
+
+### 苟安返成都的粮道必经新三国道
+
+[折棒原话](../theories/README.md#苟安返成都的粮道必经新三国道) · [`Itineraries.supplyRoute`](../Zhebang/Itineraries.lean#L60)
+
+- [obs-278-163](scenes.md#obs-278-163)　李严称苟安回成都途中从魏使身上搜到信。
+
+### 街亭和关羽墓碑都在新三国道上
+
+[折棒原话](../theories/README.md#街亭和关羽墓碑都在新三国道上) · [`Itineraries.trunk`](../Zhebang/Itineraries.lean#L69)
+
+- [obs-222-40](scenes.md#obs-222-40)　据折棒描述，曹操率百官为关羽戴孝，画面中有墓碑。
+- [obs-263-37](scenes.md#obs-263-37)　马谡与王平来到街亭，台词提到山上林木和屯军。
+
+### 小新三国道
+
+[折棒原话](../theories/README.md#小新三国道) · [`Itineraries.reused`](../Zhebang/Itineraries.lean#L76)
+
+- [obs-222-109](scenes.md#obs-222-109)　折棒辨认白天、夜晚和反向行进时出现的同一路景。
+
+### 许昌至荆襄五天
+
+[折棒原话](../theories/README.md#许昌至荆襄五天) · [`Itineraries.jingEstimate`](../Zhebang/Itineraries.lean#L84)
+
+- [obs-096-540](scenes.md#obs-096-540)　曹军预计从许昌进军荆襄需要五天。
+
+### 青州粮草一天直达官渡
+
+[折棒原话](../theories/README.md#青州粮草一天直达官渡) · [`Itineraries.grainEstimate`](../Zhebang/Itineraries.lean#L91)
+
+- [obs-087-218](scenes.md#obs-087-218)　报称青州粮草估计明天运到，未给出启运时刻。
+
+### 西凉到许昌的三种耗时
+
+[折棒原话](../theories/README.md#西凉到许昌的三种耗时) · [`Itineraries.west`](../Zhebang/Itineraries.lean#L104)
+
+- [obs-185-376](scenes.md#obs-185-376)　台词说西凉到许昌至少要走好几天。
+- [obs-185-384](scenes.md#obs-185-384)　折棒回看首播版，提到二十天改成了好几天。
+
+### 荆襄天上人间克制天下无敌
+
+[折棒原话](../theories/README.md#荆襄天上人间克制天下无敌) · [`Itineraries.jing`](../Zhebang/Itineraries.lean#L114)
+
+- [obs-095-169](scenes.md#obs-095-169)　刘备称荆襄简直就是天上人间。
+- [obs-222-29](scenes.md#obs-222-29)　刘备说二弟天下无敌，不相信关羽会被杀。
+
+### 新野与荆州府的时间流速不同
+
+[折棒原话](../theories/README.md#新野与荆州府的时间流速不同) · [`Itineraries.clocks`](../Zhebang/Itineraries.lean#L120)
+
+- [obs-096-251](scenes.md#obs-096-251)　徐庶说刘备驻新野刚刚一年。

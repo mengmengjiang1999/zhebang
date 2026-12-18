@@ -18,6 +18,7 @@ import Zhebang.Ensemble
 import Zhebang.Fate
 import Zhebang.Fields
 import Zhebang.Geography
+import Zhebang.Itineraries
 import Zhebang.Locations
 import Zhebang.Mangdang
 import Zhebang.Narrative
@@ -888,6 +889,91 @@ def theory_Counties_untargetable : Theory :=
     ⟨⟨"091", 52, 52, "00:01:26,800", "https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=86"⟩, "当他手里没兵的时候"⟩,
     ⟨⟨"091", 53, 53, "00:01:28,400", "https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=88"⟩, "无法被选择为目标"⟩]⟩
 
+def theory_Itineraries_northOfBoth : Theory :=
+  ⟨"潼关在长安西北、渭水北岸", ``Zhebang.Itineraries.Sketch, ``Zhebang.Itineraries.northOfBoth,
+   [⟨⟨"186", 211, 211, "00:11:29,400", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=689"⟩, "昨跑到长安西北去了呀"⟩,
+    ⟨⟨"186", 212, 212, "00:11:31,400", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=691"⟩, "这甚至都到渭水北面了"⟩,
+    ⟨⟨"186", 218, 218, "00:11:43,200", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=703"⟩, "还有左冯翊和高陵这俩地方"⟩,
+    ⟨⟨"186", 220, 220, "00:11:48,000", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=708"⟩, "怎么跑长安的西北去了"⟩,
+    ⟨⟨"186", 221, 221, "00:11:50,200", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=710"⟩, "这左冯翊都紧挨着武功了"⟩,
+    ⟨⟨"186", 384, 384, "00:17:50,800", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1070"⟩, "新三国这潼关他都刷新到渭水北岸去了"⟩]⟩
+
+def theory_Itineraries_sameBank : Theory :=
+  ⟨"马超在渭水北岸等曹操", ``Zhebang.Itineraries.rendezvous, ``Zhebang.Itineraries.sameBank,
+   [⟨⟨"186", 433, 433, "00:19:40,800", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1180"⟩, "也就是说马超确实是在渭水北岸等着曹操"⟩,
+    ⟨⟨"187", 106, 106, "00:03:22,600", "https://www.bilibili.com/video/BV1cGsSzdEfi/?t=202"⟩, "马超不知道为什么就跑到了渭水北岸"⟩,
+    ⟨⟨"187", 107, 107, "00:03:25,800", "https://www.bilibili.com/video/BV1cGsSzdEfi/?t=205"⟩, "然后在那边等着曹操过河"⟩,
+    ⟨⟨"187", 108, 108, "00:03:28,000", "https://www.bilibili.com/video/BV1cGsSzdEfi/?t=208"⟩, "曹操来到北岸之后"⟩]⟩
+
+def theory_Itineraries_noFixedDistance : Theory :=
+  ⟨"街亭忽近忽远", ``Zhebang.Itineraries.Jieting, ``Zhebang.Itineraries.noFixedDistance,
+   [⟨⟨"262", 454, 454, "00:16:12,000", "https://www.bilibili.com/video/BV1rGX4BCEft/?t=972"⟩, "按理来说，街亭应该早被他甩在身后才对呀"⟩,
+    ⟨⟨"263", 40, 40, "00:00:41,400", "https://www.bilibili.com/video/BV19sX1BEEu6/?t=41"⟩, "与王平一起来到了位于新三国国道的街亭"⟩,
+    ⟨⟨"263", 335, 335, "00:10:27,600", "https://www.bilibili.com/video/BV19sX1BEEu6/?t=627"⟩, "你们在哪儿啊离街亭就有300多里了"⟩,
+    ⟨⟨"263", 336, 336, "00:10:30,400", "https://www.bilibili.com/video/BV19sX1BEEu6/?t=630"⟩, "街亭忽近忽远"⟩]⟩
+
+def theory_Itineraries_belowDayMarch : Theory :=
+  ⟨"袁绍驻地距许昌二百五十里", ``Zhebang.Itineraries.distanceToXu, ``Zhebang.Itineraries.belowDayMarch,
+   [⟨⟨"071", 376, 376, "00:14:26,200", "https://www.bilibili.com/video/BV1UmRYYHEth/?t=866"⟩, "袁绍所在的地方离许昌只有250里"⟩,
+    ⟨⟨"083", 274, 274, "00:11:20,400", "https://www.bilibili.com/video/BV1eqfNYFE9D/?t=680"⟩, "袁绍那个位置离许昌差不多250里"⟩,
+    ⟨⟨"083", 275, 275, "00:11:23,800", "https://www.bilibili.com/video/BV1eqfNYFE9D/?t=683"⟩, "现在的话近百里加130里"⟩]⟩
+
+def theory_Itineraries_separatePosts : Theory :=
+  ⟨"博望城到博望坡的进军方向", ``Zhebang.Itineraries.bowang, ``Zhebang.Itineraries.separatePosts,
+   [⟨⟨"104", 362, 362, "00:12:50,800", "https://www.bilibili.com/video/BV1u2EqzHEho/?t=770"⟩, "因为曹军的衍动是从博望城向博望坡进发"⟩,
+    ⟨⟨"104", 366, 366, "00:13:04,000", "https://www.bilibili.com/video/BV1u2EqzHEho/?t=784"⟩, "新三国里面，关平要在博望城后等候"⟩,
+    ⟨⟨"104", 367, 367, "00:13:07,800", "https://www.bilibili.com/video/BV1u2EqzHEho/?t=787"⟩, "等张飞军至开始放火"⟩]⟩
+
+def theory_Itineraries_onTrunk : Theory :=
+  ⟨"苟安返成都的粮道必经新三国道", ``Zhebang.Itineraries.supplyRoute, ``Zhebang.Itineraries.onTrunk,
+   [⟨⟨"278", 172, 172, "00:05:50,200", "https://www.bilibili.com/video/BV1L9o1BAEti/?t=350"⟩, "苟安回成都的这条粮道"⟩,
+    ⟨⟨"278", 173, 173, "00:05:52,400", "https://www.bilibili.com/video/BV1L9o1BAEti/?t=352"⟩, "应该是必须要经过新三国国道"⟩,
+    ⟨⟨"278", 174, 174, "00:05:55,400", "https://www.bilibili.com/video/BV1L9o1BAEti/?t=355"⟩, "而新三国国道四通八达"⟩,
+    ⟨⟨"278", 175, 175, "00:05:57,800", "https://www.bilibili.com/video/BV1L9o1BAEti/?t=357"⟩, "在传送点门口抓个魏使也合情合理"⟩]⟩
+
+def theory_Itineraries_landmarks : Theory :=
+  ⟨"街亭和关羽墓碑都在新三国道上", ``Zhebang.Itineraries.trunk, ``Zhebang.Itineraries.landmarks,
+   [⟨⟨"222", 44, 44, "00:00:54,800", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=54"⟩, "并在新三国道给关羽设了墓碑"⟩,
+    ⟨⟨"223", 9, 9, "00:00:04,200", "https://www.bilibili.com/video/BV16Zi2BdEo1/?t=4"⟩, "上回说到，曹操在新三国道祭奠完关羽后"⟩,
+    ⟨⟨"263", 40, 40, "00:00:41,400", "https://www.bilibili.com/video/BV19sX1BEEu6/?t=41"⟩, "与王平一起来到了位于新三国国道的街亭"⟩]⟩
+
+def theory_Itineraries_bothTimes : Theory :=
+  ⟨"小新三国道", ``Zhebang.Itineraries.reused, ``Zhebang.Itineraries.bothTimes,
+   [⟨⟨"222", 109, 109, "00:03:21,400", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=201"⟩, "这地方我看都能称为小新三国道了"⟩,
+    ⟨⟨"222", 110, 110, "00:03:24,600", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=204"⟩, "最近这集也是没少用"⟩,
+    ⟨⟨"222", 111, 111, "00:03:26,600", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=206"⟩, "白天用、黑夜用、正着用、反着用"⟩,
+    ⟨⟨"222", 113, 113, "00:03:32,200", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=212"⟩, "还有一个反向的奔驰"⟩,
+    ⟨⟨"222", 114, 114, "00:03:41,800", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=221"⟩, "然后，定军山车站有个夜晚的奔驰"⟩]⟩
+
+def theory_Itineraries_fiveDays : Theory :=
+  ⟨"许昌至荆襄五天", ``Zhebang.Itineraries.jingEstimate, ``Zhebang.Itineraries.fiveDays,
+   [⟨⟨"096", 548, 548, "00:21:27,200", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1287"⟩, "从许昌到荆襄只需要五天时间"⟩,
+    ⟨⟨"096", 550, 550, "00:21:31,800", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1291"⟩, "反正曹操一直都是这个行军速度"⟩]⟩
+
+def theory_Itineraries_oneDay : Theory :=
+  ⟨"青州粮草一天直达官渡", ``Zhebang.Itineraries.grainEstimate, ``Zhebang.Itineraries.oneDay,
+   [⟨⟨"087", 229, 229, "00:08:06,800", "https://www.bilibili.com/video/BV1Nmd5YYE69/?t=486"⟩, "一天时间，10万粮草从青州直达官渡"⟩,
+    ⟨⟨"087", 231, 231, "00:08:14,000", "https://www.bilibili.com/video/BV1Nmd5YYE69/?t=494"⟩, "这中间肯定是没进行时间跳跃的"⟩]⟩
+
+def theory_Itineraries_distinctVersions : Theory :=
+  ⟨"西凉到许昌的三种耗时", ``Zhebang.Itineraries.west, ``Zhebang.Itineraries.distinctVersions,
+   [⟨⟨"185", 379, 379, "00:16:48,200", "https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1008"⟩, "从西凉到许昌走好几天"⟩,
+    ⟨⟨"185", 381, 381, "00:16:53,800", "https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1013"⟩, "开传送门的话一天都不用"⟩,
+    ⟨⟨"185", 387, 387, "00:17:16,600", "https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1036"⟩, "为什么这里反而把20天修改成了好几天呢"⟩,
+    ⟨⟨"185", 393, 393, "00:17:33,200", "https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1053"⟩, "如果从西凉到许昌至少要走20天"⟩]⟩
+
+def theory_Itineraries_exceptionInJing : Theory :=
+  ⟨"荆襄天上人间克制天下无敌", ``Zhebang.Itineraries.jing, ``Zhebang.Itineraries.exceptionInJing,
+   [⟨⟨"222", 37, 37, "00:00:42,800", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=42"⟩, "荆襄这地儿是天上人间"⟩,
+    ⟨⟨"222", 39, 39, "00:00:45,400", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=45"⟩, "关羽在荆襄这块，自然就不无敌"⟩,
+    ⟨⟨"248", 267, 267, "00:09:19,600", "https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=559"⟩, "那荆襄这天上人间最克的就是天下无敌"⟩]⟩
+
+def theory_Itineraries_differentReadings : Theory :=
+  ⟨"新野与荆州府的时间流速不同", ``Zhebang.Itineraries.clocks, ``Zhebang.Itineraries.differentReadings,
+   [⟨⟨"096", 259, 259, "00:10:45,200", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=645"⟩, "刘备在新野待了一年"⟩,
+    ⟨⟨"096", 262, 262, "00:10:53,800", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=653"⟩, "这现在还是64岁"⟩,
+    ⟨⟨"096", 263, 263, "00:10:56,000", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=656"⟩, "新野和荆州府的时间流速也不同呗"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -1022,7 +1108,20 @@ def allTheories : List Theory := [
   theory_Counties_minInEpisode,
   theory_Counties_sameView,
   theory_Counties_notYe,
-  theory_Counties_untargetable]
+  theory_Counties_untargetable,
+  theory_Itineraries_northOfBoth,
+  theory_Itineraries_sameBank,
+  theory_Itineraries_noFixedDistance,
+  theory_Itineraries_belowDayMarch,
+  theory_Itineraries_separatePosts,
+  theory_Itineraries_onTrunk,
+  theory_Itineraries_landmarks,
+  theory_Itineraries_bothTimes,
+  theory_Itineraries_fiveDays,
+  theory_Itineraries_oneDay,
+  theory_Itineraries_distinctVersions,
+  theory_Itineraries_exceptionInJing,
+  theory_Itineraries_differentReadings]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -1117,7 +1216,7 @@ def obs_262_450 : Observation :=
    "折棒回顾诸葛亮已推进至长安附近，还约孟达取洛阳，此时却又要回头守街亭。",
    ⟨.commentary, .geography ⟨"街亭", "折棒认为应已在后方", "长安", none, none⟩⟩,
    [⟨.commentary, .march ⟨"诸葛亮军", .reported, none, some "长安附近", none, none, none, none⟩⟩],
-   [theory_Network_twoCities]⟩
+   [theory_Network_twoCities, theory_Itineraries_noFixedDistance]⟩
 
 def obs_re08_489 : Observation :=
   ⟨"obs-re08-489", ⟨"re08", 489, 493, "00:19:05,000", "https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1145"⟩, .visualReport,
@@ -2316,7 +2415,7 @@ def obs_083_268 : Observation :=
    "有人报此处距许昌一百三十里，未称这是古城到许昌的距离。",
    ⟨.dialogue, .geography ⟨"报信处", "距", "许昌", none, some ⟨.exact, 130⟩⟩⟩,
    [],
-   [theory_Fields_yuanRoute]⟩
+   [theory_Fields_yuanRoute, theory_Itineraries_belowDayMarch]⟩
 
 def obs_244_61 : Observation :=
   ⟨"obs-244-61", ⟨"244", 61, 69, "00:01:37,400", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=97"⟩, .dialogue,
@@ -2718,6 +2817,132 @@ def obs_091_40 : Observation :=
    [],
    [theory_Counties_untargetable]⟩
 
+def obs_186_206 : Observation :=
+  ⟨"obs-186-206", ⟨"186", 206, 212, "00:11:15,600", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=675"⟩, .visualReport,
+   "折棒查看剧中地图，指出潼关画在长安西北、渭水北面。",
+   ⟨.visualReport, .geography ⟨"潼关", "图上位于西北方，参照", "长安", none, none⟩⟩,
+   [],
+   [theory_Itineraries_northOfBoth]⟩
+
+def obs_186_218 : Observation :=
+  ⟨"obs-186-218", ⟨"186", 218, 221, "00:11:43,200", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=703"⟩, .visualReport,
+   "折棒读图称左冯翊和高陵被画在长安西北，左冯翊紧挨武功。",
+   ⟨.visualReport, .geography ⟨"左冯翊", "图上紧挨", "武功", none, none⟩⟩,
+   [],
+   [theory_Itineraries_northOfBoth]⟩
+
+def obs_186_398 : Observation :=
+  ⟨"obs-186-398", ⟨"186", 398, 402, "00:18:17,400", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1097"⟩, .dialogue,
+   "将领说北渡后是一马平川，担心遭西凉骑兵冲杀。",
+   ⟨.dialogue, .geography ⟨"曹军", "议及渡河方向", "渭水", some .north, none⟩⟩,
+   [],
+   [theory_Itineraries_sameBank]⟩
+
+def obs_186_429 : Observation :=
+  ⟨"obs-186-429", ⟨"186", 429, 431, "00:19:30,000", "https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1170"⟩, .dialogue,
+   "曹操说已经决定北进迎敌。",
+   ⟨.dialogue, .geography ⟨"曹军", "台词所说迎敌方向，参照", "当前驻地", some .north, none⟩⟩,
+   [],
+   [theory_Itineraries_sameBank]⟩
+
+def obs_263_331 : Observation :=
+  ⟨"obs-263-331", ⟨"263", 331, 334, "00:10:21,400", "https://www.bilibili.com/video/BV19sX1BEEu6/?t=621"⟩, .dialogue,
+   "有人请替马谡，答话说此处离街亭至少有三百多里。",
+   ⟨.dialogue, .geography ⟨"街亭", "台词称距三百多里", "说话处", none, some ⟨.over, 300⟩⟩⟩,
+   [],
+   [theory_Itineraries_noFixedDistance]⟩
+
+def obs_070_283 : Observation :=
+  ⟨"obs-070-283", ⟨"070", 283, 286, "00:10:23,000", "https://www.bilibili.com/video/BV1ph92Y2EZg/?t=623"⟩, .dialogue,
+   "袁绍问许昌有多远，许攸回答才二百五十里。",
+   ⟨.dialogue, .geography ⟨"袁绍当时所在处", "距离", "许昌", none, some ⟨.exact, 250⟩⟩⟩,
+   [],
+   [theory_Itineraries_belowDayMarch]⟩
+
+def obs_104_240 : Observation :=
+  ⟨"obs-104-240", ⟨"104", 240, 249, "00:09:03,600", "https://www.bilibili.com/video/BV1u2EqzHEho/?t=543"⟩, .dialogue,
+   "台词把博望坡称作进军之地、博望城称作驻军之所，命关平在城后等候。",
+   ⟨.dialogue, .geography ⟨"博望城", "驻军从此向进军地前进", "博望坡", none, none⟩⟩,
+   [],
+   [theory_Itineraries_separatePosts]⟩
+
+def obs_278_163 : Observation :=
+  ⟨"obs-278-163", ⟨"278", 163, 166, "00:05:28,000", "https://www.bilibili.com/video/BV1L9o1BAEti/?t=328"⟩, .dialogue,
+   "李严称苟安回成都途中从魏使身上搜到信。",
+   ⟨.dialogue, .geography ⟨"苟安", "据李严所述正在返回", "成都", none, none⟩⟩,
+   [],
+   [theory_Itineraries_onTrunk]⟩
+
+def obs_222_40 : Observation :=
+  ⟨"obs-222-40", ⟨"222", 40, 46, "00:00:48,400", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=48"⟩, .visualReport,
+   "据折棒描述，曹操率百官为关羽戴孝，画面中有墓碑。",
+   ⟨.visualReport, .geography ⟨"关羽墓碑", "折棒辨认位置", "新三国道", none, none⟩⟩,
+   [],
+   [theory_Itineraries_landmarks]⟩
+
+def obs_263_37 : Observation :=
+  ⟨"obs-263-37", ⟨"263", 37, 42, "00:00:39,800", "https://www.bilibili.com/video/BV19sX1BEEu6/?t=39"⟩, .dialogue,
+   "马谡与王平来到街亭，台词提到山上林木和屯军。",
+   ⟨.dialogue, .geography ⟨"街亭", "山上被提议作为", "屯军地点", none, none⟩⟩,
+   [],
+   [theory_Itineraries_landmarks, theory_Itineraries_noFixedDistance]⟩
+
+def obs_222_109 : Observation :=
+  ⟨"obs-222-109", ⟨"222", 109, 114, "00:03:21,400", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=201"⟩, .visualReport,
+   "折棒辨认白天、夜晚和反向行进时出现的同一路景。",
+   ⟨.visualReport, .geography ⟨"樊城相关镜头", "道路布景被指与之相同", "定军山相关镜头", none, none⟩⟩,
+   [],
+   [theory_Itineraries_bothTimes]⟩
+
+def obs_096_540 : Observation :=
+  ⟨"obs-096-540", ⟨"096", 540, 545, "00:21:08,200", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1268"⟩, .dialogue,
+   "曹军预计从许昌进军荆襄需要五天。",
+   ⟨.dialogue, .march ⟨"曹军", .expected, some "许昌", some "荆襄", none, some ⟨⟨.exact, 5⟩, .day⟩, none, none⟩⟩,
+   [],
+   [theory_Itineraries_fiveDays]⟩
+
+def obs_087_218 : Observation :=
+  ⟨"obs-087-218", ⟨"087", 218, 222, "00:07:49,400", "https://www.bilibili.com/video/BV1Nmd5YYE69/?t=469"⟩, .dialogue,
+   "报称青州粮草估计明天运到，未给出启运时刻。",
+   ⟨.dialogue, .march ⟨"运粮部队", .expected, some "青州", some "官渡", none, none, none, none⟩⟩,
+   [],
+   [theory_Itineraries_oneDay]⟩
+
+def obs_185_376 : Observation :=
+  ⟨"obs-185-376", ⟨"185", 376, 378, "00:16:44,600", "https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1004"⟩, .dialogue,
+   "台词说西凉到许昌至少要走好几天。",
+   ⟨.dialogue, .march ⟨"西凉军", .questioned, some "西凉", some "许昌", none, none, none, none⟩⟩,
+   [],
+   [theory_Itineraries_distinctVersions]⟩
+
+def obs_185_384 : Observation :=
+  ⟨"obs-185-384", ⟨"185", 384, 387, "00:17:01,800", "https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1021"⟩, .commentary,
+   "折棒回看首播版，提到二十天改成了好几天。",
+   ⟨.commentary, .march ⟨"西凉军", .reported, some "西凉", some "许昌", none, some ⟨⟨.exact, 20⟩, .day⟩, none, none⟩⟩,
+   [],
+   [theory_Itineraries_distinctVersions]⟩
+
+def obs_095_169 : Observation :=
+  ⟨"obs-095-169", ⟨"095", 169, 172, "00:06:12,000", "https://www.bilibili.com/video/BV1hjLfz6Ex6/?t=372"⟩, .dialogue,
+   "刘备称荆襄简直就是天上人间。",
+   ⟨.dialogue, .geography ⟨"荆襄", "刘备比作", "天上人间", none, none⟩⟩,
+   [],
+   [theory_Itineraries_exceptionInJing]⟩
+
+def obs_222_29 : Observation :=
+  ⟨"obs-222-29", ⟨"222", 29, 33, "00:00:32,600", "https://www.bilibili.com/video/BV1r5iZBREkg/?t=32"⟩, .dialogue,
+   "刘备说二弟天下无敌，不相信关羽会被杀。",
+   ⟨.dialogue, .character ⟨"刘备", "称赞", "关羽天下无敌"⟩⟩,
+   [],
+   [theory_Itineraries_exceptionInJing]⟩
+
+def obs_096_251 : Observation :=
+  ⟨"obs-096-251", ⟨"096", 251, 253, "00:10:29,600", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=629"⟩, .dialogue,
+   "徐庶说刘备驻新野刚刚一年。",
+   ⟨.dialogue, .time ⟨"刘备驻新野", "徐庶称赞政绩", .before, some ⟨⟨.exact, 1⟩, .year⟩⟩⟩,
+   [],
+   [theory_Itineraries_differentReadings]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -2957,6 +3182,24 @@ def all : List Observation := [
   obs_148_270,
   obs_152_193,
   obs_224_290,
-  obs_091_40]
+  obs_091_40,
+  obs_186_206,
+  obs_186_218,
+  obs_186_398,
+  obs_186_429,
+  obs_263_331,
+  obs_070_283,
+  obs_104_240,
+  obs_278_163,
+  obs_222_40,
+  obs_263_37,
+  obs_222_109,
+  obs_096_540,
+  obs_087_218,
+  obs_185_376,
+  obs_185_384,
+  obs_095_169,
+  obs_222_29,
+  obs_096_251]
 
 end Zhebang.Observations

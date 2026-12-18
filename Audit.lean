@@ -313,3 +313,16 @@ open Zhebang
 #print axioms Counties.sameView
 #print axioms Counties.notYe
 #print axioms Counties.untargetable
+#print axioms Itineraries.northOfBoth
+#print axioms Itineraries.sameBank
+#print axioms Itineraries.noFixedDistance
+#print axioms Itineraries.belowDayMarch
+#print axioms Itineraries.separatePosts
+#print axioms Itineraries.onTrunk
+#print axioms Itineraries.landmarks
+#print axioms Itineraries.bothTimes
+#print axioms Itineraries.fiveDays
+#print axioms Itineraries.oneDay
+#print axioms Itineraries.distinctVersions
+#print axioms Itineraries.exceptionInJing
+#print axioms Itineraries.differentReadings

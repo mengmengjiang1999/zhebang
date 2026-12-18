@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-133 条原理论 · 450 条蓝字摘录
+146 条原理论 · 496 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -173,3 +173,16 @@
 | [荆南四郡都是长沙的分身](README.md#荆南四郡都是长沙的分身) | [`Counties.clones`](../Zhebang/Counties.lean#L83) | [`Counties.sameView`](../Zhebang/Counties.lean#L86) | 取其他三郡是长沙分身的玩笑，只编码外观相同，保留四个地名。 |
 | [曹操的驻地始终是许昌](README.md#曹操的驻地始终是许昌) | [`Counties.seat`](../Zhebang/Counties.lean#L93) | [`Counties.notYe`](../Zhebang/Counties.lean#L95) | 按第 224 期的说法，许昌承担魏王驻地的叙事功能，邺城未替代它。未假定曹操不能离城。 |
 | [许昌的空城技能](README.md#许昌的空城技能) | [`Counties.emptyCapital`](../Zhebang/Counties.lean#L101) | [`Counties.untargetable`](../Zhebang/Counties.lean#L103) | 按折棒猜想，许昌没有守兵时不可选为攻击目标。提出奔袭计划不代表已实际出兵。 |
+| [潼关在长安西北、渭水北岸](README.md#潼关在长安西北渭水北岸) | [`Itineraries.Sketch`](../Zhebang/Itineraries.lean#L11) | [`Itineraries.northOfBoth`](../Zhebang/Itineraries.lean#L19) | 按折棒读图，潼关、左冯翊和高陵都在长安西北，潼关在渭水北岸，左冯翊紧挨武功。只记相对位置。 |
+| [马超在渭水北岸等曹操](README.md#马超在渭水北岸等曹操) | [`Itineraries.rendezvous`](../Zhebang/Itineraries.lean#L26) | [`Itineraries.sameBank`](../Zhebang/Itineraries.lean#L28) | 只取折棒对交锋后位置的解释。马超在北岸，曹操渡河后也到北岸。 |
+| [街亭忽近忽远](README.md#街亭忽近忽远) | [`Itineraries.Jieting`](../Zhebang/Itineraries.lean#L32) | [`Itineraries.noFixedDistance`](../Zhebang/Itineraries.lean#L37) | 把忽近忽远读作解说中的远近对照。只登记远的一次超过三百里，不指定近时里程、共同起点或街亭移动机制。 |
+| [袁绍驻地距许昌二百五十里](README.md#袁绍驻地距许昌二百五十里) | [`Itineraries.distanceToXu`](../Zhebang/Itineraries.lean#L41) | [`Itineraries.belowDayMarch`](../Zhebang/Itineraries.lean#L43) | 第 070 期许攸回答袁绍时的距离。第 083 期把另一次行军的剩余距离与先前说法对照，未当成同一测量。 |
+| [博望城到博望坡的进军方向](README.md#博望城到博望坡的进军方向) | [`Itineraries.bowang`](../Zhebang/Itineraries.lean#L51) | [`Itineraries.separatePosts`](../Zhebang/Itineraries.lean#L54) | 曹军从博望城往博望坡进军，关平在博望城后等候张飞。保留城与坡的区别。 |
+| [苟安返成都的粮道必经新三国道](README.md#苟安返成都的粮道必经新三国道) | [`Itineraries.supplyRoute`](../Zhebang/Itineraries.lean#L60) | [`Itineraries.onTrunk`](../Zhebang/Itineraries.lean#L62) | 采纳折棒对这条返程粮道的猜想。能在传送点遇到魏使不证明搜信报告属实。 |
+| [街亭和关羽墓碑都在新三国道上](README.md#街亭和关羽墓碑都在新三国道上) | [`Itineraries.trunk`](../Zhebang/Itineraries.lean#L69) | [`Itineraries.landmarks`](../Zhebang/Itineraries.lean#L71) | 分别登记祭奠镜头与街亭守军抵达时的解说定位。未断言两处相邻。 |
+| [小新三国道](README.md#小新三国道) | [`Itineraries.reused`](../Zhebang/Itineraries.lean#L76) | [`Itineraries.bothTimes`](../Zhebang/Itineraries.lean#L78) | 折棒对反复出现的道路镜头的称呼，记录日夜均有使用。未认定它是传送门。 |
+| [许昌至荆襄五天](README.md#许昌至荆襄五天) | [`Itineraries.jingEstimate`](../Zhebang/Itineraries.lean#L84) | [`Itineraries.fiveDays`](../Zhebang/Itineraries.lean#L86) | 记录进军计划中的五天，未声称曹军已按时抵达。 |
+| [青州粮草一天直达官渡](README.md#青州粮草一天直达官渡) | [`Itineraries.grainEstimate`](../Zhebang/Itineraries.lean#L91) | [`Itineraries.oneDay`](../Zhebang/Itineraries.lean#L94) | 原片只预计明天运到。一天直达是折棒的读法，需假设当天启运。 |
+| [西凉到许昌的三种耗时](README.md#西凉到许昌的三种耗时) | [`Itineraries.west`](../Zhebang/Itineraries.lean#L104) | [`Itineraries.distinctVersions`](../Zhebang/Itineraries.lean#L109) | 折棒转述首播版至少二十天，当前版本至少好几天，开传送门则猜测用不了一天。 |
+| [荆襄天上人间克制天下无敌](README.md#荆襄天上人间克制天下无敌) | [`Itineraries.jing`](../Zhebang/Itineraries.lean#L114) | [`Itineraries.exceptionInJing`](../Zhebang/Itineraries.lean#L116) | 按折棒的文字游戏，关羽虽号称天下无敌，在天上人间荆襄却失去这项保护。 |
+| [新野与荆州府的时间流速不同](README.md#新野与荆州府的时间流速不同) | [`Itineraries.clocks`](../Zhebang/Itineraries.lean#L120) | [`Itineraries.differentReadings`](../Zhebang/Itineraries.lean#L122) | 对照徐庶说的一年与刘表年龄未变，记录两种读数，不把年龄读数直接换成当地真实时长。 |

@@ -410,6 +410,14 @@
 
 关联理论　[随身携带的制式大营](README.md#随身携带的制式大营)
 
+### obs-070-283
+
+[070 · 00:10:23](https://www.bilibili.com/video/BV1ph92Y2EZg/?t=623) · [双轨字幕 L283–286](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/070/context.tsv?plain=1#L283-L286) · 台词
+
+袁绍问许昌有多远，许攸回答才二百五十里。
+
+关联理论　[袁绍驻地距许昌二百五十里](README.md#袁绍驻地距许昌二百五十里)
+
 ### obs-071-96
 
 [071 · 00:02:55](https://www.bilibili.com/video/BV1UmRYYHEth/?t=175) · [双轨字幕 L96–105](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/071/context.tsv?plain=1#L96-L105) · 台词
@@ -568,7 +576,7 @@
 
 有人报此处距许昌一百三十里，未称这是古城到许昌的距离。
 
-关联理论　[张飞古城三百里无敌领域](README.md#张飞古城三百里无敌领域)
+关联理论　[张飞古城三百里无敌领域](README.md#张飞古城三百里无敌领域) · [袁绍驻地距许昌二百五十里](README.md#袁绍驻地距许昌二百五十里)
 
 ### obs-084-387
 
@@ -585,6 +593,14 @@
 曹操打了胜仗却顾虑重重，折棒追问他为何反而怕输。
 
 关联理论　[曹氏十六字兵法（ELO机制）](README.md#曹氏十六字兵法elo机制)
+
+### obs-087-218
+
+[087 · 00:07:49](https://www.bilibili.com/video/BV1Nmd5YYE69/?t=469) · [双轨字幕 L218–222](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/087/context.tsv?plain=1#L218-L222) · 台词
+
+报称青州粮草估计明天运到，未给出启运时刻。
+
+关联理论　[青州粮草一天直达官渡](README.md#青州粮草一天直达官渡)
 
 ### obs-088-528
 
@@ -658,6 +674,14 @@
 
 关联理论　[唐小虎转正与兼职](README.md#唐小虎转正与兼职)
 
+### obs-095-169
+
+[095 · 00:06:12](https://www.bilibili.com/video/BV1hjLfz6Ex6/?t=372) · [双轨字幕 L169–172](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/095/context.tsv?plain=1#L169-L172) · 台词
+
+刘备称荆襄简直就是天上人间。
+
+关联理论　[荆襄天上人间克制天下无敌](README.md#荆襄天上人间克制天下无敌)
+
 ### obs-095-254
 
 [095 · 00:09:51](https://www.bilibili.com/video/BV1hjLfz6Ex6/?t=591) · [双轨字幕 L254–268](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/095/context.tsv?plain=1#L254-L268) · 台词
@@ -665,6 +689,22 @@
 有人催刘备从偏门逃走，他却说一辈子总在逃命，问能不能不逃，随后说听天由命。
 
 关联理论　[天意与世界收束](README.md#天意与世界收束) · [刘备摆烂与曹操疯狂](README.md#刘备摆烂与曹操疯狂)
+
+### obs-096-251
+
+[096 · 00:10:29](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=629) · [双轨字幕 L251–253](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/096/context.tsv?plain=1#L251-L253) · 台词
+
+徐庶说刘备驻新野刚刚一年。
+
+关联理论　[新野与荆州府的时间流速不同](README.md#新野与荆州府的时间流速不同)
+
+### obs-096-540
+
+[096 · 00:21:08](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1268) · [双轨字幕 L540–545](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/096/context.tsv?plain=1#L540-L545) · 台词
+
+曹军预计从许昌进军荆襄需要五天。
+
+关联理论　[许昌至荆襄五天](README.md#许昌至荆襄五天)
 
 ### obs-098-198
 
@@ -697,6 +737,14 @@
 折棒回看首播版，转述改编采用西川五十四郡。
 
 关联理论　[西川十二郡与首播版五十四郡](README.md#西川十二郡与首播版五十四郡)
+
+### obs-104-240
+
+[104 · 00:09:03](https://www.bilibili.com/video/BV1u2EqzHEho/?t=543) · [双轨字幕 L240–249](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/104/context.tsv?plain=1#L240-L249) · 台词
+
+台词把博望坡称作进军之地、博望城称作驻军之所，命关平在城后等候。
+
+关联理论　[博望城到博望坡的进军方向](README.md#博望城到博望坡的进军方向)
 
 ### obs-105-479
 
@@ -1050,6 +1098,38 @@
 
 关联理论　[西凉的传送门技术](README.md#西凉的传送门技术)
 
+### obs-185-376
+
+[185 · 00:16:44](https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1004) · [双轨字幕 L376–378](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/185/context.tsv?plain=1#L376-L378) · 台词
+
+台词说西凉到许昌至少要走好几天。
+
+关联理论　[西凉到许昌的三种耗时](README.md#西凉到许昌的三种耗时)
+
+### obs-185-384
+
+[185 · 00:17:01](https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1021) · [双轨字幕 L384–387](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/185/context.tsv?plain=1#L384-L387) · 转述
+
+折棒回看首播版，提到二十天改成了好几天。
+
+关联理论　[西凉到许昌的三种耗时](README.md#西凉到许昌的三种耗时)
+
+### obs-186-206
+
+[186 · 00:11:15](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=675) · [双轨字幕 L206–212](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/186/context.tsv?plain=1#L206-L212) · 画面
+
+折棒查看剧中地图，指出潼关画在长安西北、渭水北面。
+
+关联理论　[潼关在长安西北、渭水北岸](README.md#潼关在长安西北渭水北岸)
+
+### obs-186-218
+
+[186 · 00:11:43](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=703) · [双轨字幕 L218–221](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/186/context.tsv?plain=1#L218-L221) · 画面
+
+折棒读图称左冯翊和高陵被画在长安西北，左冯翊紧挨武功。
+
+关联理论　[潼关在长安西北、渭水北岸](README.md#潼关在长安西北渭水北岸)
+
 ### obs-186-352
 
 [186 · 00:16:44](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1004) · [双轨字幕 L352–355](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/186/context.tsv?plain=1#L352-L355) · 台词
@@ -1057,6 +1137,22 @@
 曹操命各部星夜渡渭河，到河北扎营迎敌。
 
 关联理论　[星夜赶路加成](README.md#星夜赶路加成)
+
+### obs-186-398
+
+[186 · 00:18:17](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1097) · [双轨字幕 L398–402](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/186/context.tsv?plain=1#L398-L402) · 台词
+
+将领说北渡后是一马平川，担心遭西凉骑兵冲杀。
+
+关联理论　[马超在渭水北岸等曹操](README.md#马超在渭水北岸等曹操)
+
+### obs-186-429
+
+[186 · 00:19:30](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1170) · [双轨字幕 L429–431](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/186/context.tsv?plain=1#L429-L431) · 台词
+
+曹操说已经决定北进迎敌。
+
+关联理论　[马超在渭水北岸等曹操](README.md#马超在渭水北岸等曹操)
 
 ### obs-191-202
 
@@ -1282,6 +1378,22 @@
 
 关联理论　[文关羽孙乾、武关羽周仓](README.md#文关羽孙乾武关羽周仓)
 
+### obs-222-29
+
+[222 · 00:00:32](https://www.bilibili.com/video/BV1r5iZBREkg/?t=32) · [双轨字幕 L29–33](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/222/context.tsv?plain=1#L29-L33) · 台词
+
+刘备说二弟天下无敌，不相信关羽会被杀。
+
+关联理论　[荆襄天上人间克制天下无敌](README.md#荆襄天上人间克制天下无敌)
+
+### obs-222-40
+
+[222 · 00:00:48](https://www.bilibili.com/video/BV1r5iZBREkg/?t=48) · [双轨字幕 L40–46](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/222/context.tsv?plain=1#L40-L46) · 画面
+
+据折棒描述，曹操率百官为关羽戴孝，画面中有墓碑。
+
+关联理论　[街亭和关羽墓碑都在新三国道上](README.md#街亭和关羽墓碑都在新三国道上)
+
 ### obs-222-95
 
 [222 · 00:02:54](https://www.bilibili.com/video/BV1r5iZBREkg/?t=174) · [双轨字幕 L95–99](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/222/context.tsv?plain=1#L95-L99) · 台词
@@ -1289,6 +1401,14 @@
 有人说华佗到了黾郡，距此二百余里。
 
 关联理论　[新三独有的黾郡](README.md#新三独有的黾郡)
+
+### obs-222-109
+
+[222 · 00:03:21](https://www.bilibili.com/video/BV1r5iZBREkg/?t=201) · [双轨字幕 L109–114](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/222/context.tsv?plain=1#L109-L114) · 画面
+
+折棒辨认白天、夜晚和反向行进时出现的同一路景。
+
+关联理论　[小新三国道](README.md#小新三国道)
 
 ### obs-223-201
 
@@ -1576,7 +1696,15 @@
 
 折棒回顾诸葛亮已推进至长安附近，还约孟达取洛阳，此时却又要回头守街亭。
 
-关联理论　[街亭传送枢纽](README.md#街亭传送枢纽)
+关联理论　[街亭传送枢纽](README.md#街亭传送枢纽) · [街亭忽近忽远](README.md#街亭忽近忽远)
+
+### obs-263-37
+
+[263 · 00:00:39](https://www.bilibili.com/video/BV19sX1BEEu6/?t=39) · [双轨字幕 L37–42](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/263/context.tsv?plain=1#L37-L42) · 台词
+
+马谡与王平来到街亭，台词提到山上林木和屯军。
+
+关联理论　[街亭和关羽墓碑都在新三国道上](README.md#街亭和关羽墓碑都在新三国道上) · [街亭忽近忽远](README.md#街亭忽近忽远)
 
 ### obs-263-55
 
@@ -1585,6 +1713,14 @@
 魏延领命离去，折棒把离场镜头里的身影认作孙乾，并回顾关羽和黄忠两次替演。
 
 关联理论　[孙乾跨阵营打工](README.md#孙乾跨阵营打工)
+
+### obs-263-331
+
+[263 · 00:10:21](https://www.bilibili.com/video/BV19sX1BEEu6/?t=621) · [双轨字幕 L331–334](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/263/context.tsv?plain=1#L331-L334) · 台词
+
+有人请替马谡，答话说此处离街亭至少有三百多里。
+
+关联理论　[街亭忽近忽远](README.md#街亭忽近忽远)
 
 ### obs-269-316
 
@@ -1641,6 +1777,14 @@
 司马懿说八卦阵变两仪太极阵，又谈两仪生八卦和八卦生两仪。折棒注意到顺序颠倒、四象也被跳过。
 
 关联理论　[世界规则污染与先果后因](README.md#世界规则污染与先果后因)
+
+### obs-278-163
+
+[278 · 00:05:28](https://www.bilibili.com/video/BV1L9o1BAEti/?t=328) · [双轨字幕 L163–166](https://github.com/new3-research/zhebang-subtitles/blob/e992e859b578e9a96bb1e4082728e1bb0e85838e/data/278/context.tsv?plain=1#L163-L166) · 台词
+
+李严称苟安回成都途中从魏使身上搜到信。
+
+关联理论　[苟安返成都的粮道必经新三国道](README.md#苟安返成都的粮道必经新三国道)
 
 ### obs-283-254
 

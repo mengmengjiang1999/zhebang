@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 133 条说法 · 450 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 146 条说法 · 496 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -540,6 +540,117 @@
 - [091 · 01:24](https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=84)　他这许昌可能有空城技能
 - [091 · 01:26](https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=86)　当他手里没兵的时候
 - [091 · 01:28](https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=88)　无法被选择为目标
+
+### 潼关在长安西北、渭水北岸
+
+[关联剧情观测](../observations/README.md#潼关在长安西北渭水北岸)
+
+- [186 · 11:29](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=689)　昨跑到长安西北去了呀
+- [186 · 11:31](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=691)　这甚至都到渭水北面了
+- [186 · 11:43](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=703)　还有左冯翊和高陵这俩地方
+- [186 · 11:48](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=708)　怎么跑长安的西北去了
+- [186 · 11:50](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=710)　这左冯翊都紧挨着武功了
+- [186 · 17:50](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1070)　新三国这潼关他都刷新到渭水北岸去了
+
+### 马超在渭水北岸等曹操
+
+[关联剧情观测](../observations/README.md#马超在渭水北岸等曹操)
+
+- [186 · 19:40](https://www.bilibili.com/video/BV1R2xFz3E3n/?t=1180)　也就是说马超确实是在渭水北岸等着曹操
+- [187 · 03:22](https://www.bilibili.com/video/BV1cGsSzdEfi/?t=202)　马超不知道为什么就跑到了渭水北岸
+- [187 · 03:25](https://www.bilibili.com/video/BV1cGsSzdEfi/?t=205)　然后在那边等着曹操过河
+- [187 · 03:28](https://www.bilibili.com/video/BV1cGsSzdEfi/?t=208)　曹操来到北岸之后
+
+### 街亭忽近忽远
+
+[关联剧情观测](../observations/README.md#街亭忽近忽远)
+
+- [262 · 16:12](https://www.bilibili.com/video/BV1rGX4BCEft/?t=972)　按理来说，街亭应该早被他甩在身后才对呀
+- [263 · 00:41](https://www.bilibili.com/video/BV19sX1BEEu6/?t=41)　与王平一起来到了位于新三国国道的街亭
+- [263 · 10:27](https://www.bilibili.com/video/BV19sX1BEEu6/?t=627)　你们在哪儿啊离街亭就有300多里了
+- [263 · 10:30](https://www.bilibili.com/video/BV19sX1BEEu6/?t=630)　街亭忽近忽远
+
+### 袁绍驻地距许昌二百五十里
+
+[关联剧情观测](../observations/README.md#袁绍驻地距许昌二百五十里)
+
+- [071 · 14:26](https://www.bilibili.com/video/BV1UmRYYHEth/?t=866)　袁绍所在的地方离许昌只有250里
+- [083 · 11:20](https://www.bilibili.com/video/BV1eqfNYFE9D/?t=680)　袁绍那个位置离许昌差不多250里
+- [083 · 11:23](https://www.bilibili.com/video/BV1eqfNYFE9D/?t=683)　现在的话近百里加130里
+
+### 博望城到博望坡的进军方向
+
+[关联剧情观测](../observations/README.md#博望城到博望坡的进军方向)
+
+- [104 · 12:50](https://www.bilibili.com/video/BV1u2EqzHEho/?t=770)　因为曹军的衍动是从博望城向博望坡进发
+- [104 · 13:04](https://www.bilibili.com/video/BV1u2EqzHEho/?t=784)　新三国里面，关平要在博望城后等候
+- [104 · 13:07](https://www.bilibili.com/video/BV1u2EqzHEho/?t=787)　等张飞军至开始放火
+
+### 苟安返成都的粮道必经新三国道
+
+[关联剧情观测](../observations/README.md#苟安返成都的粮道必经新三国道)
+
+- [278 · 05:50](https://www.bilibili.com/video/BV1L9o1BAEti/?t=350)　苟安回成都的这条粮道
+- [278 · 05:52](https://www.bilibili.com/video/BV1L9o1BAEti/?t=352)　应该是必须要经过新三国国道
+- [278 · 05:55](https://www.bilibili.com/video/BV1L9o1BAEti/?t=355)　而新三国国道四通八达
+- [278 · 05:57](https://www.bilibili.com/video/BV1L9o1BAEti/?t=357)　在传送点门口抓个魏使也合情合理
+
+### 街亭和关羽墓碑都在新三国道上
+
+[关联剧情观测](../observations/README.md#街亭和关羽墓碑都在新三国道上)
+
+- [222 · 00:54](https://www.bilibili.com/video/BV1r5iZBREkg/?t=54)　并在新三国道给关羽设了墓碑
+- [223 · 00:04](https://www.bilibili.com/video/BV16Zi2BdEo1/?t=4)　上回说到，曹操在新三国道祭奠完关羽后
+- [263 · 00:41](https://www.bilibili.com/video/BV19sX1BEEu6/?t=41)　与王平一起来到了位于新三国国道的街亭
+
+### 小新三国道
+
+[关联剧情观测](../observations/README.md#小新三国道)
+
+- [222 · 03:21](https://www.bilibili.com/video/BV1r5iZBREkg/?t=201)　这地方我看都能称为小新三国道了
+- [222 · 03:24](https://www.bilibili.com/video/BV1r5iZBREkg/?t=204)　最近这集也是没少用
+- [222 · 03:26](https://www.bilibili.com/video/BV1r5iZBREkg/?t=206)　白天用、黑夜用、正着用、反着用
+- [222 · 03:32](https://www.bilibili.com/video/BV1r5iZBREkg/?t=212)　还有一个反向的奔驰
+- [222 · 03:41](https://www.bilibili.com/video/BV1r5iZBREkg/?t=221)　然后，定军山车站有个夜晚的奔驰
+
+### 许昌至荆襄五天
+
+[关联剧情观测](../observations/README.md#许昌至荆襄五天)
+
+- [096 · 21:27](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1287)　从许昌到荆襄只需要五天时间
+- [096 · 21:31](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1291)　反正曹操一直都是这个行军速度
+
+### 青州粮草一天直达官渡
+
+[关联剧情观测](../observations/README.md#青州粮草一天直达官渡)
+
+- [087 · 08:06](https://www.bilibili.com/video/BV1Nmd5YYE69/?t=486)　一天时间，10万粮草从青州直达官渡
+- [087 · 08:14](https://www.bilibili.com/video/BV1Nmd5YYE69/?t=494)　这中间肯定是没进行时间跳跃的
+
+### 西凉到许昌的三种耗时
+
+[关联剧情观测](../observations/README.md#西凉到许昌的三种耗时)
+
+- [185 · 16:48](https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1008)　从西凉到许昌走好几天
+- [185 · 16:53](https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1013)　开传送门的话一天都不用
+- [185 · 17:16](https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1036)　为什么这里反而把20天修改成了好几天呢
+- [185 · 17:33](https://www.bilibili.com/video/BV18Vs5zTEWz/?t=1053)　如果从西凉到许昌至少要走20天
+
+### 荆襄天上人间克制天下无敌
+
+[关联剧情观测](../observations/README.md#荆襄天上人间克制天下无敌)
+
+- [222 · 00:42](https://www.bilibili.com/video/BV1r5iZBREkg/?t=42)　荆襄这地儿是天上人间
+- [222 · 00:45](https://www.bilibili.com/video/BV1r5iZBREkg/?t=45)　关羽在荆襄这块，自然就不无敌
+- [248 · 09:19](https://www.bilibili.com/video/BV1G2Ayz6E6q/?t=559)　那荆襄这天上人间最克的就是天下无敌
+
+### 新野与荆州府的时间流速不同
+
+[关联剧情观测](../observations/README.md#新野与荆州府的时间流速不同)
+
+- [096 · 10:45](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=645)　刘备在新野待了一年
+- [096 · 10:53](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=653)　这现在还是64岁
+- [096 · 10:56](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=656)　新野和荆州府的时间流速也不同呗
 
 ## 曹氏兵法与胜负
 
